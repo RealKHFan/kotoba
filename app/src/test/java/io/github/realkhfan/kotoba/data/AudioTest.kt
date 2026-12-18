@@ -16,6 +16,7 @@ class AudioTest {
             lib.kanji.flatMap { it.examples }.forEach { add(Audio.word(it.japanese, it.reading)) }
             lib.grammar.flatMap { it.examples }.forEach { add(Audio.sentence(it.japanese)) }
             lib.grammar.flatMap { it.questions }.forEach { add(Audio.gap(it.sentence, it.answer)) }
+            lib.scripts.forEach { add(Audio.script(it)) }
         }.toSet()
         val missing = wanted - clips
         assertTrue("${missing.size} clips missing", missing.isEmpty())

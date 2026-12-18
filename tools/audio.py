@@ -1,6 +1,7 @@
 """Makes the sound clips in app/src/main/assets/audio for kana, words, kanji examples, sentences and grammar.
 
 Usage: python tools/audio.py [--voice jvnv-F1-jp] [--only-missing] [--recheck]
+       python tools/audio.py --exam [--only-missing]   (listening scripts of the level exams)
 Needs: pip install style-bert-vits2 pyopenjtalk-plus   (and ffmpeg with libopus on the PATH)
        pip install faster-whisper scipy                  (for --recheck)
 
@@ -171,6 +172,70 @@ def understood(asr, audio, sr, k, say):
     return min(distance(heard, t) / max(len(t), 1) for t in targets) <= 0.15
 
 
+# Voices for the exam's listening scripts: a narrator, a woman and a man, as in the real test.
+EXAM_VOICES = {"N": "jvnv-F1-jp", "F": "jvnv-F2-jp", "M": "jvnv-M2-jp"}
+
+
+def exam_scripts():
+    """The listening scripts in exam-n5/n4/n3.txt as (name, ask, [(speaker, text)]). The name is the key of what
+    is said, the same as Script.spoken in data/Exam.kt: the question, every "S:line", the question again."""
+    out = []
+    for level in (5, 4, 3):
+        kind, ask, said = None, None, []
+        def flush():
+            if kind in ("talk", "reply"):
+                spoken = ([ask] if ask else []) + [f"{s}:{t}" for s, t in said] + ([ask] if ask else [])
+                out.append((key("\n".join(spoken)), ask, list(said)))
+        for line in lines(f"exam-n{level}.txt"):
+            if line.startswith("= "):
+                flush()
+                kind, ask, said = line.split()[1], None, []
+            elif line.startswith("ask: "):
+                ask = line[5:]
+            elif line.startswith("say: "):
+                speaker, text = line[5:].split("|", 1)
+                said.append((speaker, text))
+        flush()
+    return out
+
+
+def exam(asr, only_missing):
+    """One clip per script: the narrator says who is talking and the question, then the talk, then the question
+    again. Each line is made with up to three seeds until a speech recognizer hears it as written."""
+    scripts = exam_scripts()
+    models = {}
+    for speaker, voice in EXAM_VOICES.items():
+        files = [hf_hub_download("litagin/style_bert_vits2_jvnv", f"{voice}/{f}")
+                 for f in (VOICES[voice], "config.json", "style_vectors.npy")]
+        models[speaker] = TTSModel(model_path=files[0], config_path=files[1], style_vec_path=files[2], device="cpu")
+    def line(speaker, text):
+        best = None
+        for seed in (0, 1, 2):
+            audio, sr = make(models[speaker], text, False, seed)
+            if best is None:
+                best = (audio, sr)
+            if understood(asr, audio, sr, text, text):
+                return audio, sr
+        print("  not heard as written:", speaker, text, flush=True)
+        return best
+    for n, (name, ask, said) in enumerate(scripts):
+        path = os.path.join(OUT, name + ".ogg")
+        if only_missing and os.path.exists(path):
+            continue
+        parts = []
+        if ask:
+            who = "男の人と女の人が話しています。" if {"F", "M"} <= {s for s, _ in said} else "話しています。"
+            parts += [line("N", who + ask), 1.2]
+        for i, (speaker, text) in enumerate(said):
+            parts += [line(speaker, text), 0.6]
+        if ask:
+            parts += [0.6, line("N", ask)]
+        sr = next(p[1] for p in parts if isinstance(p, tuple))
+        audio = np.concatenate([np.zeros(int(sr * p), np.float32) if isinstance(p, float) else p[0] for p in parts])
+        encode(audio, sr, path)
+        print(n + 1, "/", len(scripts), name, (ask or said[0][1])[:30], flush=True)
+
+
 def recheck(model, todo):
     from faster_whisper import WhisperModel
     asr = WhisperModel("small", device="cpu", compute_type="int8")
@@ -203,10 +268,11 @@ def main():
     ap.add_argument("--voice", default="jvnv-M2-jp", choices=VOICES)
     ap.add_argument("--only-missing", action="store_true")
     ap.add_argument("--recheck", action="store_true", help="remake clips a speech recognizer can't make out")
+    ap.add_argument("--exam", action="store_true", help="make the exam's listening clips (and nothing else)")
     args = ap.parse_args()
     os.makedirs(OUT, exist_ok=True)
     todo = clips()
-    wanted = {key(k) for k in todo}
+    wanted = {key(k) for k in todo} | {name for name, _, _ in exam_scripts()}
     for f in os.listdir(OUT):  # clips for content that no longer exists
         if f.removesuffix(".ogg") not in wanted:
             os.remove(os.path.join(OUT, f))
@@ -216,6 +282,10 @@ def main():
     bert_models.load_model(Languages.JP).float()  # newer transformers load it as float16, the voice wants float32
     files = [hf_hub_download("litagin/style_bert_vits2_jvnv", f"{args.voice}/{f}")
              for f in (VOICES[args.voice], "config.json", "style_vectors.npy")]
+    if args.exam:
+        from faster_whisper import WhisperModel
+        exam(WhisperModel("small", device="cpu", compute_type="int8"), args.only_missing)
+        return
     model = TTSModel(model_path=files[0], config_path=files[1], style_vec_path=files[2], device="cpu")
     made = {}  # the same speech for several keys (あ and ア) is made once
     os.makedirs(os.path.join(ROOT, "build"), exist_ok=True)

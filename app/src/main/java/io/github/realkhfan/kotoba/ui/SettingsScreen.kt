@@ -144,7 +144,7 @@ fun SettingsScreen(store: SettingsStore, progress: Progress, version: String, ba
             title = { Text("Reset progress?") },
             text = {
                 Text(
-                    "Everything you have learned and all review times are deleted." +
+                    "Everything you have learned, all review times and passed exams are deleted, so you start again at N5." +
                         if (backup?.folder != null) " The copy in your backup folder stays as it is until your next lesson, so you can still restore it." else " This can't be undone.",
                 )
             },

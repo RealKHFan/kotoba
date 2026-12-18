@@ -16,6 +16,7 @@ import io.github.realkhfan.kotoba.data.Progress
 import io.github.realkhfan.kotoba.data.Question
 import io.github.realkhfan.kotoba.data.Quiz
 import io.github.realkhfan.kotoba.data.Section
+import io.github.realkhfan.kotoba.data.Srs
 import io.github.realkhfan.kotoba.data.Session
 import io.github.realkhfan.kotoba.data.testLibrary
 import org.junit.Assert.assertEquals
@@ -218,5 +219,47 @@ class ScreensTest {
         }
         compose.onNode(androidx.compose.ui.test.hasSetTextAction()).performTextInput("toshokan")
         compose.onRoot().captureRoboImage("src/test/screenshots/18-quiz-typed.png")
+    }
+    /** Every N5 item known for a week: the level card offers the exam. */
+    private fun readyForN5() = Progress(null).apply {
+        val n5 = lib.all.filter { it.level == 5 }
+        learn(n5, now - 30 * 24 * hour)
+        n5.forEach { item -> repeat(Srs.WEEK_LEVEL - 1) { answer(item, true, now - 20 * 24 * hour) } }
+        learn(lib.words.filter { it.level == 4 }.take(20), now - hour)
+    }
+
+    @Test fun homeExamReady() = shot("26-home-exam-ready") { HomeScreen(lib, readyForN5(), now) {} }
+
+    @Test fun wordsLockedLevel() {
+        shot("27-words-n4-locked") { SectionScreen(Section.WORDS, lib, sample(), now, {}, {}) }
+        compose.onNodeWithText("N4").performClick()
+        compose.onRoot().captureRoboImage("src/test/screenshots/27-words-n4-locked.png")
+    }
+
+    @Test fun examIntro() = shot("28-exam-intro") { ExamScreen(5, lib, readyForN5(), {}, { now }, 1L) }
+
+    @Test fun examQuestions() {
+        val qs = io.github.realkhfan.kotoba.data.Exam.make(lib, 5, Random(1L))
+        shot("29-exam-kanji") { ExamScreen(5, lib, readyForN5(), {}, { now }, 1L) }
+        compose.onNodeWithText("Start the exam").performClick()
+        compose.onNodeWithText("2  ${qs[0].options[1]}").performClick()
+        compose.onRoot().captureRoboImage("src/test/screenshots/29-exam-kanji.png")
+        val reading = qs.indexOfFirst { it.part == io.github.realkhfan.kotoba.data.Part.READING }
+        val listening = qs.indexOfFirst { it.part == io.github.realkhfan.kotoba.data.Part.LISTENING }
+        repeat(reading) { compose.onNodeWithText("Next").performClick() }
+        compose.onRoot().captureRoboImage("src/test/screenshots/30-exam-reading.png")
+        repeat(listening - reading) { compose.onNodeWithText("Next").performClick() }
+        compose.onRoot().captureRoboImage("src/test/screenshots/31-exam-listening.png")
+    }
+
+    @Test fun examResult() {
+        val spec = io.github.realkhfan.kotoba.data.ExamSpec.of(5)
+        val qs = io.github.realkhfan.kotoba.data.Exam.make(lib, 5, Random(2L))
+        // Mostly right, two vocabulary and one listening question missed.
+        val answers = qs.mapIndexed { i, q -> if (i in setOf(1, 5) || i == qs.lastIndex) (q.answer + 1) % q.options.size else q.answer }
+        val result = io.github.realkhfan.kotoba.data.Exam.score(spec, qs, answers, now)
+        shot("32-exam-result") {
+            androidx.compose.foundation.layout.Column { ExamResultView(spec, qs, answers.toIntArray(), result) {} }
+        }
     }
 }

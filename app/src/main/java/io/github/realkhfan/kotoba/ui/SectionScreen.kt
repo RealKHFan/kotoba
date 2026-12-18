@@ -7,6 +7,9 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
@@ -15,11 +18,13 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Clear
+import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilledTonalButton
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.ListItem
@@ -55,24 +60,35 @@ import io.github.realkhfan.kotoba.data.Word
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun SectionScreen(section: Section, library: Library, progress: Progress, now: Long, open: (String) -> Unit, back: () -> Unit) {
-    val items = library.items(section)
-    val stats = progress.stats(items, now)
-    val lesson = library.nextLesson(section, LocalSettings.current.lessonSize(section), progress::isLearned)
-    var query by rememberSaveable { mutableStateOf("") }
     val isKana = section == Section.HIRAGANA || section == Section.KATAKANA
+    // 0 shows every level; kana are all N5, so they have no levels to pick.
+    var level by rememberSaveable { mutableStateOf(0) }
+    val all = library.items(section)
+    val items = if (level == 0) all else all.filter { it.level == level }
+    val stats = progress.stats(items, now)
+    val lesson = library.nextLesson(section, LocalSettings.current.lessonSize(section), open = progress::isOpen, learned = progress::isLearned)
+    val waiting = lesson.isEmpty() && all.any { !progress.isLearned(it.key) }
+    var query by rememberSaveable { mutableStateOf("") }
     Scaffold(topBar = { TopAppBar(title = { Text("${section.title}  ${section.japanese}") }, navigationIcon = { BackButton(back) }) }) { padding ->
         LazyColumn(
             contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = padding.calculateTopPadding(), bottom = padding.calculateBottomPadding() + 24.dp),
         ) {
             item {
                 Column(Modifier.padding(vertical = 8.dp)) {
+                    if (!isKana) LevelChips(library.levels.filter { l -> all.any { it.level == l } }, level, progress.unlocked) { level = it }
                     Text(
                         "%,d of %,d learned · %,d mastered".format(stats.learned, stats.total, stats.mastered),
                         style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                     Row(Modifier.padding(top = 12.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                         Button(onClick = { open("lesson:${section.name}") }, enabled = lesson.isNotEmpty(), modifier = Modifier.weight(1f)) {
-                            Text(if (lesson.isEmpty()) "All learned" else "Learn ${lesson.size} new")
+                            Text(
+                                when {
+                                    lesson.isNotEmpty() -> "Learn ${lesson.size} new"
+                                    waiting -> "All N${progress.unlocked} learned"
+                                    else -> "All learned"
+                                },
+                            )
                         }
                         FilledTonalButton(onClick = { open("review:${section.name}") }, enabled = stats.due > 0, modifier = Modifier.weight(1f)) {
                             Text("Review ${stats.due}")
@@ -81,6 +97,18 @@ fun SectionScreen(section: Section, library: Library, progress: Progress, now: L
                     if (lesson.isNotEmpty()) {
                         val next = lesson.first().let { if (it is Grammar) it.title else groupTitle(it) }
                         Text("Next lesson: $next", style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 6.dp))
+                    } else if (waiting) {
+                        Text(
+                            "N${progress.unlocked - 1} lessons open after you pass the N${progress.unlocked} exam on the home screen.",
+                            style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 6.dp),
+                        )
+                    }
+                    if (level != 0 && level < progress.unlocked) {
+                        Text(
+                            "You can look at everything in N$level now. Its lessons and reviews open after the N${level + 1} exam.",
+                            style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            modifier = Modifier.padding(top = 12.dp),
+                        )
                     }
                 }
             }
@@ -98,6 +126,20 @@ fun SectionScreen(section: Section, library: Library, progress: Progress, now: L
                 }
                 itemList(items, query, progress, open)
             }
+        }
+    }
+}
+
+/** All, N5, N4, N3: which levels the list shows. A level not unlocked yet carries a lock but can still be looked at. */
+@Composable
+private fun LevelChips(levels: List<Int>, selected: Int, unlocked: Int, onSelect: (Int) -> Unit) {
+    Row(Modifier.horizontalScroll(rememberScrollState()).padding(bottom = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        FilterChip(selected = selected == 0, onClick = { onSelect(0) }, label = { Text("All") })
+        levels.forEach { l ->
+            FilterChip(
+                selected = selected == l, onClick = { onSelect(l) }, label = { Text("N$l") },
+                leadingIcon = if (l < unlocked) ({ Icon(Icons.Filled.Lock, contentDescription = "Locked", modifier = Modifier.size(16.dp)) }) else null,
+            )
         }
     }
 }

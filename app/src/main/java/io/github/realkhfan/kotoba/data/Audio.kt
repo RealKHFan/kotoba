@@ -27,4 +27,7 @@ object Audio {
     fun filled(sentence: String, answer: String) = sentence.replace("＿＿", answer).substringBefore("(").trim()
 
     fun gap(sentence: String, answer: String) = sentence(filled(sentence, answer))
+
+    /** A listening script of the exam, named by everything it says so a changed script needs a new clip. */
+    fun script(s: Script) = key(s.spoken)
 }

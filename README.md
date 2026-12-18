@@ -27,6 +27,12 @@ Short lessons introduce new things; spaced-repetition reviews bring them back ri
   <img src="docs/screenshots/write-quiz.png" width="200" alt="Writing a kanji from memory">
   <img src="docs/screenshots/meaning-quiz.png" width="200" alt="A typed meaning, with I was right">
 </p>
+<p>
+  <img src="docs/screenshots/level.png" width="200" alt="The N5 level bar, ready for the exam">
+  <img src="docs/screenshots/exam.png" width="200" alt="Exam: how is the underlined word read?">
+  <img src="docs/screenshots/exam-listening.png" width="200" alt="Exam: listening question">
+  <img src="docs/screenshots/exam-result.png" width="200" alt="Exam result with the questions to look at again">
+</p>
 
 ## What's inside
 
@@ -38,9 +44,12 @@ Short lessons introduce new things; spaced-repetition reviews bring them back ri
 | **Katakana** | The same, plus sounds for foreign words like ファ and ティ |
 | **Kanji** | 660 kanji (80 N5, 166 N4, 414 N3) with meanings, on and kun readings, example words and every word in the app that uses them |
 | **Sentences** | 241 everyday sentences with readings, in situations like shopping, work, health and the news |
+| **Exams** | For N5, N4 and N3: six reading texts and fifteen listening scripts each, written for Kotoba within each level's kanji, plus questions made from the words, grammar and sentences above |
 
 ## How it works
 
+- **Levels**: you go through JLPT N5, N4 and N3 in order. The bar at the top of the home screen shows how much of your level you've learned and how much you know well (reviewed up to the one-week step at least once). Once every item of the level is known, its exam opens; passing it opens the next level's lessons and reviews. Every section can still show all levels (All, N5, N4, N3) so you can look ahead. N2 is coming.
+- **Level exams**: a shorter exam with the real JLPT's parts and pass marks: vocabulary (kanji readings, spelling, words in context), grammar (the right form, the ★ word-order question), reading texts and listening (talks with a man's and a woman's voice, and quick replies). It's timed and scored like the real test, out of 180, with a minimum in every part (N5 and N4: 80 and 90 overall, 38 and 19 in the parts; N3: 95, 19 in each part). Afterwards you see your score and every question you missed, with what was said.
 - **Learn**: each section has lessons of a few new items from one topic (by default 10 words, 5 kanji, one grammar point or one kana row). You read the cards, then do a short quiz.
 - **Review**: everything you've learned comes back for review after 4 hours, then 8 hours, 1 day, 2 days, 4 days, a week, 2 weeks, a month and 4 months. A wrong answer moves an item back two steps and asks it again at the end of the session.
 - **Questions** change each time: meaning ↔ Japanese, reading a kanji word, filling the gap in a grammar sentence, putting a sentence back in the right order, listening (hear a word, kana or sentence and say what it was) and writing a kanji or kana from memory. A missed item comes back later in the same session, asked the same way; the kind of question changes from one day's reviews to the next. Not sure? **I don't know** shows the answer instead of a guess, counts as wrong and asks again at the end.
@@ -49,7 +58,7 @@ Short lessons introduce new things; spaced-repetition reviews bring them back ri
 - **Stats**: your streak, the reviews coming up this week, the last two weeks of activity, how far you are in each section and the hard items.
 - **Stroke order**: every kana and kanji page shows the character being written stroke by stroke. **Practice** lets you write it with your finger, tracing or from memory; each stroke is checked for shape, position and direction.
 - **Audio**: every kana, word, kanji example, sentence and grammar example can be played, with natural pitch accent (箸 and 橋 sound different). The clips are in the app, so this works offline.
-- **Backup**: on first start Kotoba asks for a folder and then saves your progress and settings there as `kotoba-progress.txt` after every lesson, review and settings change, so you can back it up however you like (Syncthing, a computer, a USB stick). Pick the same folder after a reinstall or on a new phone and Kotoba offers to restore it. No storage permission is needed: you choose the folder in Android's own file picker.
+- **Backup**: on first start Kotoba asks for a folder and then saves your progress, passed exams and settings there as `kotoba-progress.txt` after every lesson, review and settings change, so you can back it up however you like (Syncthing, a computer, a USB stick). Pick the same folder after a reinstall or on a new phone and Kotoba offers to restore it. No storage permission is needed: you choose the folder in Android's own file picker.
 - **Settings**: theme, lesson sizes, choose/type/mix answers, listening and writing questions, writing help (off: no hints, and missing one stroke four times in a row counts as wrong), romaji on or off, readings above kanji in quizzes, reviews per session, sound on or off, the backup folder, and resetting progress.
 - Kanji are always drawn with Japanese glyphs, even on a phone set to English or German.
 

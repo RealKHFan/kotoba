@@ -1,6 +1,15 @@
 package io.github.realkhfan.kotoba.ui
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.filled.Check
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import io.github.realkhfan.kotoba.data.ExamSpec
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.fillMaxHeight
@@ -61,6 +70,7 @@ fun HomeScreen(library: Library, progress: Progress, now: Long, backupFailing: B
                     IconButton(onClick = { open("settings") }) { Icon(Icons.Filled.Settings, contentDescription = "Settings") }
                 }
             }
+            item { LevelCard(library, progress, open) }
             if (backupFailing) item {
                 Card(
                     onClick = { open("settings") }, modifier = Modifier.fillMaxWidth(),
@@ -104,13 +114,96 @@ fun HomeScreen(library: Library, progress: Progress, now: Long, backupFailing: B
     }
 }
 
+private val levelNames = mapOf(5 to "Beginner", 4 to "Elementary", 3 to "Intermediate", 2 to "Upper intermediate")
+
+/**
+ * Where the learner is on the way from N5 to N2: the current level's items learned and known (reached the
+ * one-week step), and its exam once every item is known. Passing the exam opens the next level.
+ */
+@Composable
+fun LevelCard(library: Library, progress: Progress, open: (String) -> Unit) {
+    val level = progress.unlocked
+    val status = progress.levelStatus(library.all, level)
+    val spec = ExamSpec.of(level)
+    Card(Modifier.fillMaxWidth(), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer)) {
+        Column(Modifier.padding(20.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                (5 downTo 2).forEach { l -> LevelStep(l, passed = l > level, current = l == level) }
+            }
+            if (status.total == 0) {
+                Text("N${level + 1} passed", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 16.dp))
+                Text(
+                    "Everything Kotoba has so far is open. N$level words, kanji and grammar come in a later version.",
+                    style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(top = 4.dp),
+                )
+                return@Column
+            }
+            Text("N$level · ${levelNames[level]}", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 16.dp))
+            Text(
+                "%,d of %,d known for a week · %,d learned".format(status.known, status.total, status.learned),
+                style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(top = 4.dp, bottom = 10.dp),
+            )
+            LevelBar(status.learned.toFloat() / status.total, status.known.toFloat() / status.total, "${status.known} of ${status.total} known, ${status.learned} learned")
+            val last = progress.exam(level)
+            if (status.ready) {
+                Text(
+                    "Every N$level item is known. Take the exam: about ${spec.minutes} minutes, ${spec.questions} questions, pass mark ${spec.pass} of 180.",
+                    style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(top = 12.dp),
+                )
+                Button(onClick = { open("exam:$level") }, modifier = Modifier.padding(top = 12.dp)) { Text("Take the N$level exam") }
+            } else {
+                Text(
+                    "Learn every N$level item and review it up to the one-week step. Then the N$level exam opens; passing it opens N${level - 1}.",
+                    style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 12.dp),
+                )
+            }
+            if (last != null && !last.passed) {
+                Text(
+                    "Last try: ${last.total} of 180 (${spec.scored.zip(last.parts).joinToString(", ") { (s, p) -> "${s.title.lowercase()} $p" }}).",
+                    style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 8.dp),
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun LevelStep(level: Int, passed: Boolean, current: Boolean) {
+    val color = when {
+        passed -> MaterialTheme.colorScheme.primary
+        current -> MaterialTheme.colorScheme.surface
+        else -> MaterialTheme.colorScheme.surface.copy(alpha = 0.5f)
+    }
+    val text = if (passed) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.onSurface
+    Row(
+        Modifier.clip(RoundedCornerShape(50)).background(color).padding(horizontal = 10.dp, vertical = 4.dp)
+            .semantics { contentDescription = "N$level " + if (passed) "passed" else if (current) "current level" else "locked" },
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        if (passed) Icon(Icons.Filled.Check, contentDescription = null, tint = text, modifier = Modifier.size(14.dp).padding(end = 2.dp))
+        Text("N$level", style = MaterialTheme.typography.labelLarge, color = if (current || passed) text else text.copy(alpha = 0.6f))
+    }
+}
+
+/** Two bars in one: learned (light) and known for a week (strong). */
+@Composable
+private fun LevelBar(learned: Float, known: Float, description: String) {
+    Box(
+        Modifier.fillMaxWidth().height(10.dp).clip(RoundedCornerShape(50)).background(MaterialTheme.colorScheme.surface)
+            .semantics { contentDescription = description },
+    ) {
+        Box(Modifier.fillMaxWidth(learned.coerceIn(0f, 1f)).fillMaxHeight().background(MaterialTheme.colorScheme.primary.copy(alpha = 0.35f)))
+        Box(Modifier.fillMaxWidth(known.coerceIn(0f, 1f)).fillMaxHeight().background(MaterialTheme.colorScheme.primary))
+    }
+}
+
 @Composable
 private fun ReviewCard(stats: Stats, nextIn: Long?, onReview: () -> Unit) {
     Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.tertiaryContainer)) {
         Column(Modifier.fillMaxWidth().padding(20.dp)) {
             when {
                 stats.due > 0 -> {
-                    Text(if (stats.due == 1) "1 review waiting" else "${stats.due} reviews waiting", style = MaterialTheme.typography.titleLarge)
+                    Text(if (stats.due == 1) "1 review waiting" else "%,d reviews waiting".format(stats.due), style = MaterialTheme.typography.titleLarge)
                     Text("Each right answer moves an item up a level.", style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(top = 4.dp))
                     Button(onClick = onReview, modifier = Modifier.padding(top = 16.dp)) { Text("Start reviews") }
                 }

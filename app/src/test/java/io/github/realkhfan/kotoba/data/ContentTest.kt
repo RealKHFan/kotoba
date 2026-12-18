@@ -95,4 +95,26 @@ class ContentTest {
         assertTrue(lib.kanji.count { it.key in also } > lib.kanji.size / 2)
         assertEquals(listOf("please (go ahead); here you are", "here you go; go ahead; after you; here"), lib.meanings(lib.words.first { it.written == "どうぞ" }))
     }
+    @Test fun examTextsStayWithinTheirLevel() {
+        val kanjiUpTo = { level: Int -> lib.kanji.filter { it.level >= level }.map { it.char.single() }.toSet() }
+        fun isKanji(c: Char) = c in '\u3400'..'\u9FFF'
+        for (level in listOf(5, 4, 3)) {
+            val allowed = kanjiUpTo(level)
+            val passages = lib.passages.filter { it.level == level }
+            val scripts = lib.scripts.filter { it.level == level }
+            assertTrue("N$level reading texts", passages.size >= 6)
+            assertTrue("N$level talks", scripts.count { it.ask != null } >= 10)
+            assertTrue("N$level replies", scripts.count { it.ask == null } >= 4)
+            // What is shown on screen uses only kanji of the level and easier ones, as the real test does.
+            val shown = passages.flatMap { p -> listOf(p.text) + p.questions.flatMap { (q, o) -> listOf(q) + o } } + scripts.flatMap { it.options }
+            shown.forEach { text ->
+                val above = text.filter { isKanji(it) && it !in allowed }
+                assertTrue("N$level: $above in $text", above.isEmpty())
+            }
+            (passages.flatMap { it.questions.map { q -> q.second } } + scripts.map { it.options }).forEach { o ->
+                assertEquals("repeated option in $o", o.size, o.toSet().size)
+            }
+        }
+        assertEquals(lib.scripts.size, lib.scripts.map { it.id }.toSet().size)
+    }
 }

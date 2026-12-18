@@ -49,7 +49,7 @@ fun rememberBackupActions(backup: Backup, progress: Progress, settings: Settings
     // A backup waiting for an answer. tree null: restoring from the folder already in use.
     var offer by remember { mutableStateOf<Pair<Uri?, Found>?>(null) }
     fun restore(found: Found) {
-        progress.replaceAll(found.states, found.days)
+        progress.replaceAll(found.states, found.days, found.known, found.exams)
         if (found.settings.isNotEmpty()) settings?.let { it.replace(Settings.from(found.settings, it.value)) }
     }
     fun start(tree: Uri, found: Found?) = scope.launch {

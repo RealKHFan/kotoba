@@ -1,6 +1,7 @@
 package io.github.realkhfan.kotoba.data
 
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Rule
@@ -99,9 +100,57 @@ class SrsTest {
         p.learn(items.drop(2), today)
         assertEquals(3, p.streak(today))
         assertEquals(0, p.streak(today + 2 * day)) // a missed day breaks it
-        val f = p.forecast(today)
+        val f = p.forecast(items, today)
         assertEquals(7, f.size)
         assertEquals(3, f.sum()) // all three are due within 4 hours of learning, today or the overdue ones
         assertEquals(Day(0, 0, 1), p.day(p.date(today)))
+    }
+    @Test fun aWeekOnceCountsAsKnownEvenAfterAMiss() {
+        val p = Progress(null) { it.run() }
+        val item = testLibrary.hiragana.first()
+        p.learn(listOf(item), 0)
+        repeat(Srs.WEEK_LEVEL - 2) { p.answer(item, true, 0) }
+        assertFalse(p.isKnown(item.key))
+        p.answer(item, true, 0)
+        assertTrue(p.isKnown(item.key))
+        p.answer(item, false, 0) // down two levels, but it was known for a week once
+        assertTrue(p[item.key]!!.level < Srs.WEEK_LEVEL)
+        assertTrue(p.isKnown(item.key))
+        assertEquals(LevelStatus(5, 1, 1, 1), p.levelStatus(listOf(item), 5))
+    }
+
+    @Test fun levelsOpenOneExamAtATime() {
+        val p = Progress(null) { it.run() }
+        val n4 = testLibrary.words.first { it.level == 4 }
+        val n5 = testLibrary.words.first { it.level == 5 }
+        assertEquals(5, p.unlocked)
+        p.learn(listOf(n4, n5), 0)
+        assertEquals(listOf(n5), p.due(listOf(n4, n5), Long.MAX_VALUE)) // N4 reviews wait for the N5 exam
+        assertEquals(1, p.stats(listOf(n4, n5), Long.MAX_VALUE).due)
+        p.recordExam(5, ExamResult(1, false, listOf(70, 30)))
+        assertEquals(5, p.unlocked)
+        p.recordExam(5, ExamResult(2, true, listOf(100, 50)))
+        assertEquals(4, p.unlocked)
+        p.recordExam(5, ExamResult(3, false, listOf(0, 0)))
+        assertTrue("a pass stays a pass", p.exam(5)!!.passed)
+        assertEquals(listOf(n4, n5), p.due(listOf(n4, n5), Long.MAX_VALUE))
+        assertEquals(setOf(5, 4), testLibrary.all.filter(p::isOpen).map { it.level }.toSet())
+        p.reset()
+        assertEquals(5, p.unlocked)
+        assertTrue(testLibrary.nextLesson(Section.WORDS, 1000, open = p::isOpen) { false }.all { it.level == 5 })
+    }
+
+    @Test fun knownItemsAndExamsSurviveTheFileAndTheBackup() {
+        val states = mapOf("h:あ" to SrsState(4, 10, 1))
+        val exams = mapOf(5 to ExamResult(123, true, listOf(101, 44)), 4 to ExamResult(456, false, listOf(60, 12)))
+        val text = Progress.encode(states, emptyMap(), setOf("h:あ"), exams)
+        assertEquals(states, Progress.decode(text))
+        assertEquals(setOf("h:あ"), Progress.decodeKnown(text))
+        assertEquals(exams, Progress.decodeExams(text))
+        val found = Backup.parse(text.toByteArray())!!
+        assertEquals(exams, found.exams)
+        assertEquals(setOf("h:あ"), found.known)
+        // Lines older versions wrote still load, and damaged exam lines are skipped.
+        assertTrue(Progress.decodeExams("@exam\t5\tx\t1\t1,2\n@exam\t9\t1\t1\t1").isEmpty())
     }
 }

@@ -19,6 +19,8 @@ enum class Stage(val label: String) { NEW("New"), LEARNING("Learning"), KNOWN("K
 
 object Srs {
     const val MAX_LEVEL = 9
+    /** The level whose wait is one week: an item that got here once counts as known for the level exam. */
+    const val WEEK_LEVEL = 6
     private const val HOUR = 3_600_000L
     // Wait after reaching each level: 4 h, 8 h, 1 d, 2 d, 4 d, 1 w, 2 w, 1 month, 4 months.
     private val waitHours = longArrayOf(0, 4, 8, 24, 48, 96, 168, 336, 720, 2880)
@@ -44,6 +46,16 @@ object Srs {
 
 data class Stats(val total: Int, val learned: Int, val due: Int, val mastered: Int)
 
+/** One try at a level exam: when, whether it passed, and the score of each scored part (see [ExamSpec]). */
+data class ExamResult(val time: Long, val passed: Boolean, val parts: List<Int>) {
+    val total get() = parts.sum()
+}
+
+/** How far one JLPT level is: its items, how many are learned, and how many reached the one-week step at least once. */
+data class LevelStatus(val level: Int, val total: Int, val learned: Int, val known: Int) {
+    val ready get() = total > 0 && known == total
+}
+
 /** What happened on one day: reviews answered (and how many right the first time), new items learned. */
 data class Day(val reviews: Int = 0, val right: Int = 0, val learned: Int = 0) {
     val active get() = reviews + learned > 0
@@ -61,6 +73,9 @@ class Progress(
 ) {
     private val states = mutableStateMapOf<String, SrsState>()
     private val days = mutableStateMapOf<String, Day>()
+    // Items that reached the one-week step at least once. A miss later doesn't take that back.
+    private val known = mutableStateMapOf<String, Boolean>()
+    private val exams = mutableStateMapOf<Int, ExamResult>()
 
     /** Called on the writer thread with the file's text after each save, to keep a copy elsewhere (see [Backup]). */
     @Volatile var copyTo: ((String) -> Unit)? = null
@@ -76,6 +91,8 @@ class Progress(
             val text = f.readText()
             states.putAll(decode(text))
             days.putAll(decodeDays(text))
+            decodeKnown(text).forEach { known[it] = true }
+            exams.putAll(decodeExams(text))
         } catch (e: IOException) {
             // Keep the unreadable file aside instead of overwriting it on the next save.
             f.renameTo(File(f.parentFile, f.name + ".unreadable"))
@@ -97,56 +114,99 @@ class Progress(
 
     fun answer(item: Item, correct: Boolean, now: Long) {
         val s = states[item.key] ?: return
-        states[item.key] = Srs.answer(s, correct, now)
+        val next = Srs.answer(s, correct, now)
+        states[item.key] = next
+        if (next.level >= Srs.WEEK_LEVEL) known[item.key] = true
         record(now) { it.copy(reviews = it.reviews + 1, right = it.right + if (correct) 1 else 0) }
         save()
     }
 
-    /** Forgets everything learned (the day log too). */
+    /** Reached the one-week step at least once (items from before 0.5.0 count if they are there now). */
+    fun isKnown(key: String) = known[key] == true || (states[key]?.level ?: 0) >= Srs.WEEK_LEVEL
+
+    fun exam(level: Int): ExamResult? = exams[level]
+
+    /** The easiest level not passed yet: lessons and reviews are open for it and everything easier. N5 first, N2 after N3. */
+    val unlocked: Int get() {
+        var level = 5
+        while (level > 2 && exams[level]?.passed == true) level--
+        return level
+    }
+
+    fun isOpen(item: Item) = item.level >= unlocked
+
+    /** A passed exam stays passed: a later try can't take it back. */
+    fun recordExam(level: Int, result: ExamResult) {
+        if (exams[level]?.passed == true) return
+        exams[level] = result
+        save()
+    }
+
+    fun levelStatus(items: List<Item>, level: Int): LevelStatus {
+        val mine = items.filter { it.level == level }
+        return LevelStatus(level, mine.size, mine.count { it.key in states }, mine.count { isKnown(it.key) })
+    }
+
+    /** Forgets everything learned (the day log and exams too). */
     fun reset() {
         states.clear()
         days.clear()
+        known.clear()
+        exams.clear()
         save()
     }
 
     /** Replaces everything with what a backup holds. */
-    fun replaceAll(restored: Map<String, SrsState>, restoredDays: Map<String, Day> = emptyMap()) {
+    fun replaceAll(
+        restored: Map<String, SrsState>,
+        restoredDays: Map<String, Day> = emptyMap(),
+        restoredKnown: Set<String> = emptySet(),
+        restoredExams: Map<Int, ExamResult> = emptyMap(),
+    ) {
         states.clear()
         states.putAll(restored)
         days.clear()
         days.putAll(restoredDays)
+        known.clear()
+        restoredKnown.forEach { known[it] = true }
+        exams.clear()
+        exams.putAll(restoredExams)
         save()
     }
 
+    private fun text() = encode(states.toMap(), days.toMap(), known.keys.toSet(), exams.toMap())
+
     /** Copies the current progress now, e.g. into a newly chosen backup folder or after a settings change. */
     fun copyNow() {
-        val text = encode(states.toMap(), days.toMap())
+        val text = text()
         if (states.isNotEmpty()) io.execute { copyTo?.invoke(text) }
     }
 
-    fun due(items: List<Item>, now: Long): List<Item> = items.filter { item -> states[item.key]?.let { it.due <= now } == true }
+    /** Due items of open levels; items of a level not unlocked yet wait. */
+    fun due(items: List<Item>, now: Long): List<Item> = items.filter { item -> isOpen(item) && states[item.key]?.let { it.due <= now } == true }
 
-    fun hard(items: List<Item>): List<Item> = items.filter { Srs.isHard(states[it.key]) }
+    fun hard(items: List<Item>): List<Item> = items.filter { isOpen(it) && Srs.isHard(states[it.key]) }
 
+    /** Counts of [items]; due only counts open levels. */
     fun stats(items: List<Item>, now: Long): Stats {
         var learned = 0; var due = 0; var mastered = 0
         for (item in items) {
             val s = states[item.key] ?: continue
             learned++
-            if (s.due <= now) due++
+            if (s.due <= now && isOpen(item)) due++
             if (Srs.stage(s) == Stage.MASTERED) mastered++
         }
         return Stats(items.size, learned, due, mastered)
     }
 
-    /** The earliest due time still in the future among [items], or null. */
-    fun nextDue(items: List<Item>, now: Long): Long? = items.mapNotNull { states[it.key]?.due }.filter { it > now }.minOrNull()
+    /** The earliest due time still in the future among the open [items], or null. */
+    fun nextDue(items: List<Item>, now: Long): Long? = items.filter(::isOpen).mapNotNull { states[it.key]?.due }.filter { it > now }.minOrNull()
 
-    /** Reviews due on each of the next [count] days; today includes everything already due. */
-    fun forecast(now: Long, count: Int = 7): List<Int> {
+    /** Reviews of the open [items] due on each of the next [count] days; today includes everything already due. */
+    fun forecast(items: List<Item>, now: Long, count: Int = 7): List<Int> {
         val today = date(now)
         val out = IntArray(count)
-        for (s in states.values) {
+        for (s in items.filter(::isOpen).mapNotNull { states[it.key] }) {
             val offset = (date(s.due).toEpochDay() - today.toEpochDay()).toInt().coerceAtLeast(0)
             if (offset < count) out[offset]++
         }
@@ -164,7 +224,7 @@ class Progress(
 
     private fun save() {
         val f = file ?: return
-        val text = encode(states.toMap(), days.toMap())
+        val text = text()
         // Nothing learned (after a reset) isn't copied, so the backup can still undo a reset until the next lesson.
         val copy = states.isNotEmpty()
         io.execute {
@@ -177,13 +237,40 @@ class Progress(
         const val HEADER_PREFIX = "# kotoba progress"
         private const val HEADER = "$HEADER_PREFIX 2"
         private const val DAY = "@day"
+        private const val KNOWN = "@known"
+        private const val EXAM = "@exam"
 
-        /** One line per item (key, level, due, misses), then one "@day" line per day with activity. */
-        fun encode(states: Map<String, SrsState>, days: Map<String, Day> = emptyMap()): String =
+        /**
+         * One line per item (key, level, due, misses), then one "@day" line per day with activity, "@known" lines
+         * for items that reached the one-week step, and one "@exam" line per level tried (time, passed, part scores).
+         * Older versions skip the "@" lines they don't know.
+         */
+        fun encode(
+            states: Map<String, SrsState>,
+            days: Map<String, Day> = emptyMap(),
+            known: Set<String> = emptySet(),
+            exams: Map<Int, ExamResult> = emptyMap(),
+        ): String =
             (listOf(HEADER) +
                 states.entries.sortedBy { it.key }.map { (k, s) -> "$k\t${s.level}\t${s.due}\t${s.misses}" } +
-                days.entries.filter { it.value.active }.sortedBy { it.key }.map { (d, v) -> "$DAY\t$d\t${v.reviews}\t${v.right}\t${v.learned}" })
+                days.entries.filter { it.value.active }.sortedBy { it.key }.map { (d, v) -> "$DAY\t$d\t${v.reviews}\t${v.right}\t${v.learned}" } +
+                known.sorted().map { "$KNOWN\t$it" } +
+                exams.entries.sortedByDescending { it.key }.map { (level, e) ->
+                    "$EXAM\t$level\t${e.time}\t${if (e.passed) 1 else 0}\t${e.parts.joinToString(",")}"
+                })
                 .joinToString("\n", postfix = "\n")
+
+        fun decodeKnown(text: String): Set<String> = text.lineSequence().map { it.split('\t') }
+            .filter { it.size == 2 && it[0] == KNOWN && it[1].isNotEmpty() }.map { it[1] }.toSet()
+
+        fun decodeExams(text: String): Map<Int, ExamResult> = text.lineSequence().mapNotNull { line ->
+            val f = line.split('\t')
+            if (f.size != 5 || f[0] != EXAM) return@mapNotNull null
+            val level = f[1].toIntOrNull()?.takeIf { it in 1..5 } ?: return@mapNotNull null
+            val time = f[2].toLongOrNull() ?: return@mapNotNull null
+            val parts = f[4].split(',').map { it.toIntOrNull()?.takeIf { p -> p in 0..120 } ?: return@mapNotNull null }
+            level to ExamResult(time, f[3] == "1", parts)
+        }.toMap()
 
         /** Skips lines it can't read, so one damaged line doesn't lose the rest. Version 1 lines have no misses column. */
         fun decode(text: String): Map<String, SrsState> = text.lineSequence().mapNotNull { line ->

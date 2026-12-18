@@ -92,7 +92,7 @@ fun StatsScreen(library: Library, progress: Progress, now: Long, open: (String) 
             }
 
             SectionLabel("Reviews coming up")
-            val forecast = progress.forecast(now)
+            val forecast = progress.forecast(library.all, now)
             val locale = LocalConfiguration.current.locales[0]
             val dayNames = forecast.indices.map { if (it == 0) "Today" else today.plusDays(it.toLong()).dayOfWeek.getDisplayName(TextStyle.SHORT, locale) }
             Bars(forecast, dayNames, colors.primary) { v, label -> "$label: $v reviews" }

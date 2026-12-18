@@ -20,6 +20,8 @@ data class Found(
     val states: Map<String, SrsState>,
     val days: Map<String, Day> = emptyMap(),
     val settings: Map<String, String> = emptyMap(),
+    val known: Set<String> = emptySet(),
+    val exams: Map<Int, ExamResult> = emptyMap(),
     val savedAt: Long = 0L,
     val folderName: String = "",
 )
@@ -186,7 +188,7 @@ class Backup(private val context: Context, private val prefs: SharedPreferences)
             val text = bytes?.toString(Charsets.UTF_8) ?: return null
             if (!text.startsWith(Progress.HEADER_PREFIX)) return null
             val settings = text.lineSequence().map { it.split('\t') }.filter { it.size == 3 && it[0] == SETTING }.associate { it[1] to it[2] }
-            return Found(Progress.decode(text), Progress.decodeDays(text), settings)
+            return Found(Progress.decode(text), Progress.decodeDays(text), settings, Progress.decodeKnown(text), Progress.decodeExams(text))
         }
     }
 }

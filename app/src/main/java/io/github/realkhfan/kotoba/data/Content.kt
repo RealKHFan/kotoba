@@ -185,6 +185,65 @@ object Parser {
         return out
     }
 
+    /**
+     * Reading texts and listening scripts for one level's exam. "= read <id>" starts a text ("text:" lines, then
+     * "q: question|right|wrong|..."), "= talk <id>" a talk ("ask:" the question, "say: F|..." lines, "opt: right|wrong|..."),
+     * "= reply <id>" one line to answer ("say:" and "opt:").
+     */
+    fun exam(text: String, level: Int): Pair<List<Passage>, List<Script>> {
+        val passages = mutableListOf<Passage>()
+        val scripts = mutableListOf<Script>()
+        var kind: String? = null
+        var id = ""
+        val body = mutableListOf<String>()
+        val questions = mutableListOf<Pair<String, List<String>>>()
+        val lines = mutableListOf<Line>()
+        var ask: String? = null
+        var options = emptyList<String>()
+        fun flush() {
+            when (kind) {
+                null -> return
+                "read" -> {
+                    require(body.isNotEmpty() && questions.isNotEmpty()) { "Reading $id needs text and questions" }
+                    passages += Passage(id, level, body.joinToString("\n"), questions.toList())
+                }
+                else -> {
+                    require(lines.isNotEmpty() && options.size >= 3) { "Script $id needs lines and options" }
+                    require((kind == "talk") == (ask != null)) { "Script $id: a talk asks a question, a reply doesn't" }
+                    scripts += Script(id, level, lines.toList(), ask, options)
+                }
+            }
+            kind = null; body.clear(); questions.clear(); lines.clear(); ask = null; options = emptyList()
+        }
+        for (line in text.lineSequence().map(String::trim)) {
+            when {
+                isComment(line) || line.startsWith("## ") -> Unit
+                line.startsWith("= ") -> {
+                    flush()
+                    val f = line.removePrefix("= ").split(' ')
+                    require(f.size == 2 && f[0] in setOf("read", "talk", "reply")) { "Bad exam block: $line" }
+                    kind = f[0]; id = f[1]
+                }
+                line.startsWith("text: ") -> body += line.removePrefix("text: ")
+                line.startsWith("q: ") -> {
+                    val f = line.removePrefix("q: ").split('|')
+                    require(f.size in 4..5) { "Bad reading question: $line" }
+                    questions += f[0] to f.drop(1)
+                }
+                line.startsWith("ask: ") -> ask = line.removePrefix("ask: ")
+                line.startsWith("say: ") -> {
+                    val f = line.removePrefix("say: ").split('|')
+                    require(f.size == 2 && f[0].length == 1 && f[0][0] in "NFM") { "Bad script line: $line" }
+                    lines += Line(f[0][0], f[1])
+                }
+                line.startsWith("opt: ") -> options = line.removePrefix("opt: ").split('|')
+                else -> error("Bad exam line: $line")
+            }
+        }
+        flush()
+        return passages to scripts
+    }
+
     /** More English answers for typed meanings, by item key: "w:どうぞ|どうぞ\there you go; go ahead". */
     fun also(text: String): Map<String, String> = text.lineSequence().map(String::trim)
         .filter { it.isNotEmpty() && !it.startsWith("#") }
@@ -202,7 +261,12 @@ class Library(
     val grammar: List<Grammar>,
     private val strokes: Map<String, List<Stroke>> = emptyMap(),
     private val also: Map<String, String> = emptyMap(),
+    val passages: List<Passage> = emptyList(),
+    val scripts: List<Script> = emptyList(),
 ) {
+    /** JLPT levels that have content, easiest first: 5, 4, 3. */
+    val levels: List<Int> by lazy { all.map { it.level }.distinct().sortedDescending() }
+
     val hiragana = KanaChart.items(Section.HIRAGANA)
     val katakana = KanaChart.items(Section.KATAKANA)
 
@@ -219,9 +283,9 @@ class Library(
     val byKey: Map<String, Item> by lazy { all.associateBy { it.key } }
     private val kanjiByChar by lazy { kanji.associateBy { it.char } }
 
-    /** The next unlearned items, kept within one group so a lesson stays on one topic. */
-    fun nextLesson(section: Section, size: Int = section.lessonSize, learned: (String) -> Boolean): List<Item> {
-        val items = items(section)
+    /** The next unlearned items of open levels, kept within one group so a lesson stays on one topic. */
+    fun nextLesson(section: Section, size: Int = section.lessonSize, open: (Item) -> Boolean = { true }, learned: (String) -> Boolean): List<Item> {
+        val items = items(section).filter(open)
         val first = items.indexOfFirst { !learned(it.key) }
         if (first < 0) return emptyList()
         val group = items[first].group
@@ -277,13 +341,18 @@ class Library(
     fun wordsStartingWith(kana: Kana): List<Word> = words.filter { it.reading.startsWith(kana.char) }
 
     companion object {
-        fun load(open: (String) -> String) = Library(
-            Parser.words(open("words.txt")),
-            Parser.kanji(open("kanji.txt")),
-            Parser.sentences(open("sentences.txt")),
-            listOf("grammar-n5.txt", "grammar-n4.txt", "grammar-n3.txt").flatMap { Parser.grammar(open(it)) },
-            Strokes.parse(open("strokes.txt")),
-            Parser.also(open("also.txt")),
-        )
+        fun load(open: (String) -> String): Library {
+            val exams = listOf(5, 4, 3).map { Parser.exam(open("exam-n$it.txt"), it) }
+            return Library(
+                Parser.words(open("words.txt")),
+                Parser.kanji(open("kanji.txt")),
+                Parser.sentences(open("sentences.txt")),
+                listOf("grammar-n5.txt", "grammar-n4.txt", "grammar-n3.txt").flatMap { Parser.grammar(open(it)) },
+                Strokes.parse(open("strokes.txt")),
+                Parser.also(open("also.txt")),
+                exams.flatMap { it.first },
+                exams.flatMap { it.second },
+            )
+        }
     }
 }

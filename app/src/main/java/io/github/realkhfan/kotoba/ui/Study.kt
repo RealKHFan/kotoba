@@ -103,7 +103,7 @@ private fun CloseButton(onClick: () -> Unit) {
 fun LessonScreen(section: Section, library: Library, progress: Progress, open: (String) -> Unit, close: () -> Unit) {
     val settings = LocalSettings.current
     val speaker = LocalSpeaker.current
-    val items = remember { library.nextLesson(section, settings.lessonSize(section), progress::isLearned) }
+    val items = remember { library.nextLesson(section, settings.lessonSize(section), open = progress::isOpen, learned = progress::isLearned) }
     if (items.isEmpty()) {
         LaunchedEffect(Unit) { close() }
         return

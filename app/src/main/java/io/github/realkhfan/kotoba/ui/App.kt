@@ -34,7 +34,7 @@ import io.github.realkhfan.kotoba.data.Srs
 
 /**
  * Screens are routes on a small back stack: "home", "section:WORDS", "item:<key>", "lesson:WORDS",
- * "review:WORDS" or "review:all", "write:<characters>", "settings", "stats" and "practice:hard". The stack and each screen's saved state survive process death.
+ * "review:WORDS" or "review:all", "write:<characters>", "settings", "stats", "practice:hard" and "exam:5". The stack and each screen's saved state survive process death.
  */
 @Composable
 fun KotobaApp(
@@ -87,6 +87,7 @@ private fun Screens(library: Library, progress: Progress, settings: SettingsStor
             "settings" -> SettingsScreen(settings, progress, version, backup, back)
             "stats" -> StatsScreen(library, progress, now, open, back)
             "practice" -> PracticeScreen(library, progress, back)
+            "exam" -> ExamScreen(arg.toInt(), library, progress, back)
             "review" -> ReviewScreen(Section.entries.firstOrNull { it.name == arg }, library, progress, now, back)
             else -> {
                 HomeScreen(library, progress, now, backup?.failing == true, open)
