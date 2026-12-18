@@ -32,6 +32,8 @@ from style_bert_vits2.tts_model import TTSModel
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ASSETS = os.path.join(ROOT, "app", "src", "main", "assets")
 OUT = os.path.join(ASSETS, "audio")
+# JLPT levels with content, easiest first; a level's grammar and exam files are read when they exist.
+LEVELS = (5, 4, 3, 2)
 KANA_KT = os.path.join(ROOT, "app", "src", "main", "java", "io", "github", "realkhfan", "kotoba", "data", "Kana.kt")
 VOICES = {
     "jvnv-F1-jp": "jvnv-F1-jp_e160_s14000.safetensors",
@@ -103,7 +105,7 @@ def clips():
             continue
         ja, reading, _ = line.split("|")
         out[ja.replace(" ", "")] = (spoken(ja.replace(" ", ""), reading.replace(" ", "")), False)
-    for name in ("grammar-n5.txt", "grammar-n4.txt", "grammar-n3.txt"):
+    for name in [f"grammar-n{n}.txt" for n in LEVELS if os.path.exists(os.path.join(ASSETS, f"grammar-n{n}.txt"))]:
         for line in lines(name):
             if line.startswith("ex: "):
                 ja, reading, _ = [x.strip() for x in line[4:].split("|")]
@@ -180,7 +182,7 @@ def exam_scripts():
     """The listening scripts in exam-n5/n4/n3.txt as (name, ask, [(speaker, text)]). The name is the key of what
     is said, the same as Script.spoken in data/Exam.kt: the question, every "S:line", the question again."""
     out = []
-    for level in (5, 4, 3):
+    for level in [n for n in LEVELS if os.path.exists(os.path.join(ASSETS, f"exam-n{n}.txt"))]:
         kind, ask, said = None, None, []
         def flush():
             if kind in ("talk", "reply"):

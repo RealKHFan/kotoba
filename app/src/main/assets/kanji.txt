@@ -125,7 +125,7 @@
 心|heart; mind|シン|こころ|心 こころ heart; 心配 しんぱい worry
 力|power|リョク、リキ|ちから|力 ちから power
 病|illness|ビョウ|や.む|病気 びょうき illness; 病院 びょういん hospital
-医|medicine|イ||医者 いしゃ doctor; 医学 いがく medicine (field)
+医|doctor; medicine (field)|イ||医者 いしゃ doctor; 医学 いがく medicine (field)
 
 ## 4 Time & seasons
 朝|morning|チョウ|あさ|朝 あさ morning; 毎朝 まいあさ every morning
@@ -284,6 +284,10 @@
 旅|trip|リョ|たび|旅行 りょこう trip
 銀|silver|ギン||銀行 ぎんこう bank
 
+## 4 Everyday kanji
+門|gate|モン|かど、と|門 もん gate; 専門 せんもん specialty, major; 専門学校 せんもんがっこう vocational school
+声|voice|セイ、ショウ|こえ|声 こえ voice
+
 ## 3 People
 夫|husband; man|フ、フウ|おっと|夫 おっと (my) husband; 夫婦 ふうふ married couple
 妻|wife|サイ|つま|妻 つま (my) wife; 夫妻 ふさい husband and wife
@@ -373,7 +377,7 @@
 未|not yet|ミ、ビ|いま.だ、ま.だ|未来 みらい the future
 過|pass; excess|カ|す.ぎる、す.ごす|過ぎる すぎる to pass; 過去 かこ the past
 現|appear; present|ゲン|あらわ.れる、あらわ.す|現れる あらわれる to appear; 現在 げんざい the present
-末|end|マツ、バツ|すえ|月末 げつまつ end of the month; 週末 しゅうまつ weekend
+末|end (of a period); tip|マツ、バツ|すえ|月末 げつまつ end of the month; 週末 しゅうまつ weekend
 初|first|ショ|はじ.め、はじ.めて、はつ|初めて はじめて for the first time; 最初 さいしょ first
 最|most|サイ|もっと.も|最近 さいきん recently; 最後 さいご last
 次|next|ジ、シ|つ.ぐ、つぎ|次 つぎ next; 次々 つぎつぎ one after another
@@ -381,7 +385,7 @@
 刻|carve; time|コク|きざ.む|時刻 じこく time; 遅刻 ちこく being late
 秒|second (time)|ビョウ||一秒 いちびょう one second
 遅|late; slow|チ|おく.れる、おそ.い|遅い おそい slow, late; 遅れる おくれる to be late
-晩|evening|バン||今晩 こんばん tonight; 晩ご飯 ばんごはん dinner
+晩|night; evening|バン||今晩 こんばん tonight; 晩ご飯 ばんごはん dinner
 頃|time; about|ケイ|ころ|頃 ころ time; 日頃 ひごろ usually
 暦|calendar|レキ|こよみ|西暦 せいれき Western calendar
 
@@ -390,7 +394,7 @@
 寒|cold (weather)|カン|さむ.い|寒い さむい cold
 暖|warm|ダン|あたた.か、あたた.かい、あたた.める|暖かい あたたかい warm; 暖房 だんぼう heating
 冷|cool; cold|レイ|つめ.たい、ひ.える、ひ.やす、さ.める|冷たい つめたい cold; 冷蔵庫 れいぞうこ refrigerator
-温|warm|オン|あたた.か、あたた.かい、あたた.める|温度 おんど temperature; 温める あたためる to warm up
+温|warm (to the touch); temperature|オン|あたた.か、あたた.かい、あたた.める|温度 おんど temperature; 温める あたためる to warm up
 晴|clear up|セイ|は.れる、は.らす|晴れる はれる to be sunny; 晴れ はれ clear weather
 曇|cloudy|ドン|くも.る|曇る くもる to get cloudy; 曇り くもり cloudy weather
 雪|snow|セツ|ゆき|雪 ゆき snow
@@ -561,7 +565,7 @@
 収|income; obtain|シュウ|おさ.める、おさ.まる|収入 しゅうにゅう income
 貯|save|チョ||貯金 ちょきん savings
 預|deposit|ヨ|あず.ける、あず.かる|預ける あずける to leave in someone's care
-貿|trade|ボウ||貿易 ぼうえき trade
+貿|foreign trade|ボウ||貿易 ぼうえき trade
 輸|transport|ユ||輸出 ゆしゅつ export; 輸入 ゆにゅう import
 職|job|ショク||職業 しょくぎょう occupation; 就職 しゅうしょく getting a job
 務|duty; work|ム|つと.める|事務所 じむしょ office; 勤務 きんむ work
@@ -584,7 +588,7 @@
 伝|convey|デン|つた.わる、つた.える|伝える つたえる to tell; 手伝う てつだう to help
 報|report; reward|ホウ|むく.いる|情報 じょうほう information; 報告 ほうこく report
 告|tell; announce|コク|つ.げる|報告 ほうこく report; 広告 こうこく advertisement
-識|know|シキ||知識 ちしき knowledge; 常識 じょうしき common sense
+識|knowledge; discern|シキ||知識 ちしき knowledge; 常識 じょうしき common sense
 調|investigate; tone|チョウ|しら.べる、ととの.う|調べる しらべる to look up; 調子 ちょうし condition
 査|investigate|サ||調査 ちょうさ survey; 検査 けんさ inspection
 記|write down|キ|しる.す|記事 きじ article; 日記 にっき diary
@@ -592,7 +596,7 @@
 示|show|ジ、シ|しめ.す|示す しめす to show; 指示 しじ instructions
 表|surface; express|ヒョウ|おもて、あらわ.す、あらわ.れる|表す あらわす to express; 発表 はっぴょう presentation
 論|argument; theory|ロン||論文 ろんぶん thesis; 議論 ぎろん discussion
-談|talk|ダン||相談 そうだん consultation; 冗談 じょうだん joke
+談|conversation; talk over|ダン||相談 そうだん consultation; 冗談 じょうだん joke
 決|decide|ケツ|き.める、き.まる|決める きめる to decide; 決心 けっしん determination
 定|fix; decide|テイ、ジョウ|さだ.める|予定 よてい plan; 決定 けってい decision
 届|deliver; reach|カイ|とど.ける、とど.く|届ける とどける to deliver; 届く とどく to reach
@@ -600,7 +604,7 @@
 絡|entwine; contact|ラク|から.む|連絡 れんらく contact
 号|number; sign|ゴウ||番号 ばんごう number; 信号 しんごう traffic light
 番|number; turn|バン||番号 ばんごう number; 順番 じゅんばん order
-返|return|ヘン|かえ.す、かえ.る|返す かえす to return; 返事 へんじ reply
+返|give back; return|ヘン|かえ.す、かえ.る|返す かえす to return; 返事 へんじ reply
 受|receive|ジュ|う.ける、う.かる|受ける うける to receive; 受付 うけつけ reception
 呼|call|コ|よ.ぶ|呼ぶ よぶ to call; 呼吸 こきゅう breathing
 求|request; seek|キュウ|もと.める|求める もとめる to seek; 要求 ようきゅう demand
@@ -617,7 +621,7 @@
 級|class; grade|キュウ||同級生 どうきゅうせい classmate; 高級 こうきゅう high-class
 課|section; lesson|カ||課長 かちょう section chief; 課題 かだい assignment
 卒|graduate|ソツ||卒業 そつぎょう graduation
-歴|history|レキ||歴史 れきし history; 履歴書 りれきしょ résumé
+歴|history; career|レキ||歴史 れきし history; 履歴書 りれきしょ résumé
 史|history|シ||歴史 れきし history
 
 ## 3 Actions
@@ -659,7 +663,7 @@
 断|refuse; cut off|ダン|ことわ.る、た.つ|断る ことわる to refuse; 判断 はんだん judgment
 判|judge|ハン、バン|わか.る|判断 はんだん judgment
 比|compare|ヒ|くら.べる|比べる くらべる to compare; 比較 ひかく comparison
-確|certain|カク|たし.か、たし.かめる|確か たしか certain; 確かめる たしかめる to make sure
+確|sure; confirm|カク|たし.か、たし.かめる|確か たしか certain; 確かめる たしかめる to make sure
 吸|suck; breathe in|キュウ|す.う|吸う すう to breathe in; 呼吸 こきゅう breathing
 吹|blow|スイ|ふ.く|吹く ふく to blow
 泳|swim|エイ|およ.ぐ|泳ぐ およぐ to swim; 水泳 すいえい swimming
@@ -723,3 +727,744 @@
 招|invite|ショウ|まね.く|招待 しょうたい invitation
 祝|celebrate|シュク、シュウ|いわ.う|お祝い おいわい celebration; 祝日 しゅくじつ national holiday
 礼|thanks; bow|レイ、ライ||失礼 しつれい rude; お礼 おれい thanks
+
+## 3 Everyday kanji
+準|standard; semi-; prepare|ジュン|じゅん.じる、じゅん.ずる、なぞら.える|準備 じゅんび preparation; 基準 きじゅん standard, criterion; 標準語 ひょうじゅんご standard language
+具|tool; utensil; ingredient|グ|そな.える、つぶさ.に|具合 ぐあい condition (health); 道具 どうぐ tool; 家具 かぐ furniture
+布|cloth; spread|フ、ホ|ぬの、し.く、きれ|財布 さいふ wallet; 布団 ふとん futon; 毛布 もうふ blanket
+像|statue; image|ゾウ||想像 そうぞう imagination; 映像 えいぞう picture, video image; 画像 がぞう image
+囲|surround; enclose|イ|かこ.む、かこ.う、かこ.い|囲碁 いご go (board game); 範囲 はんい range, scope; 雰囲気 ふんいき atmosphere, mood
+辞|word; resign; quit|ジ|や.める、いな.む|辞書 じしょ dictionary; 辞める やめる to quit (a job)
+横|side; horizontal; sideways|オウ|よこ|横 よこ side, beside; 横断歩道 おうだんほどう crosswalk
+焼|burn; bake; grill|ショウ|や.く、や.き、や.ける|焼く やく to bake, to grill; 焼ける やける to be baked, to burn
+故|reason; the late; past|コ|ゆえ、ふる.い、もと|事故 じこ accident; 故障する こしょうする to break down
+勇|courage; brave|ユウ|いさ.む|勇気 ゆうき courage; 勇ましい いさましい brave
+麦|wheat; barley|バク|むぎ|麦 むぎ wheat, barley; 小麦粉 こむぎこ flour
+司|director; official|シ|つかさど.る|寿司 すし sushi; 上司 じょうし boss, superior
+季|season (of the year)|キ||季節 きせつ season; 四季 しき the four seasons
+逆|reverse; opposite|ギャク、ゲキ|さか、さか.さ、さか.らう|逆 ぎゃく reverse, opposite; 逆らう さからう to go against, to disobey
+玉|ball; jewel|ギョク|たま|水玉 みずたま polka dots; お年玉 おとしだま New Year's money gift
+徒|on foot; pupil; in vain|ト|いたずら、あだ|生徒 せいと pupil
+酒|alcohol; sake|シュ|さけ|お酒 おさけ alcohol, sake
+塩|salt|エン|しお|塩 しお salt
+黄|yellow|コウ、オウ|き|黄色い きいろい yellow
+絵|picture; painting|カイ、エ||絵 え picture, painting
+束|bundle; bunch|ソク|たば、たば.ねる、つか|約束 やくそく promise, appointment
+械|machine|カイ|かせ|機械 きかい machine
+輪|wheel; ring; circle|リン|わ|指輪 ゆびわ ring
+印|stamp; seal; mark|イン|しるし、しる.す|印象 いんしょう impression
+胃|stomach|イ||胃 い stomach (organ)
+柱|pillar; post|チュウ|はしら|柱 はしら pillar
+券|ticket|ケン||定期券 ていきけん commuter pass
+畑|field (for crops)||はた、はたけ|畑 はたけ field (for crops)
+羽|feather; wing; counter for birds|ウ|は、わ、はね|羽 はね feather, wing
+臣|retainer; minister|シン、ジン||大臣 だいじん minister (government)
+兵|soldier|ヘイ、ヒョウ|つわもの|兵士 へいし soldier
+武|military; warrior|ブ、ム|たけ、たけ.し|武器 ぶき weapon
+豊|abundant; rich|ホウ、ブ|ゆた.か、とよ|豊か ゆたか rich, abundant
+童|child; juvenile|ドウ|わらべ|童話 どうわ children's story
+仏|Buddha; France|ブツ、フツ|ほとけ|仏 ほとけ Buddha
+整|arrange; put in order|セイ|ととの.える、ととの.う|整理 せいり sorting out, putting in order
+清|clear; pure; purify|セイ、ショウ、シン|きよ.い、きよ.まる、きよ.める|清い きよい pure, clean
+綿|cotton|メン|わた|綿 めん cotton
+章|chapter; badge|ショウ||文章 ぶんしょう writing, text
+灯|lamp; light|トウ|ひ、ともしび、とも.す|懐中電灯 かいちゅうでんとう flashlight
+湯|hot water|トウ|ゆ|湯飲み ゆのみ teacup (Japanese)
+
+## 2 People & relationships
+合|fit; join; match|ゴウ、ガッ、カッ|あ.う、あ.い、あ.わす|合併 がっぺい merger; 合法 ごうほう legal, lawful; 照合 しょうごう checking, collation
+当|hit; right; appropriate|トウ|あ.たる、あ.たり、あ.てる|当人 とうにん the person concerned; 妥当 だとう reasonable, appropriate; 見当 けんとう rough guess, estimate
+保|protect; guarantee; keep|ホ、ホウ|たも.つ|保険 ほけん insurance; 保護 ほご protection; 確保 かくほ securing, ensuring
+所|place; spot|ショ|ところ、どころ、とこ|所得 しょとく income (taxable); 所持金 しょじきん money on hand; 刑務所 けいむしょ prison
+直|direct; fix; straight|チョク、ジキ、ジカ|ただ.ちに、なお.す、なお.る|直感 ちょっかん intuition; 垂直 すいちょく vertical, perpendicular; 率直 そっちょく frank, candid
+成|become; grow; complete|セイ、ジョウ|な.る、な.す|成人 せいじん adult, coming of age; 成果 せいか result, outcome; 達成 たっせい achievement
+護|protect; guard|ゴ|まも.る|看護 かんご nursing; 介護 かいご caregiving (for the elderly); 弁護 べんご defense (in court)
+役|role; duty; service|ヤク、エキ||主役 しゅやく leading role; 脇役 わきやく supporting role; 上役 うわやく superior (at work)
+類|kind; sort; similar|ルイ|たぐ.い|人類 じんるい humankind; 親類 しんるい relatives, kin; 分類 ぶんるい classification
+個|individual; counter for things|コ、カ||個性 こせい individuality, personality; 個人情報 こじんじょうほう personal information; 個人 こじん individual
+恩|favor; kindness; debt of gratitude|オン||恩人 おんじん benefactor, someone you owe a lot; 恩恵 おんけい benefit, blessing
+仲|relationship; go-between|チュウ|なか|仲人 なこうど matchmaker, go-between; 仲直り なかなおり making up after a quarrel; 仲 なか relationship (between people)
+幼|very young; childhood|ヨウ|おさな.い|幼なじみ おさななじみ childhood friend; 幼児 ようじ small child, toddler; 幼い おさない very young, childish
+棒|stick; rod; pole|ボウ||相棒 あいぼう partner, buddy; 泥棒 どろぼう thief
+縁|connection; fate; edge|エン|ふち、ふち.どる、ゆかり|縁 えん fate that brings people together, connection; 縁起 えんぎ omen, luck; 額縁 がくぶち picture frame
+脇|side; armpit|キョウ|わき、わけ|脇役 わきやく supporting role
+紹|introduce|ショウ||紹介 しょうかい introduction (of a person); 紹介する しょうかいする to introduce
+敵|enemy; opponent|テキ|かたき、あだ、かな.う|敵 てき enemy; 素敵 すてき lovely, nice
+双|pair; twin|ソウ|ふた、たぐい、ならぶ|双子 ふたご twins
+輩|fellow; companion|ハイ|やから、やかい、ともがら|先輩 せんぱい senior (at school or work); 後輩 こうはい junior (at school or work)
+
+## 2 Shopping, money & finance
+引|pull; draw|イン|ひ.く、ひ.ける|引退 いんたい retirement (from sports or the stage); 値引き ねびき discount, price reduction; 取引先 とりひきさき business partner, client
+額|amount; forehead; frame|ガク|ひたい|金額 きんがく amount of money; 総額 そうがく total amount; 定額 ていがく fixed amount
+割|divide; rate; split|カツ|わ.る、わり、わ.り|割高 わりだか comparatively expensive; 割安 わりやす comparatively cheap; 分割払い ぶんかつばらい payment in installments
+総|total; whole; general|ソウ|す.べて、すべ.て、ふさ|総額 そうがく total amount; 総数 そうすう total number; 総じて そうじて generally
+財|wealth; property; money|ザイ、サイ、ゾク|たから|財産 ざいさん fortune, property; 財政 ざいせい public finance; 文化財 ぶんかざい cultural asset
+座|seat; sit|ザ|すわ.る|口座 こうざ bank account; 座席 ざせき seat; 即座に そくざに immediately, on the spot
+替|exchange; replace|タイ|か.える、か.わる|為替 かわせ exchange (of currency); 両替機 りょうがえき change machine; 並べ替える ならべかえる to rearrange
+景|scenery; view|ケイ||景品 けいひん free gift, prize; 背景 はいけい background; 好景気 こうけいき economic boom
+続|continue; follow|ゾク、ショク、コウ|つづ.く、つづ.ける、つぐ.ない|相続 そうぞく inheritance; 続編 ぞくへん sequel; 続く つづく to continue, to last
+銭|coin; money; sen|セン、ゼン|ぜに、すき|金銭 きんせん money (formal); 小銭 こぜに small change, coins
+融|melt; blend; finance|ユウ|と.ける、と.かす|融資 ゆうし loan, financing
+札|bill (money); tag; card|サツ|ふだ|値札 ねふだ price tag; 札 さつ bill (paper money); 改札 かいさつ ticket gate
+振|shake; wave; swing|シン|ふ.る、ふ.れる、ふ.るう|振り込み ふりこみ bank transfer; 振る ふる to wave, to shake; 振り向く ふりむく to turn around (to look)
+硬|hard; stiff|コウ|かた.い|硬貨 こうか coin; 硬い かたい hard, firm
+貨|goods; freight; currency|カ|たから|硬貨 こうか coin
+販|sell; trade|ハン||通販 つうはん mail order, online shopping
+簿|register; record book|ボ||家計簿 かけいぼ household account book
+幣|money; currency|ヘイ|ぬさ|紙幣 しへい banknote, paper money
+
+## 2 Character & attitude
+面|face; surface; mask|メン、ベン|おも、おもて、つら|海面 かいめん sea level, sea surface; 方面 ほうめん direction, area; 正面 しょうめん front
+素|element; plain; bare|ソ、ス|もと|素朴 そぼく simple, unsophisticated; 元素 げんそ element; 酸素 さんそ oxygen
+好|like; good; fond|コウ|この.む、す.く、よ.い|友好 ゆうこう friendship (between groups); 好意 こうい goodwill, liking; 好調 こうちょう going well, in good shape
+向|face; turn toward; direction|コウ|む.く、む.い、む.ける|向上 こうじょう improvement, rise; 向上心 こうじょうしん desire to improve oneself; 一向に いっこうに not at all (with negative)
+協|cooperation; together|キョウ||協議 きょうぎ discussion, conference; 妥協 だきょう compromise; 協調性 きょうちょうせい cooperativeness
+儀|ceremony; rule|ギ||礼儀 れいぎ manners, courtesy; 行儀 ぎょうぎ behavior, manners; 礼儀作法 れいぎさほう etiquette
+負|lose; carry; negative|フ|ま.ける、ま.かす、お.う|負傷 ふしょう injury, being wounded; 負けず嫌い まけずぎらい hating to lose, competitive; 手に負えない てにおえない too much to handle
+勢|force; energy; power|セイ、ゼイ|いきお.い、はずみ|姿勢 しせい posture, stance; 形勢 けいせい situation, state of affairs
+帳|notebook; account book|チョウ|とばり|通帳 つうちょう bankbook; 几帳面 きちょうめん methodical, precise
+姿|figure; appearance; form|シ|すがた|姿勢 しせい posture, stance; 姿 すがた figure, appearance
+誠|sincerity; truth|セイ|まこと|誠実 せいじつ sincere, faithful
+朗|cheerful; clear; bright|ロウ|ほが.らか、あき.らか|朗らか ほがらか cheerful, bright
+沈|sink; calm|チン、ジン|しず.む、しず.める|沈着 ちんちゃく composed, self-possessed; 沈む しずむ to sink
+鈍|dull; slow|ドン|にぶ.い、にぶ.る、なま.る|鈍感 どんかん insensitive, slow to notice; 鈍い にぶい dull, slow (to react)
+欲|desire; greed; want|ヨク|ほっ.する、ほ.しい|意欲 いよく motivation, will to do; 食欲 しょくよく appetite; 欲しい ほしい wanted
+尊|respect; precious|ソン|たっと.い、とうと.い、たっと.ぶ|自尊心 じそんしん self-respect, pride; 尊敬 そんけい respect
+嫌|dislike; hate|ケン、ゲン|きら.う、きら.い、いや|機嫌 きげん mood, temper; 負けず嫌い まけずぎらい hating to lose, competitive; 嫌 いや unpleasant, no way
+劣|inferior; worse|レツ|おと.る|劣化 れっか deterioration; 劣等感 れっとうかん inferiority complex; 劣る おとる to be inferior
+敏|quick; sharp; agile|ビン|さとい|敏感 びんかん sensitive, quick to notice
+奇|strange; odd; unusual|キ|く.しき、あや.しい、くし|好奇心 こうきしん curiosity; 奇数 きすう odd number
+柄|pattern; build; handle|ヘイ|がら、え、つか|柄 がら pattern (on cloth); 人柄 ひとがら personal character, personality; 役目柄 やくめがら because of one's role
+
+## 2 Company & management
+率|rate; ratio; lead|ソツ、リツ、シュツ|ひき.いる|効率 こうりつ efficiency; 倍率 ばいりつ magnification, ratio of applicants; 比率 ひりつ ratio
+設|set up; establish|セツ|もう.ける|設立 せつりつ establishment, founding; 設問 せつもん question (on a test); 設定 せってい settings, setup
+流|flow; stream; style|リュウ、ル|なが.れる、なが.れ、なが.す|物流 ぶつりゅう logistics; 流通 りゅうつう distribution; 電流 でんりゅう electric current
+対|against; pair; opposite|タイ、ツイ|あいて、こた.える、そろ.い|対策 たいさく countermeasure; 対応 たいおう dealing with, response; 対処 たいしょ coping, handling
+改|change; reform; revise|カイ|あらた.める、あらた.まる|改善 かいぜん improvement; 改革 かいかく reform; 改良 かいりょう improvement (of a product)
+積|pile up; accumulate; volume|セキ|つ.む、つ.もる、つ.もり|体積 たいせき volume (of an object); 積む つむ to pile up, to load; 蓄積 ちくせき accumulation
+縮|shrink; reduce|シュク|ちぢ.む、ちぢ.まる、ちぢ.める|縮小 しゅくしょう reduction, cutback; 恐縮 きょうしゅく being grateful or sorry (formal); 短縮 たんしゅく shortening
+略|omit; abbreviate; outline|リャク|ほぼ、はぶ.く、おか.す|戦略 せんりゃく strategy; 省略 しょうりゃく omission, abbreviation; 略す りゃくす to abbreviate
+策|plan; policy; measure|サク||方策 ほうさく measure, policy; 対策 たいさく countermeasure; 政策 せいさく policy (government)
+模|model; copy; imitation|モ、ボ||規模 きぼ scale, size; 模試 もし mock exam; 模範 もはん model, example
+倒|fall; collapse; knock down|トウ|たお.れる、たお.す、さかさま|倒産 とうさん bankruptcy; 面倒臭い めんどうくさい bothersome (written in kanji); 面倒 めんどう trouble, bothersome
+拡|expand; spread|カク、コウ|ひろ.がる、ひろ.げる、ひろ.める|拡大 かくだい expansion; 拡散 かくさん spreading (online)
+株|shares; stock; stump|シュ|かぶ|株主 かぶぬし shareholder; 株価 かぶか stock price; 株 かぶ stock, share
+創|create; start; wound|ソウ、ショウ|つく.る、はじ.める、きず|創業 そうぎょう founding (of a business)
+併|combine; join together|ヘイ|あわ.せる|合併 がっぺい merger
+革|leather; reform|カク|かわ|改革 かいかく reform; 革 かわ leather
+削|cut down; sharpen; delete|サク|けず.る、はつ.る、そ.ぐ|削減 さくげん reduction, cut; 削除 さくじょ deletion; 削る けずる to shave, to sharpen, to cut back
+庫|storehouse; warehouse|コ、ク|くら|在庫管理 ざいこかんり inventory control; 在庫 ざいこ stock, inventory; 冷蔵庫 れいぞうこ refrigerator
+携|carry; take along; cooperate|ケイ|たずさ.える、たずさ.わる|提携 ていけい cooperation, tie-up; 携わる たずさわる to be involved in; 携帯電話 けいたいでんわ mobile phone
+
+## 2 Daily life & home
+機|machine; chance; mechanism|キ|はた|機器 きき equipment, devices; 動機 どうき motive; 契機 けいき opportunity, trigger
+規|rule; standard|キ||新規 しんき new (customer, business); 規模 きぼ scale, size; 規制 きせい regulation
+活|active; life; lively|カツ|い.きる、い.かす、い.ける|活用 かつよう making good use of, conjugation; 生活費 せいかつひ living costs; 食生活 しょくせいかつ eating habits
+支|support; branch; pay|シ|ささ.える、つか.える、か.う|収支 しゅうし income and expenditure; 支社 ししゃ branch (of a company); 支援 しえん support, assistance
+暮|live; evening; end of year|ボ|く.れる、く.らす|暮れ くれ end of the year, dusk; 夕暮れ ゆうぐれ dusk; 年の暮れ としのくれ the end of the year (literary)
+則|regulation; rule; based on|ソク|のっと.る|校則 こうそく school rules; 罰則 ばっそく penalty, penal regulations; 不規則 ふきそく irregular
+散|scatter; spread; spend|サン|ち.る、ち.らす、ち.らかす|散髪 さんぱつ haircut; 拡散 かくさん spreading (online); 分散 ぶんさん dispersion, spreading out
+常|usual; normal; always|ジョウ|つね|日常 にちじょう everyday life; 常時 じょうじ always, at all times; 日常生活 にちじょうせいかつ daily life
+器|container; tool; ability|キ|うつわ|機器 きき equipment, devices; 陶器 とうき pottery; 加湿器 かしつき humidifier
+防|prevent; defend|ボウ|ふせ.ぐ|防犯 ぼうはん crime prevention; 防止 ぼうし prevention, stopping (something bad); 防災 ぼうさい disaster prevention
+干|dry; interfere|カン|ほ.す、ひ.る|干潮 かんちょう low tide; 物干し ものほし clothes-drying pole or area; 干す ほす to hang out to dry
+納|pay (in); supply; store|ノウ、ナッ、ナ|おさ.める、おさ.まる|収納 しゅうのう storage; 納期 のうき delivery date, deadline; 納得 なっとく being convinced, consent
+浴|bathe; take a bath|ヨク|あ.びる、あ.びせる|浴室 よくしつ bathroom (with a bath); 浴槽 よくそう bathtub; 浴びる あびる to take (a shower)
+締|tighten; tie; shut|テイ|し.まる、し.まり、し.める|戸締り とじまり locking the doors; 取り締まり とりしまり crackdown, control; 戸締まり とじまり locking up (the house)
+排|exclude; expel; reject|ハイ||排水 はいすい drainage; 排気ガス はいきガス exhaust gas
+炊|cook (rice)|スイ|た.く|自炊 じすい cooking for oneself; 炊く たく to cook (rice); 炊飯器 すいはんき rice cooker
+
+## 2 School & research
+差|difference; gap|サ|さ.す、さ.し|格差 かくさ gap, disparity; 交差 こうさ crossing, intersection; 誤差 ごさ margin of error
+術|technique; art; skill|ジュツ|すべ|学術 がくじゅつ science, scholarship; 芸術家 げいじゅつか artist; 科学技術 かがくぎじゅつ science and technology
+証|proof; evidence; certificate|ショウ|あかし|証言 しょうげん testimony; 保証 ほしょう guarantee; 免許証 めんきょしょう license (card)
+修|study; repair; master|シュウ、シュ|おさ.める、おさ.まる|必修 ひっしゅう required (subject); 修正 しゅうせい correction, revision; 補修 ほしゅう repair, mending
+択|choose; select|タク|えら.ぶ|採択 さいたく adoption (of a proposal); 選択科目 せんたくかもく elective subject; 選択 せんたく choice, selection
+優|superior; gentle; actor|ユウ、ウ|やさ.しい、すぐ.れる、まさ.る|優秀 ゆうしゅう excellent, outstanding; 優先席 ゆうせんせき priority seat; 優勝 ゆうしょう winning the championship
+授|give; teach; grant|ジュ|さず.ける、さず.かる|教授 きょうじゅ professor; 授業 じゅぎょう class, lesson; 授業料 じゅぎょうりょう tuition
+講|lecture; class|コウ||講師 こうし lecturer, instructor; 講義 こうぎ lecture
+専|specialty; exclusive|セン|もっぱ.ら|専攻 せんこう major field of study; 専門 せんもん specialty, major; 専門学校 せんもんがっこう vocational school
+攻|attack; major (in studies)|コウ|せ.める|専攻 せんこう major field of study
+志|will; aim; intention|シ|こころざ.す、こころざし|志望 しぼう wish, choice (of school or job); 意志 いし will, intention
+均|even; equal; average|キン|なら.す|平均点 へいきんてん average score; 平均 へいきん average
+秀|excellent; outstanding|シュウ|ひい.でる|優秀 ゆうしゅう excellent, outstanding
+舎|building; hut; quarters|シャ、セキ|やど.る|校舎 こうしゃ school building; 田舎 いなか countryside, hometown
+票|vote; ballot; ticket|ヒョウ||調査票 ちょうさひょう survey form; 投票 とうひょう vote
+偏|biased; one-sided|ヘン|かたよ.る|偏る かたよる to be biased, to lean to one side; 偏差値 へんさち standard score
+奨|encourage; recommend|ショウ、ソウ|すす.める|奨学生 しょうがくせい scholarship student; 奨学金 しょうがくきん scholarship
+
+## 2 Feelings & mind
+換|exchange; change|カン|か.える、か.わる|交換 こうかん exchange, swap; 転換 てんかん conversion, turn; 変換 へんかん conversion
+満|full; satisfy|マン、バン|み.ちる、み.つ、み.たす|肥満 ひまん obesity; 満潮 まんちょう high tide; 満員 まんいん full, no vacancy
+照|shine; compare; illuminate|ショウ|て.る、て.らす、て.れる|照明 しょうめい lighting; 参照 さんしょう reference, consulting; 照合 しょうごう checking, collation
+惑|confuse; trouble; lead astray|ワク|まど.う|思惑 おもわく expectation, calculation; 惑星 わくせい planet; 戸惑う とまどう to be at a loss, to be puzzled
+善|good; virtue|ゼン|よ.い、い.い、よ.く|善意 ぜんい good intentions; 改善 かいぜん improvement; 善良 ぜんりょう good, virtuous
+撃|attack; shoot; strike|ゲキ|う.つ|衝撃 しょうげき shock, impact; 目撃 もくげき witnessing; 目撃者 もくげきしゃ witness
+絶|cut off; end; absolute|ゼツ|た.える、た.やす、た.つ|絶望 ぜつぼう despair; 絶滅 ぜつめつ extinction; 拒絶 きょぜつ rejection
+精|spirit; refined; energy|セイ、ショウ|しら.げる、くわ.しい|精神 せいしん mind, spirit; 精密 せいみつ precise, precision
+独|alone; single; independent|ドク、トク|ひと.り|孤独 こどく loneliness, solitude; 独占 どくせん monopoly
+焦|hurry; burn; impatient|ショウ|こ.げる、こ.がす、こ.がれる|焦り あせり impatience, feeling rushed; 焦がす こがす to burn, to scorch; 焦る あせる to be in a hurry, to be impatient
+敬|respect|ケイ、キョウ|うやま.う|敬う うやまう to respect, to honor; 敬意 けいい respect, regard (shown to someone); 尊敬 そんけい respect
+憎|hate|ゾウ|にく.む、にく.い、にく.らしい|憎む にくむ to hate
+衝|collide; clash|ショウ|つ.く|衝撃 しょうげき shock, impact; 衝突 しょうとつ collision
+希|hope; rare|キ、ケ|まれ、こいねが.う|希望的 きぼうてき hopeful, wishful; 希望 きぼう hope, wish
+揺|shake; sway|ヨウ|ゆ.れる、ゆ.る、ゆ.らぐ|動揺 どうよう being shaken, agitation; 揺れ動く ゆれうごく to sway, to waver; 揺れる ゆれる to shake, to sway
+誇|be proud; boast|コ|ほこ.る|誇り ほこり pride (in something)
+孤|alone; orphan|コ||孤独 こどく loneliness, solitude
+悔|regret|カイ|く.いる、く.やむ、くや.しい|悔やむ くやむ to regret, to mourn; 後悔 こうかい regret; 悔しい くやしい frustrating, vexing
+惜|regret (a loss); spare; waste|セキ|お.しい、お.しむ|惜しむ おしむ to regret losing, to value
+
+## 2 Body, health & medicine
+格|status; rank; grade|カク、コウ、キャク||体格 たいかく build, physique; 格安 かくやす very cheap, bargain; 資格 しかく qualification
+客|guest; customer|キャク、カク||顧客 こきゃく customer, client; 接客 せっきゃく serving customers; 来客 らいきゃく visitor, guest
+身|body; oneself; position|シン|み|身体 しんたい body (formal); 身分 みぶん social position, status; 身支度 みじたく getting dressed and ready
+処|deal with; manage|ショ|ところ、お.る|処方 しょほう prescription; 処罰 しょばつ punishment; 対処 たいしょ coping, handling
+効|effect; be effective|コウ|き.く、ききめ、なら.う|効率 こうりつ efficiency; 効能 こうのう efficacy, effect; 効き目 ききめ effect, effectiveness
+圧|pressure; press|アツ、エン、オウ|お.す、へ.す、おさ.える|血圧 けつあつ blood pressure; 電圧 でんあつ voltage; 圧力 あつりょく pressure
+臓|internal organs|ゾウ|はらわた|内臓 ないぞう internal organs; 肝臓 かんぞう liver; 腎臓 じんぞう kidney
+聴|listen|チョウ、テイ|き.く、ゆる.す|聴力 ちょうりょく hearing ability; 視聴者 しちょうしゃ viewer; 視聴率 しちょうりつ viewer ratings
+労|labor; work; effort|ロウ|ろう.する、いたわ.る、いた.ずき|疲労 ひろう fatigue, exhaustion; 過労 かろう overwork; 苦労 くろう hardship, trouble
+副|vice-; secondary; side (effect)|フク||副菜 ふくさい side dish (vegetables); 副業 ふくぎょう side job; 副作用 ふくさよう side effect
+帯|belt; zone; carry|タイ|お.びる、おび|包帯 ほうたい bandage; 地帯 ちたい zone, area; 熱帯夜 ねったいや tropical night (over 25°C)
+命|life; order; command|メイ、ミョウ|いのち|救命 きゅうめい lifesaving; 懸命 けんめい eager, earnest; 命ずる めいずる to order, to appoint
+脈|pulse; vein; connection|ミャク|すじ|脈 みゃく pulse; 山脈 さんみゃく mountain range
+脳|brain|ノウ、ドウ|のうずる|脳 のう brain; 首脳 しゅのう leader, head (of state)
+節|season; joint; save (economize)|セツ、セチ|ふし、のっと|関節 かんせつ joint; 節税 せつぜい saving on taxes; 節約 せつやく saving, economizing
+染|dye; stain; infect|セン|そ.める、そ.まる、し.みる|伝染 でんせん contagion, spreading; 感染症 かんせんしょう infectious disease; 汚染 おせん pollution
+救|save; rescue|キュウ|すく.う|救急 きゅうきゅう emergency (medical); 救命 きゅうめい lifesaving; 救う すくう to rescue
+児|young child; infant|ジ、ニ、ゲイ|こ|小児科 しょうにか pediatrics; 育児休暇 いくじきゅうか childcare leave; 幼児 ようじ small child, toddler
+師|teacher; master; expert|シ|いくさ|講師 こうし lecturer, instructor; 薬剤師 やくざいし pharmacist; 看護師 かんごし nurse
+毛|hair; fur|モウ|け|毛穴 けあな pore; 毛 け hair, wool; 毛布 もうふ blanket
+穴|hole|ケツ|あな|毛穴 けあな pore
+滴|drop; drip|テキ|しずく、したた.る|点滴 てんてき IV drip
+看|watch over; look after|カン|み.る|看護 かんご nursing; 看病 かんびょう nursing (a sick person); 看護師 かんごし nurse
+介|between; mediate; care for|カイ||介護 かいご caregiving (for the elderly); 紹介 しょうかい introduction (of a person); 紹介する しょうかいする to introduce
+眼|eye; eyeball|ガン、ゲン|まなこ、め|眼科 がんか ophthalmology, eye doctor; 眼鏡 めがね glasses
+患|suffer; illness; patient|カン|わずら.う|患者 かんじゃ patient
+舞|dance; flutter; whirl|ブ|ま.う、まい|見舞い客 みまいきゃく hospital visitor; 舞台 ぶたい stage; 見舞う みまう to visit (someone ill)
+肥|fat; fertile; fertilizer|ヒ|こ.える、こえ、こ.やす|肥満 ひまん obesity
+免|avoid; excuse; license|メン|まぬか.れる、まぬが.れる|免疫 めんえき immunity; 免税 めんぜい tax exemption, duty-free; 免許証 めんきょしょう license (card)
+診|examine (medically); diagnose|シン|み.る|診断 しんだん diagnosis; 健康診断書 けんこうしんだんしょ health certificate; 診察 しんさつ medical examination
+剤|medicine; drug; agent|ザイ、スイ、セイ|かる、けず.る|錠剤 じょうざい tablet, pill; 洗剤 せんざい detergent; 薬剤師 やくざいし pharmacist
+炎|flame; inflammation|エン|ほのお|炎症 えんしょう inflammation; 炎上 えんじょう catching fire, online backlash
+睡|sleep; drowsy|スイ|ねむ.る、ねむ.い|睡眠薬 すいみんやく sleeping pill; 睡眠 すいみん sleep; 睡眠不足 すいみんぶそく lack of sleep
+
+## 2 Economy & industry
+量|amount; quantity; measure|リョウ|はか.る|多量 たりょう large amount (formal); 微量 びりょう tiny amount; 数量 すうりょう quantity
+占|fortune-telling; occupy|セン|し.める、うらな.う|独占 どくせん monopoly; 買い占める かいしめる to buy up
+況|situation; condition|キョウ|まし.て、いわ.んや、おもむき|不況 ふきょう recession, slump; 状況 じょうきょう situation
+為|do; for the sake of|イ|ため、な.る、な.す|為替 かわせ exchange (of currency)
+需|demand; need|ジュ||需給 じゅきゅう supply and demand; 需要 じゅよう demand (economics)
+競|compete; race|キョウ、ケイ|きそ.う、せ.る、くら.べる|価格競争 かかくきょうそう price competition; 競争 きょうそう competition; 競技 きょうぎ competition (sports)
+畜|livestock|チク||畜産 ちくさん livestock farming
+鉱|ore; mineral|コウ|あらがね|鉱業 こうぎょう mining
+債|debt; loan; bond|サイ||国債 こくさい government bond
+
+## 2 Speaking & communication
+得|gain; get; profit|トク|え.る、う.る|説得 せっとく persuasion; 所得 しょとく income (taxable); 得手 えて strong point, forte
+応|respond; answer; apply|オウ、ヨウ|あた.る、まさに、こた.える|応答 おうとう response, reply; 対応 たいおう dealing with, response; 応じる おうじる to respond to, to accept
+張|stretch; spread; put up|チョウ|は.る|主張 しゅちょう claim, insistence; 言い張る いいはる to insist; 胸を張る むねをはる to be proud
+遣|send; dispatch; use|ケン|つか.う、つか.わす、や.る|派遣 はけん dispatch, temporary staffing; 小遣い こづかい pocket money; 言葉遣い ことばづかい choice of words, wording
+弁|speech; valve; packed lunch|ベン、ヘン|かんむり、わきま.える、わ.ける|弁解 べんかい excuse, explanation; 弁明 べんめい explanation, justification; 弁護 べんご defense (in court)
+請|request; ask for|セイ、シン、ショウ|こ.う、う.ける|要請 ようせい request (official); 申請 しんせい application (to an office); 請求書 せいきゅうしょ bill, invoice
+助|help; assist|ジョ|たす.ける、たす.かる、す.ける|助言 じょげん advice, counsel (formal); 助手 じょしゅ assistant; 援助 えんじょ aid, assistance
+批|criticize|ヒ||批判 ひはん criticism; 批評 ひひょう review, criticism (of art)
+宣|announce; declare|セン|のたま.う|宣言 せんげん declaration; 宣伝 せんでん advertising, publicity
+渉|cross; negotiate|ショウ|わた.る|交渉 こうしょう negotiation
+忠|loyalty|チュウ||忠告 ちゅうこく warning, advice
+摘|pick; point out|テキ|つ.む|指摘 してき pointing out
+称|name; call; praise|ショウ|たた.える、とな.える、あ.げる|称賛 しょうさん praise
+謝|thank; apologize|シャ|あやま.る|感謝状 かんしゃじょう letter of thanks; 謝る あやまる to apologize; 感謝 かんしゃ gratitude, thanks
+癖|habit; quirk|ヘキ|くせ、くせ.に|口癖 くちぐせ favorite phrase, habit of saying
+
+## 2 Science & technology
+能|ability; talent|ノウ|よ.く、あた.う|性能 せいのう performance, capability; 芸能 げいのう performing arts, entertainment; 効能 こうのう efficacy, effect
+密|secret; dense; close|ミツ|ひそ.か|精密 せいみつ precise, precision; 密度 みつど density; 密接 みっせつ close (relationship)
+源|source; origin|ゲン|みなもと|水源 すいげん source of water; 震源 しんげん epicenter; 情報源 じょうほうげん source of information
+装|dress; equip; pretend|ソウ、ショウ|よそお.う、よそお.い|装置 そうち device, equipment; 包装 ほうそう wrapping, packaging; 改装 かいそう renovation
+技|skill; technique|ギ|わざ|演技 えんぎ acting, performance; 科学技術 かがくぎじゅつ science and technology; 技術 ぎじゅつ technique, technology
+酸|acid; sour|サン|す.い|酸素 さんそ oxygen; 二酸化炭素 にさんかたんそ carbon dioxide; 酸っぱい すっぱい sour
+炭|charcoal; coal|タン|すみ|炭素 たんそ carbon; 二酸化炭素 にさんかたんそ carbon dioxide
+士|warrior; gentleman; qualified person|シ|さむらい|運転士 うんてんし train driver; 宇宙飛行士 うちゅうひこうし astronaut; 兵士 へいし soldier
+磁|magnet; porcelain|ジ||磁石 じしゃく magnet
+衛|defense; protection|エイ、エ||衛星 えいせい satellite
+微|slight; tiny|ビ|かす.か|微量 びりょう tiny amount; 顕微鏡 けんびきょう microscope
+
+## 2 Society & politics
+補|supplement; make up for|ホ|おぎな.う|補償 ほしょう compensation (for loss); 補充 ほじゅう replenishment, refill; 補足 ほそく supplement, adding to
+施|give; carry out; facility|シ、セ|ほどこ.す|施行 しこう enforcement (of a law); 実施 じっし carrying out, implementation; 施設 しせつ facility
+障|hinder; obstacle|ショウ|さわ.る|保障 ほしょう security, guarantee (of rights); 障害 しょうがい obstacle, disability; 社会保障 しゃかいほしょう social security
+義|justice; meaning; in-law|ギ||意義 いぎ significance, meaning; 名義 めいぎ name (on an account); 民主主義 みんしゅしゅぎ democracy
+候|weather; season; candidate|コウ|そうろう|気候 きこう climate; 立候補 りっこうほ candidacy; 天候 てんこう weather (over a period)
+緩|loosen; slow; relax|カン|ゆる.い、ゆる.やか、ゆる.む|緩和 かんわ easing, relaxation; 緩やか ゆるやか gentle, slow; 緩い ゆるい loose, gentle (slope)
+籍|register; membership|セキ||国籍 こくせき nationality; 書籍 しょせき books (formal)
+紛|confuse; mix up; get lost|フン|まぎ.れる、まぎ.らす、まぎ.らわす|紛争 ふんそう conflict, dispute; 紛らわしい まぎらわしい confusing, misleading; 紛失 ふんしつ loss (of an item)
+盟|alliance; oath|メイ||同盟 どうめい alliance
+与|give; take part in|ヨ|あた.える、あずか.る、くみ.する|与党 よとう ruling party; 給与 きゅうよ pay (formal); 与える あたえる to give, to cause
+貧|poor; poverty|ヒン、ビン|まず.しい|貧困 ひんこん poverty; 貧乏 びんぼう poverty, poor; 貧しい まずしい poor
+抗|resist; oppose|コウ|あらが.う|抗議 こうぎ protest
+募|recruit; collect|ボ|つの.る|募金 ぼきん fundraising; 応募 おうぼ application (for a job, contest)
+隊|group; squad; troops|タイ||軍隊 ぐんたい army
+
+## 2 Thinking & judgement
+提|offer; propose; carry|テイ、チョウ、ダイ|さ.げる|前提 ぜんてい premise, precondition; 提携 ていけい cooperation, tie-up; 提示 ていじ presentation, showing
+視|look at; regard|シ|み.る|視点 してん viewpoint, perspective; 視力 しりょく eyesight; 視聴者 しちょうしゃ viewer
+推|guess; push; recommend|スイ|お.す|推測 すいそく guess, conjecture; 推定 すいてい estimate, presumption; 推移 すいい change, trend
+測|measure; estimate|ソク|はか.る|推測 すいそく guess, conjecture; 予測 よそく prediction, forecast; 観測 かんそく observation (scientific)
+否|no; deny|ヒ|いな、いや|適否 てきひ suitability; 賛否 さんぴ approval or disapproval; 拒否 きょひ refusal
+極|extreme; pole; very|キョク、ゴク|きわ.める、きわ.まる、きわ.まり|極端 きょくたん extreme; 極めて きわめて extremely, exceedingly (formal); 見極める みきわめる to see through, to determine
+企|plan; undertake|キ|くわだ.てる、たくら.む|企て くわだて plan, scheme; 企業間 きぎょうかん between companies; 中小企業 ちゅうしょうきぎょう small and medium-sized companies
+反|against; anti-; opposite|ハン、ホン、タン|そ.る、そ.らす、かえ.す|反論 はんろん counterargument; 反発 はんぱつ opposition, repulsion; 化学反応 かがくはんのう chemical reaction
+仮|temporary; fake; assume|カ、ケ|かり|仮定 かてい assumption, supposition; 仮に かりに supposing, temporarily
+賛|agree; praise|サン|たす.ける、たた.える|賛否 さんぴ approval or disapproval; 称賛 しょうさん praise; 賛成 さんせい agreement, approval
+討|discuss; attack|トウ|う.つ|検討 けんとう consideration, examination; 討論 とうろん debate, discussion
+慮|consider; thought|リョ|おもんぱく.る、おもんぱか.る|考慮 こうりょ taking into account; 遠慮なく えんりょなく without hesitation, freely; 配慮 はいりょ consideration (for others)
+拠|basis; based on|キョ、コ|よ.る|根拠 こんきょ basis, grounds; 証拠 しょうこ evidence
+検|check; examine|ケン|しら.べる|検討 けんとう consideration, examination; 検索 けんさく search (online); 検査 けんさ inspection, examination
+狙|aim at; target|ソ、ショ|ねら.う、ねら.い|狙い ねらい aim, target
+概|roughly; outline; general|ガイ|おおむ.ね|概念 がいねん concept; 概して がいして generally, on the whole
+矛|spear|ム、ボウ|ほこ|矛盾 むじゅん contradiction
+盾|shield|ジュン|たて|矛盾 むじゅん contradiction
+把|grasp; bundle|ハ、ワ||把握 はあく grasp, understanding
+握|grip; hold|アク|にぎ.る|把握 はあく grasp, understanding; 握る にぎる to grasp, to grip
+妥|gentle; peaceful|ダ||妥当 だとう reasonable, appropriate; 妥協 だきょう compromise; 妥当性 だとうせい validity
+
+## 2 Culture, arts & leisure
+芸|art; skill; performance|ゲイ、ウン|う.える、のり、わざ|芸能 げいのう performing arts, entertainment; 工芸 こうげい craft, handicraft; 手芸 しゅげい handicraft
+評|evaluate; criticize; review|ヒョウ||批評 ひひょう review, criticism (of art); 評判 ひょうばん reputation; 評価 ひょうか evaluation
+筋|muscle; line; plot|キン|すじ|筋 すじ plot, storyline; 大筋 おおすじ outline, gist; 筋肉 きんにく muscle
+園|garden; park|エン|その|田園 でんえん countryside, rural area; 遊園地 ゆうえんち amusement park; 公園 こうえん park
+詞|word; part of speech; lyrics|シ|ことば|作詞 さくし writing lyrics
+詩|poem; poetry|シ|うた|詩人 しじん poet; 詩 し poem
+筆|brush; writing|ヒツ|ふで|随筆 ずいひつ essay (literary); 鉛筆 えんぴつ pencil; 筆者 ひっしゃ writer (of a text)
+盤|board; tray; base|バン||将棋盤 しょうぎばん shogi board
+勝|win; victory|ショウ|か.つ、まさ.る、すぐ.れる|勝敗 しょうはい victory or defeat; 勝つ かつ to win; 優勝 ゆうしょう winning the championship
+敗|lose; defeat|ハイ|やぶ.れる|勝敗 しょうはい victory or defeat; 失敗する しっぱいする to fail, to make a mistake
+鑑|model; mirror; examine|カン|かんが.みる、かがみ|鑑賞 かんしょう appreciation (of art)
+陶|pottery; porcelain|トウ|すえ|陶器 とうき pottery
+娯|entertainment; pleasure|ゴ||娯楽 ごらく entertainment, amusement
+
+## 2 Food & cooking
+材|material; timber; talent|ザイ||食材 しょくざい ingredients; 人材 じんざい talented people, human resources; 教材 きょうざい teaching materials
+置|put; place|チ|お.く|装置 そうち device, equipment; 措置 そち measure, step; 作り置き つくりおき food made ahead, meal prep
+放|release; let go; set free|ホウ|はな.す、はな.つ、はな.れる|放映 ほうえい broadcast (on TV); 釈放 しゃくほう release (from custody); 食べ放題 たべほうだい all-you-can-eat
+献|offer; donate|ケン、コン|たてまつ.る|献立 こんだて menu (for a meal); 文献 ぶんけん literature, documents; 貢献 こうけん contribution
+賞|prize; reward; praise|ショウ|ほ.める|観賞 かんしょう viewing, enjoying (art); 鑑賞 かんしょう appreciation (of art); 賞味期限 しょうみきげん best-before date
+菜|vegetable; greens|サイ|な|主菜 しゅさい main dish; 副菜 ふくさい side dish (vegetables); 野菜 やさい vegetable
+盛|prosper; heap up|セイ、ジョウ|も.る、さか.る、さか.ん|大盛り おおもり large serving; 目盛り めもり scale (on a measure)
+毒|poison|ドク||食中毒 しょくちゅうどく food poisoning; 気の毒 きのどく pitiful, unfortunate
+米|rice; America; metre|ベイ、マイ、メエトル|こめ、よね|米粒 こめつぶ grain of rice; 玄米 げんまい brown rice; 米 こめ rice (uncooked)
+郷|hometown; village|キョウ、ゴウ|さと|郷土料理 きょうどりょうり local dish
+香|fragrance; smell|コウ、キョウ|か、かお.り、かお.る|香ばしい こうばしい fragrant, nicely roasted; 香り かおり scent, aroma; 香水 こうすい perfume
+脂|fat; grease|シ|あぶら|脂っこい あぶらっこい greasy, fatty; 脂 あぶら fat, grease
+穀|grain; cereal|コク||穀物 こくもつ grain, cereals
+粒|grain; drop|リュウ|つぶ|米粒 こめつぶ grain of rice
+臭|smell (bad); stink|シュウ|くさ.い、にお.う、にお.い|生臭い なまぐさい fishy-smelling; 面倒臭い めんどうくさい bothersome (written in kanji); 臭い くさい smelly
+添|add; attach; accompany|テン|そ.える、そ.う|添加物 てんかぶつ additive; 添乗員 てんじょういん tour conductor
+煮|boil; simmer|シャ|に.る、に.える、に.やす|煮込む にこむ to stew, to simmer for a long time; 煮る にる to simmer, to boil (food)
+豆|beans|トウ、ズ|まめ|豆 まめ bean; 豆腐 とうふ tofu; 納豆 なっとう natto (fermented soybeans)
+刺|pierce; stab; thorn|シ|さ.す、さ.さる、さ.し|刺身 さしみ sashimi; 名刺 めいし business card; 刺す さす to stab, to sting
+鮮|fresh; vivid|セン|あざ.やか|新鮮 しんせん fresh
+華|splendor; flower; showy|カ、ケ|はな|豪華 ごうか luxurious; 中華 ちゅうか Chinese food; 華やか はなやか gorgeous, brilliant
+腐|rot; go bad|フ|くさ.る、くさ.れる、くさ.れ|豆腐 とうふ tofu; 腐る くさる to go bad, to rot
+汁|soup; juice|ジュウ|しる、つゆ|汁 しる soup, juice; 汁物 しるもの soup (dish)
+玄|dark; mysterious|ゲン|くろ、くろ.い|玄関 げんかん entrance hall; 玄米 げんまい brown rice
+淡|pale; light; faint|タン|あわ.い|淡い あわい light, pale; 淡白 たんぱく light, plain (taste); 淡々 たんたん matter-of-fact, calm
+
+## 2 Work & business
+管|pipe; tube; manage|カン|くだ|管理 かんり management, control; 管理職 かんりしょく management position; 品質管理 ひんしつかんり quality control
+継|continue; inherit; succeed|ケイ|つ.ぐ|継承 けいしょう succession, inheritance; 中継 ちゅうけい relay, live broadcast; 引き継ぎ ひきつぎ handover
+部|section; part; department|ブ||部署 ぶしょ department, post; 本部 ほんぶ headquarters; 一部分 いちぶぶん a part, a portion
+契|pledge; contract|ケイ|ちぎ.る|契機 けいき opportunity, trigger; 契約書 けいやくしょ written contract; 契約社員 けいやくしゃいん contract employee
+欠|lack; missing; absent|ケツ、ケン|か.ける、か.く|欠勤 けっきん absence from work; 欠陥 けっかん defect, flaw; 不可欠 ふかけつ indispensable
+昇|rise; go up|ショウ|のぼ.る|昇給 しょうきゅう pay raise; 上昇 じょうしょう rise, ascent; 物価上昇 ぶっかじょうしょう rising prices
+績|achievement; result|セキ||業績 ぎょうせき business results, achievements; 実績 じっせき track record, results; 成績表 せいせきひょう report card
+接|contact; touch; connect|セツ、ショウ|つ.ぐ|接客 せっきゃく serving customers; 密接 みっせつ close (relationship); 面接官 めんせつかん interviewer
+従|follow; obey|ジュウ、ショウ、ジュ|したが.う、したが.える、より|従来 じゅうらい conventional, up to now; 従業員 じゅうぎょういん employee, worker; 従う したがう to follow, to obey
+雇|hire; employ|コ|やと.う|雇用 こよう employment; 解雇 かいこ dismissal, firing; 雇う やとう to hire
+育|raise; grow up|イク|そだ.つ、そだ.ち、そだ.てる|教育費 きょういくひ education expenses; 育児休暇 いくじきゅうか childcare leave; 教育 きょういく education
+賃|wage; fee; rent|チン||賃金 ちんぎん wages; 賃貸 ちんたい rental (housing); 家賃 やちん rent
+段|step; stairs; grade|ダン、タン||段階 だんかい stage, step; 段取り だんどり arrangements, plan; 階段 かいだん stairs
+署|office; signature; station|ショ||部署 ぶしょ department, post; 署名 しょめい signature; 警察署 けいさつしょ police station
+派|group; faction; send|ハ||派遣 はけん dispatch, temporary staffing; 立派 りっぱ splendid, fine; 派手 はで flashy, showy
+標|sign; mark; target|ヒョウ|しるべ、しるし|目標達成 もくひょうたっせい reaching one's goal; 目標 もくひょう target, aim; 標準語 ひょうじゅんご standard language
+裁|judge; cut (cloth)|サイ|た.つ、さば.く|決裁 けっさい approval (of a plan by a superior); 裁判 さいばん trial
+暇|free time; leave|カ|ひま、いとま|余暇 よか leisure time; 育児休暇 いくじきゅうか childcare leave; 暇 ひま free (time)
+遇|treat; meet; encounter|グウ|あ.う|待遇 たいぐう treatment, working conditions
+顧|look back; customer|コ|かえり.みる|顧客 こきゃく customer, client
+
+## 2 Media & information
+演|perform; act|エン||出演 しゅつえん appearance (on stage or TV); 演技 えんぎ acting, performance; 公演 こうえん public performance
+著|author; write; notable|チョ、チャク|あらわ.す、いちじる.しい|著者 ちょしゃ author; 著作権 ちょさくけん copyright; 著しい いちじるしい remarkable, striking
+更|again; renew; change|コウ|さら、さら.に、ふ.ける|更新 こうしん update, renewal; 今更 いまさら now (after all this time); 更なる さらなる further, more
+端|edge; end; tip|タン|はし、は、はた|端末 たんまつ terminal, device; 極端 きょくたん extreme; 半端 はんぱ incomplete, half-hearted
+線|line; track|セン|すじ|回線 かいせん line, connection; 沿線 えんせん along a railway line; 線路 せんろ railway track
+編|edit; compile; knit|ヘン|あ.む|編集 へんしゅう editing; 続編 ぞくへん sequel
+掲|put up; display; publish|ケイ|かか.げる|掲載 けいさい publication (in a newspaper); 掲示板 けいじばん bulletin board
+載|carry; load; publish|サイ|の.せる、の.る|掲載 けいさい publication (in a newspaper); 連載 れんさい serialization
+覧|look at; view|ラン|み.る|閲覧 えつらん reading, browsing; ご覧になる ごらんになる to see (honorific); 展覧会 てんらんかい exhibition
+版|edition; printing|ハン||出版社 しゅっぱんしゃ publisher; 出版 しゅっぱん publication
+刊|publish; edition|カン||刊行 かんこう publication (of books), issue
+誌|magazine; record|シ||雑誌社 ざっししゃ magazine publisher; 雑誌 ざっし magazine
+板|board; plank|ハン、バン|いた|掲示板 けいじばん bulletin board; 黒板 こくばん blackboard; まな板 まないた cutting board
+稿|draft; manuscript|コウ|わら、したがき|投稿 とうこう post, contribution
+
+## 2 Law & crime
+被|suffer; receive; cover|ヒ|こうむ.る、おお.う、かぶ.る|被告 ひこく defendant; 被災 ひさい being hit by a disaster; 被害届 ひがいとどけ report of damage (to police)
+害|harm; damage|ガイ||弊害 へいがい harmful effect; 利害 りがい interests, advantages and disadvantages; 障害 しょうがい obstacle, disability
+述|state; mention|ジュツ|の.べる|供述 きょうじゅつ statement, testimony; 前述 ぜんじゅつ aforementioned; 後述 こうじゅつ mentioned later
+備|prepare; equip|ビ|そな.える、そな.わる、つぶさ.に|警備 けいび security, guard; 不備 ふび deficiency, defect (in documents); 備わる そなわる to be equipped with, to be endowed with
+刑|punishment; sentence|ケイ||刑 けい punishment, sentence; 刑務所 けいむしょ prison
+暴|violent; rough|ボウ、バク|あば.く、あば.れる|暴力 ぼうりょく violence; 暴風 ぼうふう storm wind, gale
+訴|sue; complain|ソ|うった.える|訴訟 そしょう lawsuit; 訴える うったえる to sue, to appeal to
+償|compensate; make up for|ショウ|つぐな.う|賠償 ばいしょう compensation; 補償 ほしょう compensation (for loss)
+令|order; command|レイ||法令 ほうれい laws and regulations; 命令 めいれい order, command
+捜|look for; hunt for|ソウ、シュ、シュウ|さが.す|捜査 そうさ investigation (criminal)
+罰|punishment; penalty|バツ、バチ、ハツ|ばっ.する|罰則 ばっそく penalty, penal regulations; 処罰 しょばつ punishment; 罰金 ばっきん fine (penalty)
+釈|explain; release|シャク、セキ|とく、す.てる、ゆる.す|釈放 しゃくほう release (from custody)
+詐|lie; fraud; deceive|サ|いつわ.る|詐欺 さぎ fraud, swindle
+欺|cheat; deceive|ギ|あざむ.く|詐欺 さぎ fraud, swindle
+
+## 2 Nature & environment
+承|accept; consent; hear|ショウ、ジョウ|うけたまわ.る、う.ける|承る うけたまわる to hear, to receive (humble); 承認 しょうにん approval; 承知 しょうち knowing, consent
+拝|worship; respectfully|ハイ|おが.む、おろが.む|拝見 はいけん seeing (humble); 拝借 はいしゃく borrowing (humble)
+参|visit; go; take part|サン、シン|まい.る、まじわる、みつ|参る まいる to go, to come (humble); 参照 さんしょう reference, consulting; 参加 さんか participation
+伺|visit (humbly); ask (humbly)|シ|うかが.う|伺い うかがい visit, inquiry (humble); 伺う うかがう to visit, to ask (humble)
+召|call; summon; wear (honorific)|ショウ|め.す|召し上がる めしあがる to eat, to drink (honorific)
+域|area; region|イキ||流域 りゅういき river basin; 区域 くいき zone, district; 領域 りょういき territory, field
+潮|tide; current|チョウ|しお、うしお|潮 しお tide; 干潮 かんちょう low tide; 満潮 まんちょう high tide
+省|ministry; save; omit|セイ、ショウ|かえり.みる、はぶ.く|省略 しょうりゃく omission, abbreviation; 省く はぶく to omit, to cut out; 省エネ しょうエネ energy saving
+再|again; re-|サイ、サ|ふたた.び|再開 さいかい resumption; 再開発 さいかいはつ redevelopment; 再生可能 さいせいかのう renewable
+可|possible; can; approve|カ、コク||不可欠 ふかけつ indispensable; 再生可能 さいせいかのう renewable; 許可 きょか permission
+系|system; lineage|ケイ||生態系 せいたいけい ecosystem
+樹|tree; plant; establish|ジュ|き|樹木 じゅもく trees
+粉|powder; flour|フン|こ、こな|花粉 かふん pollen; 小麦粉 こむぎこ flour; 花粉症 かふんしょう hay fever
+幹|trunk; main part|カン|みき|幹 みき trunk (of a tree); 新幹線 しんかんせん bullet train
+河|big river; stream|カ|かわ|河川 かせん rivers
+沖|open sea; offshore|チュウ|おき、おきつ、ちゅう.する|沖 おき offshore, open sea
+湾|bay; gulf|ワン|いりえ|湾 わん bay
+廃|abolish; discard; waste|ハイ|すた.れる、すた.る|廃棄物 はいきぶつ waste
+棄|throw away; abandon|キ|す.てる|廃棄物 はいきぶつ waste
+滅|destroy; perish|メツ|ほろ.びる、ほろ.ぶ、ほろ.ぼす|絶滅 ぜつめつ extinction
+噴|erupt; spout|フン|ふ.く|噴火 ふんか eruption
+泥|mud|デイ、ナイ、デ|どろ、なず.む|泥 どろ mud; 泥棒 どろぼう thief
+芽|bud; sprout|ガ|め|芽 め bud, sprout
+熊|bear|ユウ|くま|熊 くま bear
+飼|keep (animals); raise|シ|か.う|飼う かう to keep (a pet)
+浜|beach; seashore|ヒン|はま|浜 はま beach
+丘|hill|キュウ|おか|丘 おか hill
+稲|rice plant|トウ、テ|いね|稲 いね rice plant
+尾|tail; end|ビ|お|尻尾 しっぽ tail
+豚|pig; pork|トン|ぶた|豚 ぶた pig; 豚肉 ぶたにく pork
+
+## 2 Weather & disasters
+快|pleasant; quick|カイ|こころよ.い|快晴 かいせい clear sky; 快い こころよい pleasant, agreeable; 愉快 ゆかい pleasant, delightful
+災|disaster|サイ|わざわ.い|被災 ひさい being hit by a disaster; 防災 ぼうさい disaster prevention; 被災地 ひさいち disaster area
+震|shake; quake|シン|ふる.う、ふる.える|震度 しんど seismic intensity; 余震 よしん aftershock; 震源 しんげん epicenter
+余|surplus; extra; more than|ヨ|あま.る、あま.り、あま.す|余震 よしん aftershock; 余暇 よか leisure time; 余裕 よゆう room to spare, composure
+象|elephant; image; phenomenon|ショウ、ゾウ|かたど.る|気象 きしょう weather, meteorology; 対象 たいしょう target, object; 印象 いんしょう impression
+崩|collapse; crumble|ホウ|くず.れる、くず.す|雪崩 なだれ avalanche; 土砂崩れ どしゃくずれ landslide; 崩す くずす to break down, to change (money)
+露|dew; expose; Russia|ロ、ロウ|つゆ|露 つゆ dew; 露骨 ろこつ blatant, open
+燥|parch; dry out|ソウ|はしゃ.ぐ|乾燥 かんそう dryness
+突|sudden; thrust; protrude|トツ、カ|つ.く|突風 とっぷう gust of wind; 突く つく to poke, to prick; 突然 とつぜん suddenly (out of nowhere)
+巻|roll; wind; volume|カン、ケン|ま.く、まき、ま.き|竜巻 たつまき tornado; 巻く まく to wind, to roll up
+避|avoid; evade|ヒ|さ.ける、よ.ける|避難所 ひなんじょ evacuation shelter; 避難 ひなん evacuation; 避ける さける to avoid
+旧|old; former|キュウ|ふる.い、もと|復旧 ふっきゅう restoration
+興|interest; revive|コウ、キョウ|おこ.る、おこ.す|復興 ふっこう reconstruction, recovery; 興味 きょうみ interest; 興奮 こうふん excitement
+豪|great; powerful; heavy (rain)|ゴウ|えら.い|豪雨 ごうう torrential rain; 豪華 ごうか luxurious
+
+## 2 Movement & change
+変|change; strange|ヘン|か.わる、か.わり、か.える|変動 へんどう fluctuation; 変遷 へんせん transition, changes over time; 変換 へんかん conversion
+展|expand; unfold; display|テン||展開 てんかい development, expansion; 発展途上 はってんとじょう developing; 発展 はってん development, growth
+停|stop; halt|テイ|と.める、と.まる|停滞 ていたい stagnation; 停留所 ていりゅうじょ bus stop; 停電 ていでん power outage
+傾|lean; tilt; tend|ケイ|かたむ.く、かたむ.ける、かたぶ.く|傾ける かたむける to tilt, to lean; 首を傾げる くびをかしげる to be puzzled; 傾く かたむく to lean, to tilt
+途|way; route|ト|みち|発展途上 はってんとじょう developing; 途中 とちゅう on the way, midway
+狭|narrow|キョウ、コウ|せま.い、せば.める、せば.まる|狭める せばめる to narrow (something); 狭い せまい narrow, cramped; 狭まる せばまる to narrow
+蒸|steam; humid|ジョウ、セイ|む.す、む.れる、む.らす|蒸発 じょうはつ evaporation; 蒸す むす to steam; 蒸し暑い むしあつい humid and hot
+撤|withdraw; remove|テツ||撤退 てったい withdrawal
+
+## 2 な-adjectives
+順|order; turn; obey|ジュン||順調 じゅんちょう going smoothly; 順位 じゅんい ranking, order; 手順 てじゅん procedure, steps
+厳|strict; severe|ゲン、ゴン|おごそ.か、きび.しい、いか.めしい|厳か おごそか solemn; 厳重 げんじゅう strict, tight (security); 厳しい きびしい strict
+簡|simple; brief|カン、ケン|えら.ぶ、ふだ|簡潔 かんけつ concise; 簡単 かんたん easy, simple
+懸|hang; stake (one's life)|ケン、ケ|か.ける、か.かる|懸命 けんめい eager, earnest
+柔|soft; gentle|ジュウ、ニュウ|やわ.らか、やわ.らかい、やわ|柔軟 じゅうなん flexible; 柔道 じゅうどう judo; 柔らかい やわらかい soft
+軟|soft; flexible|ナン|やわ.らか、やわ.らかい|柔軟 じゅうなん flexible
+宝|treasure|ホウ|たから|重宝 ちょうほう handy, useful
+吉|good luck|キチ、キツ|よし|不吉 ふきつ unlucky, ominous
+審|judge; examine|シン|つまび.らか、つぶさ.に|不審 ふしん suspicious, doubtful (person)
+頑|stubborn|ガン|かたく|頑丈 がんじょう solid, sturdy; 頑固 がんこ stubborn; 頑張る がんばる to do one's best
+丈|length; height; strong|ジョウ|たけ、だけ|頑丈 がんじょう solid, sturdy; 丈夫 じょうぶ strong, durable; 大丈夫 だいじょうぶ all right, OK
+怠|lazy; neglect|タイ|おこた.る、なま.ける|怠惰 たいだ lazy, idle; 怠る おこたる to neglect, to be lazy about; 怠ける なまける to be lazy
+穏|calm; quiet|オン|おだ.やか|穏便 おんびん peaceful, without fuss; 穏やか おだやか calm, gentle
+剰|surplus; excess|ジョウ|あまつさえ、あま.り、あま.る|過剰 かじょう excessive
+窮|extreme; hard up|キュウ、キョウ|きわ.める、きわ.まる、きわ.まり|窮屈 きゅうくつ cramped, constrained
+屈|bend; yield|クツ|かが.む、かが.める|窮屈 きゅうくつ cramped, constrained; 退屈 たいくつ boredom, boring
+爽|refreshing|ソウ|あき.らか、さわ.やか、たがう|爽やか さわやか refreshing, fresh
+酷|cruel; severe|コク|ひど.い|残酷 ざんこく cruel
+粗|rough; coarse|ソ|あら.い|粗末 そまつ crude, humble, wasteful; 粗い あらい coarse
+滑|slippery; slide|カツ、コツ|すべ.る、なめ.らか|滑らか なめらか smooth; 滑る すべる to slip, to slide
+凡|ordinary; common|ボン、ハン|およ.そ、おうよ.そ、すべ.て|平凡 へいぼん ordinary, common
+純|pure; genuine|ジュン||単純 たんじゅん simple, uncomplicated
+
+## 2 Housing & town
+居|be; live; stay|キョ、コ|い.る、お.る|住居 じゅうきょ residence, dwelling; 入居 にゅうきょ moving in; 転居 てんきょ change of address
+街|street; town|ガイ、カイ|まち|街並み まちなみ streetscape, row of houses; 繁華街 はんかがい busy shopping area; 商店街 しょうてんがい shopping street
+団|group; organization|ダン、トン|かたまり、まる.い|団地 だんち housing complex; 布団 ふとん futon
+築|build; construct|チク|きず.く|建築 けんちく architecture, construction
+層|layer; class; stratum|ソウ||高層 こうそう high-rise; 一層 いっそう even more
+漁|fishing|ギョ、リョウ|あさ.る|漁村 ぎょそん fishing village; 漁業 ぎょぎょう fishing industry
+隣|next door; neighboring|リン|とな.る、となり|近隣 きんりん neighboring area; 隣 となり next to, neighbor
+繁|prosperous; frequent; thick|ハン|しげ.る、しげ.く|繁華街 はんかがい busy shopping area
+
+## 2 More verbs
+異|different; strange|イ|こと、こと.なる、け|異動 いどう personnel change, transfer; 異論 いろん objection, different opinion; 異なる ことなる to differ
+損|loss; damage|ソン|そこ.なう、そこな.う、そこ.ねる|損失 そんしつ loss; 損なう そこなう to harm, to damage; 損 そん loss, disadvantage
+及|reach; extend|キュウ|およ.ぶ、およ.び、および|及ぶ およぶ to reach, to extend to; 及ぼす およぼす to exert, to cause (an effect); 及び および and (formal)
+抱|hold; embrace; hug|ホウ|だ.く、いだ.く、かか.える|抱く いだく to harbor (feelings), to embrace (formal); 抱える かかえる to hold (in arms), to have (problems); 抱きしめる だきしめる to hug
+養|raise; nourish|ヨウ、リョウ|やしな.う|養う やしなう to support (a family), to cultivate; 栄養 えいよう nutrition; 休養 きゅうよう rest (to recover)
+挑|challenge|チョウ|いど.む|挑む いどむ to challenge, to take on; 挑戦 ちょうせん challenge (attempt)
+至|reach; arrive; utmost|シ|いた.る|至急 しきゅう urgent, immediately; 至る いたる to reach, to lead to
+基|base; foundation|キ|もと、もとい|基づく もとづく to be based on; 基本 きほん basics, basic; 基準 きじゅん standard, criterion
+伴|accompany; partner|ハン、バン|ともな.う|伴う ともなう to accompany, to involve
+潤|moist; profit|ジュン|うるお.う、うるお.す、うる.む|潤う うるおう to be moist, to profit; 潤す うるおす to moisten, to enrich
+培|cultivate|バイ|つちか.う|培う つちかう to cultivate, to foster
+蓄|store; save up|チク|たくわ.える|蓄積 ちくせき accumulation; 蓄える たくわえる to store, to save up
+励|encourage; strive|レイ|はげ.む、はげ.ます|励む はげむ to strive, to work hard; 励ます はげます to encourage
+慰|comfort; console|イ|なぐさ.める、なぐさ.む|慰め なぐさめ comfort, consolation; 慰める なぐさめる to comfort
+悟|realize; enlightenment|ゴ|さと.る|悟る さとる to realize, to see the truth; 覚悟 かくご readiness (for the worst)
+枯|wither; dry up|コ|か.れる、か.らす|枯れる かれる to wither
+撮|take (a photo)|サツ|と.る、つま.む|撮る とる to take (a photo)
+弾|bullet; play (an instrument); bounce|ダン、タン|ひ.く、はず.む、たま|弾く ひく to play (an instrument)
+
+## 2 Quantity & degree
+臨|face; attend; temporary|リン|のぞ.む|臨時 りんじ temporary, special; 臨む のぞむ to face, to attend
+歳|years old; age; year|サイ、セイ|とし、とせ、よわい|歳月 さいげつ years, time (literary)
+昨|previous; yesterday|サク||昨今 さっこん these days, recently; 昨日 きのう yesterday; 昨年 さくねん last year (formal)
+倍|double; times|バイ||倍率 ばいりつ magnification, ratio of applicants; 倍増 ばいぞう doubling; 倍 ばい double, times
+寸|measure; a little|スン||寸法 すんぽう measurements, dimensions; 寸前 すんぜん just before, on the verge of
+角|corner; angle; horn|カク|かど、つの|角度 かくど angle; 方角 ほうがく direction, bearings; 角 かど corner
+般|general; all|ハン||全般 ぜんぱん whole, general; 一般的 いっぱんてき general, common
+尺|measure; foot (length)|シャク||尺度 しゃくど measure, yardstick
+激|intense; violent|ゲキ|はげ.しい|激増 げきぞう sharp increase; 感激 かんげき deep emotion, being thrilled; 激しい はげしい intense, violent
+
+## 2 Place & direction
+跡|trace; mark; ruins|セキ|あと|跡 あと trace, ruins; 跡地 あとち former site
+沿|along; follow|エン|そ.う|沿線 えんせん along a railway line; 沿岸 えんがん coast, along the shore
+頂|top; summit; receive|チョウ|いただ.く、いただき|頂上 ちょうじょう summit, top; 頂点 ちょうてん peak, top
+周|around; circumference|シュウ|まわ.り|周辺 しゅうへん surroundings, vicinity; 周り まわり surroundings, around
+辺|area; vicinity; side|ヘン|あた.り、ほと.り|周辺 しゅうへん surroundings, vicinity; 辺り あたり vicinity, around here
+郊|suburbs|コウ||近郊 きんこう suburbs, outskirts; 郊外 こうがい suburbs
+岸|shore; bank|ガン|きし|沿岸 えんがん coast, along the shore; 岸 きし shore, bank; 海岸 かいがん coast, seashore
+側|side|ソク|かわ、がわ、そば|側面 そくめん side, aspect; 内側 うちがわ inner side; 外側 そとがわ outer side
+央|center; middle|オウ||中央 ちゅうおう center, central
+隅|corner; nook|グウ|すみ|片隅 かたすみ corner, nook (of a room); 隅 すみ corner (inside)
+
+## 2 Actions with things
+混|mix; crowded|コン|ま.じる、ま.ざる、ま.ぜる|掻き混ぜる かきまぜる to stir; 混ぜ合わせる まぜあわせる to mix together; 混ぜる まぜる to mix
+垂|hang down; drip|スイ|た.れる、た.らす、た.れ|垂直 すいちょく vertical, perpendicular; 垂らす たらす to drip, to let hang down
+詰|pack; stuff; blame|キツ、キチ|つ.める、つ.め、つ.まる|詰め込む つめこむ to cram, to pack in; 缶詰 かんづめ canned food; 詰める つめる to pack, to stuff
+磨|polish; brush|マ|みが.く、す.る|磨き上げる みがきあげる to polish up; 磨く みがく to brush, to polish; 歯磨き はみがき brushing teeth
+畳|tatami; fold|ジョウ、チョウ|たた.む、たたみ、かさ.なる|畳み込む たたみこむ to fold in; 畳む たたむ to fold
+扱|handle; treat|ソウ、キュウ|あつか.い、あつか.う、あつか.る|扱い あつかい treatment, handling; 取り扱い とりあつかい handling (of goods); 扱う あつかう to handle, to treat
+覆|cover; overturn|フク|おお.う、くつがえ.す、くつがえ.る|覆う おおう to cover
+砕|break; smash|サイ|くだ.く、くだ.ける|砕く くだく to crush, to break into pieces; 砕ける くだける to break into pieces
+裂|tear; split|レツ|さ.く、さ.ける|裂く さく to tear, to split
+
+## 2 する verbs
+繰|reel; spin; repeat|ソウ|く.る|繰り上げる くりあげる to move up, to bring forward; 繰り下げる くりさげる to move down, to postpone; 繰り返す くりかえす to repeat
+浮|float|フ|う.く、う.かれる、う.かぶ|思い浮かぶ おもいうかぶ to come to mind; 浮かぶ うかぶ to float, to come to mind
+催|hold (an event); sponsor|サイ|もよう.す、もよお.す|開催 かいさい holding (an event); 主催者 しゅさいしゃ organizer, sponsor; 主催 しゅさい hosting, sponsorship
+援|help; aid|エン||支援 しえん support, assistance; 援助 えんじょ aid, assistance; 応援 おうえん cheering, support
+拒|refuse; reject|キョ、ゴ|こば.む|拒否 きょひ refusal; 拒絶 きょぜつ rejection
+延|extend; postpone|エン|の.びる、の.べる、の.べ|延長 えんちょう extension; 遅延 ちえん delay; 延期 えんき postponement
+採|pick; adopt; collect|サイ|と.る|採択 さいたく adoption (of a proposal); 採用 さいよう hiring, adoption; 採点 さいてん grading, marking
+導|lead; guide|ドウ|みちび.く|導入 どうにゅう introduction (of a system); 指導 しどう guidance, coaching
+充|fill; allot|ジュウ|あ.てる、み.たす|補充 ほじゅう replenishment, refill; 充電 じゅうでん charging (a battery); 充分 じゅうぶん sufficient
+貢|contribute; tribute|コウ、ク|みつ.ぐ|貢献 こうけん contribution
+維|maintain; fiber|イ||維持 いじ maintenance, keeping up
+促|urge; prompt|ソク|うなが.す|促進 そくしん promotion, encouragement
+揮|wave; command; scatter|キ|ふる.う|発揮 はっき showing (ability)
+譲|hand over; yield; concede|ジョウ|ゆず.る|譲歩 じょうほ concession
+訂|correct; revise|テイ|ただ.す|訂正 ていせい correction (of a mistake)
+克|overcome|コク|か.つ|克服 こくふく overcoming
+遂|accomplish; carry out|スイ|と.げる、つい.に|遂行 すいこう carrying out, accomplishment
+了|finish; complete|リョウ||終了 しゅうりょう end, finish
+
+## 2 い-adjectives
+潔|pure; clean|ケツ|いさぎよ.い|潔い いさぎよい graceful, manly (accepting defeat); 簡潔 かんけつ concise
+賢|wise; clever|ケン|かしこ.い|賢明 けんめい wise, sensible; 賢い かしこい wise, clever
+煙|smoke|エン|けむ.る、けむり、けむ.い|煙たい けむたい smoky, awkward to be around; 煙い けむい smoky
+騒|noise; make noise|ソウ|さわ.ぐ、うれい、さわ.がしい|騒々しい そうぞうしい noisy, boisterous; 騒ぐ さわぐ to make noise; 騒音 そうおん noise
+慌|panic; be flustered|コウ|あわ.てる、あわ.ただしい|慌ただしい あわただしい busy, hurried; 慌てる あわてる to panic, to be flustered
+甚|very; extremely|ジン|はなは.だ、はなは.だしい|甚だしい はなはだしい extreme, excessive
+荒|rough; wild|コウ|あ.らす、あ.れる、あら.い|荒い あらい rough, violent
+鋭|sharp; keen|エイ|するど.い|鋭い するどい sharp
+詳|detailed|ショウ|くわ.しい、つまび.らか|詳しい くわしい detailed, knowing a lot about
+怪|suspicious; mysterious|カイ、ケ|あや.しい、あや.しむ|怪しい あやしい suspicious
+
+## 2 Abstract nouns
+軒|eaves; counter for houses|ケン|のき|軒並み のきなみ all, across the board; 一軒家 いっけんや house on its own (detached)
+到|arrive; reach|トウ|いた.る|到底 とうてい (not) at all, by no means; 到着 とうちゃく arrival
+底|bottom|テイ|そこ|到底 とうてい (not) at all, by no means; 底 そこ bottom
+即|immediately; namely|ソク|つ.く、つ.ける、すなわ.ち|即座に そくざに immediately, on the spot
+形|shape; form|ケイ、ギョウ|かた、かたち、なり|形式 けいしき form, format; 形勢 けいせい situation, state of affairs; 形 かたち shape
+構|build; posture; mind|コウ|かま.える、かま.う|構造 こうぞう structure; 機構 きこう mechanism, organization; 結構 けっこう fine, enough, no thank you
+恵|blessing; favor|ケイ、エ|めぐ.む、めぐ.み|恵み めぐみ blessing; 恩恵 おんけい benefit, blessing
+局|bureau; office; situation|キョク|つぼね|局面 きょくめん phase, situation; 薬局 やっきょく pharmacy; 郵便局 ゆうびんきょく post office
+序|order; preface|ジョ|つい.で、ついで|秩序 ちつじょ order, discipline; 順序 じゅんじょ order, sequence
+織|weave|ショク、シキ|お.る、お.り、おり|組織 そしき organization
+典|rule; ceremony; standard book|テン、デン||典型 てんけい typical example, model
+型|type; model; mould|ケイ|かた|典型 てんけい typical example, model; 髪型 かみがた hairstyle
+範|example; model; limit|ハン||規範 きはん norm, standard; 模範 もはん model, example; 範囲 はんい range, scope
+緯|latitude; horizontal|イ|よこいと、ぬき|経緯 けいい details, how something happened
+秩|order|チツ||秩序 ちつじょ order, discipline
+
+## 2 More nouns
+離|separate; leave|リ|はな.れる、はな.す|手が離せない てがはなせない too busy to stop; 離婚 りこん divorce; 距離 きょり distance
+腰|waist; lower back|ヨウ|こし|腰が低い こしがひくい humble, modest; 腰 こし lower back, hips
+堅|firm; hard; solid|ケン|かた.い|口が堅い くちがかたい can keep a secret
+踏|step on; tread|トウ|ふ.む、ふ.まえる|踏切 ふみきり railroad crossing; 踏む ふむ to step on
+訳|translate; reason|ヤク|わけ|内訳 うちわけ breakdown (of costs); 訳 わけ reason, meaning; 翻訳 ほんやく translation
+裏|back; reverse side|リ|うら|裏付け うらづけ support, backing (evidence); 裏 うら back side, reverse
+貴|precious; noble|キ|たっと.い、とうと.い、たっと.ぶ|貴重品 きちょうひん valuables; 貴い とうとい precious, noble; 貴重 きちょう valuable, precious
+誤|mistake; err|ゴ|あやま.る|誤差 ごさ margin of error; 誤解 ごかい misunderstanding; 誤る あやまる to make an error
+位|rank; place; about|イ|くらい、ぐらい|順位 じゅんい ranking, order; 単位 たんい unit, credit; 位置 いち position
+措|put aside; measure|ソ|お.く|措置 そち measure, step
+緒|cord; beginning; together|ショ、チョ|お、いとぐち|内緒 ないしょ secret (between people), confidential; 一緒に いっしょに together
+却|rather; reject; withdraw|キャク|かえ.って、しりぞ.く、しりぞ.ける|返却 へんきゃく return (of something borrowed)
+栄|prosper; glory|エイ、ヨウ|さか.える、は.え、は.える|見栄 みえ vanity, show; 栄養 えいよう nutrition
+油|oil|ユ、ユウ|あぶら|油断 ゆだん carelessness, letting one's guard down; 油 あぶら oil
+益|benefit; gain; profit|エキ、ヤク|ま.す|利益率 りえきりつ profit rate; 利益 りえき profit
+兼|combine; double as|ケン|か.ねる|気兼ね きがね hesitation, feeling constrained
+循|follow; circulate|ジュン||悪循環 あくじゅんかん vicious circle
+架|shelf; frame; build (a bridge)|カ|か.ける、か.かる|架空 かくう fictitious, imaginary
+陥|fall into; collapse|カン|おちい.る、おとしい.れる|欠陥 けっかん defect, flaw
+裕|plenty; abundant|ユウ||余裕 よゆう room to spare, composure
+
+## 2 Food & drink
+劇|drama; play|ゲキ||劇 げき play, drama; 劇場 げきじょう theater; 演劇 えんげき theater (art form)
+俳|actor; haiku|ハイ||俳優 はいゆう actor, performer
+奏|play (music)|ソウ|かな.でる|演奏 えんそう musical performance
+宗|religion; sect|シュウ、ソウ|むね|宗教 しゅうきょう religion
+紅|crimson; deep red|コウ、ク|べに、くれない、あか.い|紅茶 こうちゃ black tea; 紅葉 こうよう autumn leaves
+乳|milk; breast|ニュウ|ちち、ち|牛乳 ぎゅうにゅう milk
+卵|egg|ラン|たまご|卵 たまご egg
+菓|sweets; cake|カ||お菓子 おかし sweets, snacks
+糖|sugar|トウ||砂糖 さとう sugar
+喫|drink; smoke; eat|キツ|の.む|喫茶店 きっさてん café
+箸|chopsticks|チョ、チャク|はし|箸 はし chopsticks
+
+## 2 Daily life
+誕|be born|タン||誕生 たんじょう birth; 誕生日 たんじょうび birthday
+賀|congratulate|ガ||年賀状 ねんがじょう New Year's card
+奥|inside; interior; depths|オウ|おく、おく.まる、くま|奥 おく the back, inner part; 奥さん おくさん (someone's) wife
+縦|vertical; length|ジュウ|たて|縦 たて vertical, length
+閉|close; shut|ヘイ|と.じる、と.ざす、し.める|閉める しめる to close (something); 閉まる しまる to close (by itself)
+濯|wash; rinse|タク|すす.ぐ、ゆす.ぐ|洗濯機 せんたくき washing machine; 洗濯する せんたくする to do the laundry
+坊|boy; monk|ボウ、ボッ||寝坊 ねぼう oversleeping; 赤ん坊 あかんぼう infant, baby (plain word)
+普|general; universal|フ|あまね.く、あまねし|普通 ふつう normal, usually
+鍵|key|ケン|かぎ|鍵をかける かぎをかける to lock
+趣|taste; interest; elegance|シュ|おもむき、おもむ.く|趣味 しゅみ hobby
+
+## 2 Things that change
+丁|block (of town); politely; counter for tools|チョウ、テイ、チン|ひのと|丁寧 ていねい polite, careful; 包丁 ほうちょう kitchen knife
+寧|polite; rather|ネイ|むし.ろ|丁寧 ていねい polite, careful
+沸|boil|フツ|わ.く、わ.かす|沸く わく to boil; 沸かす わかす to boil (water)
+贈|present; give (a gift)|ゾウ、ソウ|おく.る|贈り物 おくりもの gift
+触|touch; feel|ショク|ふ.れる、さわ.る、さわ|触る さわる to touch; 触れる ふれる to touch (lightly), to mention
+飾|decorate|ショク|かざ.る、かざ.り|飾る かざる to decorate
+
+## 2 Body & health
+祈|pray; wish|キ|いの.る|祈る いのる to pray; 祈り いのり prayer
+我|I; self; ego|ガ|われ、わ|我慢 がまん patience, putting up with; 我慢強い がまんづよい patient, persevering
+奮|stir up; be roused|フン|ふる.う|興奮 こうふん excitement
+緊|tense; tight|キン|し.める、し.まる|緊張 きんちょう nervousness, tension
+寂|lonely; quiet|ジャク、セキ|さび、さび.しい、さび.れる|寂しい さびしい lonely
+肌|skin; texture|キ|はだ|肌 はだ skin (texture); 肌寒い はださむい chilly
+射|shoot; shine into|シャ|い.る、さ.す、う.つ|注射 ちゅうしゃ injection
+亡|die; dead; the late|ボウ、モウ|な.い、ほろ.びる、ほろ.ぶ|亡くなる なくなる to pass away
+膚|skin|フ|はだ|皮膚 ひふ skin (organ)
+舌|tongue|ゼツ|した|舌 した tongue
+肺|lungs|ハイ||肺 はい lung
+喉|throat|コウ|のど|喉 のど throat
+膝|knee; lap|シツ|ひざ|膝 ひざ knee
+吐|vomit; spit|ト|は.く、つ.く|吐く はく to throw up, to breathe out; 吐き気 はきけ nausea
+爪|nail; claw|ソウ|つめ|爪 つめ nail, claw; 爪切り つめきり nail clipper
+
+## 2 Change & movement
+往|go; journey|オウ|い.く、いにしえ、さき.に|往復 おうふく round trip; 往来 おうらい coming and going, traffic
+操|operate; maneuver; chastity|ソウ、サン|みさお、あやつ.る|操作 そうさ operation (of a machine); 体操 たいそう gymnastics, exercises
+偶|by chance; even number; doll|グウ|たま|偶数 ぐうすう even number; 偶然 ぐうぜん by chance, coincidence
+幅|width; breadth|フク|はば|幅 はば width
+距|distance|キョ|へだ.たる、けづめ|距離 きょり distance
+伸|stretch; extend|シン|の.びる、の.ばす、の.べる|伸びる のびる to stretch, to grow; 伸ばす のばす to lengthen, to stretch out
+
+## 2 Things
+針|needle; pin|シン|はり|針 はり needle; 方針 ほうしん policy
+缶|can; tin|カン|かま|缶 かん can; 缶詰 かんづめ canned food
+忙|busy|ボウ、モウ|いそが.しい、せわ.しい、おそ.れる|忙しい いそがしい busy
+郵|mail; post|ユウ||郵便局 ゆうびんきょく post office
+蔵|storehouse; own|ゾウ、ソウ|くら、おさ.める、かく.れる|冷蔵庫 れいぞうこ refrigerator
+封|seal|フウ、ホウ||封筒 ふうとう envelope
+筒|tube; pipe|トウ|つつ|封筒 ふうとう envelope
+傘|umbrella|サン|かさ|傘 かさ umbrella
+棚|shelf|ホウ|たな|棚 たな shelf; 本棚 ほんだな bookshelf
+房|room; tuft; bunch|ボウ|ふさ|暖房 だんぼう heating; 冷房 れいぼう air conditioning
+鉛|lead (metal)|エン|なまり|鉛筆 えんぴつ pencil
+
+## 2 Personality
+涼|cool; refreshing|リョウ|すず.しい、すず.む、すず.やか|涼しい すずしい cool
+帽|cap; hat|ボウ、モウ|ずきん、おお.う|帽子 ぼうし hat, cap
+履|wear (on feet); carry out|リ|は.く|履く はく to wear (shoes, trousers); 履歴書 りれきしょ résumé
+咲|bloom; blossom|ショウ|さ.く|咲く さく to bloom
+偉|great; admirable|イ|えら.い|偉い えらい great, admirable
+慎|careful; discreet|シン|つつし.む、つつ.ましい、つつし|慎重 しんちょう careful, cautious
+
+## 2 Communication
+較|compare; contrast|カク、コウ|くら.べる|比較 ひかく comparison
+憶|memory; remember|オク||記憶 きおく memory
+依|depend on; request|イ、エ|よ.る|依頼 いらい request (formal)
+句|phrase; clause; haiku|ク||文句 もんく complaint
+秘|secret; hide|ヒ|ひ.める、ひそ.か、かく.す|秘密 ひみつ secret
+叫|shout; yell|キョウ|さけ.ぶ|叫ぶ さけぶ to shout
+噂|rumor; gossip|ソン|うわさ|噂 うわさ rumor
+黙|silent; be quiet|モク、ボク|だま.る、もだ.す|黙る だまる to be silent
+
+## 2 Town & places
+井|well|セイ、ショウ|い|天井 てんじょう ceiling
+壁|wall|ヘキ|かべ|壁 かべ wall
+枕|pillow|チン、シン|まくら|枕 まくら pillow
+廊|corridor|ロウ||廊下 ろうか hallway
+城|castle|ジョウ、セイ|しろ|城 しろ castle
+塔|tower; pagoda|トウ||塔 とう tower
+
+## 2 Work & company
+梅|plum|バイ|うめ|梅雨 つゆ rainy season
+霧|fog; mist|ム、ボウ、ブ|きり|霧 きり fog, mist
+翌|the next; the following|ヨク||翌日 よくじつ the next day
+瞬|blink; moment|シュン|またた.く、まじろ.ぐ|瞬間 しゅんかん moment, instant; 一瞬 いっしゅん an instant
+就|take up (a post); settle|シュウ、ジュ|つ.く、つ.ける|就職 しゅうしょく getting a job
+功|success; merit|コウ、ク|いさお|成功 せいこう success
+僚|colleague|リョウ||同僚 どうりょう colleague
+
+## 2 Trouble & accidents
+憲|constitution|ケン||憲法 けんぽう constitution
+掘|dig|クツ|ほ.る|掘る ほる to dig
+埋|bury; fill up|マイ|う.める、う.まる、う.もれる|埋める うめる to bury, to fill in
+挟|put between; pinch|キョウ、ショウ|はさ.む、はさ.まる、わきばさ.む|挟む はさむ to put between
+超|exceed; super-|チョウ|こ.える、こ.す|超える こえる to exceed
+爆|explode; burst|バク|は.ぜる|爆発 ばくはつ explosion
+
+## 2 Ideas & things
+灰|ash|カイ|はい|灰皿 はいざら ashtray
+鍋|pot; pan|カ|なべ|鍋 なべ pot, pan
+誰|who|スイ|だれ、たれ、た|誰 だれ who
+僕|I (male); me|ボク|しもべ|僕 ぼく I (boys, casual)
+影|shadow; image|エイ|かげ|影響 えいきょう influence, effect
+響|echo; resound|キョウ|ひび.く|影響 えいきょう influence, effect
+徴|sign; indication; collect|チョウ、チ|しるし|特徴 とくちょう characteristic
+監|oversee; supervise|カン||監督 かんとく manager, director
+督|command; supervise|トク||監督 かんとく manager, director
+釣|fish (with a rod); catch|チョウ|つ.る、つ.り|釣り つり fishing; お釣り おつり change (money)

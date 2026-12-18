@@ -10,7 +10,7 @@ class ExamTest {
     private val lib = testLibrary
 
     @Test fun everyLevelMakesAFullExamWithTheRealParts() {
-        for (level in listOf(5, 4, 3)) repeat(25) { seed ->
+        for (level in JLPT_LEVELS) repeat(25) { seed ->
             val spec = ExamSpec.of(level)
             val qs = Exam.make(lib, level, Random(seed))
             val name = "N$level seed $seed"
@@ -36,19 +36,20 @@ class ExamTest {
         assertTrue(Exam.make(lib, 5, Random(7)) != Exam.make(lib, 5, Random(8)))
     }
 
-    @Test fun readingAndSpellingQuestionsUnderlineTheWord() {
-        val qs = Exam.make(lib, 4, Random(3))
+    @Test fun readingAndSpellingQuestionsUnderlineTheWord() = JLPT_LEVELS.forEach { level ->
+        val spec = ExamSpec.of(level)
+        val qs = Exam.make(lib, level, Random(3))
         val reading = qs.filter { it.prompt == "How is the underlined word read?" }
         val spelling = qs.filter { it.prompt == "How is the underlined word written?" }
-        assertEquals(4, reading.size)
-        assertEquals(4, spelling.size)
+        assertEquals(spec.kanji, reading.size)
+        assertEquals(spec.spelling, spelling.size)
         (reading + spelling).forEach { q ->
             val marked = q.text.substringAfter('⟦').substringBefore('⟧')
             assertTrue(q.text, marked.isNotEmpty())
             // A reading question underlines the word in kanji and offers kana; a spelling question the other way round.
             val written = if (q in reading) marked else q.options[q.answer]
-            val levelKanji = lib.kanji.filter { it.level >= 4 }.map { it.char.single() }.toSet()
-            assertTrue("$written has kanji above N4", written.all { it !in '\u3400'..'\u9FFF' || it in levelKanji })
+            val levelKanji = lib.kanji.filter { it.level >= level }.map { it.char.single() }.toSet()
+            assertTrue("$written has kanji above N$level", written.all { it !in '\u3400'..'\u9FFF' || it in levelKanji })
             if (q in reading) assertTrue(lib.words.any { it.written == marked && it.reading == q.options[q.answer] })
             else assertTrue(lib.words.any { it.reading == marked && it.written == q.options[q.answer] })
         }
@@ -85,6 +86,46 @@ class ExamTest {
         val noReading = qs3.mapIndexed { i, q -> if (q.part == Part.READING) null else q.answer.also { assertTrue(i >= 0) } }
         Exam.score(n3, qs3, noReading, 0).let { assertEquals(listOf(60, 0, 60), it.parts); assertFalse(it.passed) }
         Exam.score(n3, qs3, qs3.map { it.answer }, 0).let { assertEquals(180, it.total); assertTrue(it.passed) }
+    }
+
+    @Test fun theN2ExamIsScoredInThreePartsLikeN3() {
+        val n2 = ExamSpec.of(2)
+        assertEquals(listOf(60, 60, 60), n2.scored.map { it.max })
+        val qs = Exam.make(lib, 2, Random(5))
+        Exam.score(n2, qs, qs.map { it.answer }, 0).let { assertEquals(listOf(60, 60, 60), it.parts); assertTrue(it.passed) }
+        // Each part needs its minimum: all of reading wrong fails even with everything else right (120 > 90).
+        val noReading = qs.map { q -> if (q.part == Part.READING) null else q.answer }
+        Exam.score(n2, qs, noReading, 0).let { assertEquals(120, it.total); assertFalse(it.passed) }
+        // For any answers: passed exactly when the total reaches the pass mark and every part its minimum.
+        repeat(40) { seed ->
+            val r = Random(seed)
+            val answers = qs.map { q -> if (r.nextInt(100) < 30 + seed) q.answer else null }
+            val result = Exam.score(n2, qs, answers, 0)
+            val enough = result.total >= n2.pass && result.parts.zip(n2.scored).all { (got, part) -> got >= part.min }
+            assertEquals("seed $seed ${result.parts}", enough, result.passed)
+        }
+    }
+
+    @Test fun examQuestionsComeFromTheirLevelMostly() {
+        // Three of every four words in the vocabulary part are the exam's own level, the rest easier; never harder.
+        JLPT_LEVELS.forEach { level ->
+            val levels = (0 until 10).flatMap { seed ->
+                Exam.make(lib, level, Random(seed)).filter { it.prompt == "How is the underlined word read?" }.mapNotNull { q ->
+                    val marked = q.text.substringAfter('⟦').substringBefore('⟧')
+                    lib.words.firstOrNull { it.written == marked && it.reading == q.options[q.answer] }?.level
+                }
+            }
+            assertTrue("N$level", levels.isNotEmpty() && levels.all { it >= level })
+            assertTrue("N$level own level ${levels.count { it == level }} of ${levels.size}", levels.count { it == level } * 2 > levels.size)
+        }
+    }
+
+    @Test fun listeningClipsAndReadingTextsBelongToTheLevel() = JLPT_LEVELS.forEach { level ->
+        val qs = Exam.make(lib, level, Random(11))
+        val texts = lib.passages.filter { it.level == level }.map { it.text }.toSet()
+        qs.filter { it.part == Part.READING }.forEach { q -> assertTrue("N$level", q.passage in texts) }
+        val clips = lib.scripts.filter { it.level == level }.map { Audio.script(it) }.toSet()
+        qs.filter { it.part == Part.LISTENING }.forEach { q -> assertTrue("N$level ${q.clip}", q.clip in clips) }
     }
 
     @Test fun passMarksAreTheRealOnes() {

@@ -32,6 +32,34 @@ class QuizTest {
         }
     }
 
+    @Test fun aKanjiReadingQuestionNeverOffersAnotherReadingOfTheSameWord() {
+        // 一日 is いちにち and ついたち; whichever the example uses, the other must not be a "wrong" option.
+        val ichi = Kanji("一", "one", listOf("イチ"), listOf("ひと.つ"), listOf(Example("一日", "いちにち", "one day")), 5, "Numbers")
+        val tsui = Kanji("日", "day", listOf("ニチ"), listOf("ひ"), listOf(Example("一日", "ついたち", "the first (of the month)")), 5, "Numbers")
+        val more = (2..9).map { n -> Kanji("$n", "n$n", emptyList(), emptyList(), listOf(Example("${n}つ", "よみ$n", "n")), 5, "Numbers") }
+        val lib = Library(words = emptyList(), kanji = listOf(ichi, tsui) + more, sentences = emptyList(), grammar = emptyList())
+        repeat(50) { seed ->
+            val q = Quiz(lib, Random(seed), Settings(answers = AnswerMode.CHOICE)).question(ichi)
+            if (q is Choice && q.ask == "How do you read this word?") {
+                assertEquals("いちにち", q.options[q.answer])
+                assertFalse("seed $seed ${q.options}", "ついたち" in q.options)
+                assertEquals(4, q.options.toSet().size)
+            }
+        }
+        assertEquals(setOf("いちにち", "ついたち"), lib.readingsOf("一日"))
+        assertEquals(emptySet<String>(), lib.readingsOf("二日"))
+    }
+
+    @Test fun wrongOptionsPreferTheSameGroupAndStillFillUpFromTinyPools() {
+        // A group with enough words gives all three wrong options from that group.
+        val word = lib.words.first { w -> lib.words.count { it.group == w.group && it.level == w.level } > 20 }
+        val group = lib.words.filter { it.group == word.group }.map { it.meaning }.toSet()
+        repeat(20) { seed ->
+            val q = Quiz(lib, Random(seed), Settings(answers = AnswerMode.CHOICE, listening = false)).question(word)
+            if (q is Choice && q.ask == "What does it mean?") assertTrue("${q.options}", q.options.all { it in group })
+        }
+    }
+
     @Test fun meaningsThatShareASenseClash() {
         assertTrue(sameMeaning("why", "why; how come"))
         assertTrue(sameMeaning("this evening; tonight", "tonight"))

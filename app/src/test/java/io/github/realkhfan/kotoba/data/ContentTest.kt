@@ -21,6 +21,65 @@ class ContentTest {
         assertEquals(lib.hiragana.size + 14, lib.katakana.size)
     }
 
+    @Test fun everyLevelHasItsOwnContent() {
+        // At least this much of each section per level, so a level can't lose a file without a test noticing.
+        val least = mapOf(5 to listOf(500, 70, 25, 50), 4 to listOf(300, 100, 25, 50), 3 to listOf(800, 200, 40, 100), 2 to listOf(1500, 500, 40, 100))
+        for (level in JLPT_LEVELS) {
+            val (words, kanji, sentences, grammar) = least.getValue(level)
+            assertTrue("N$level words", lib.words.count { it.level == level } >= words)
+            assertTrue("N$level kanji", lib.kanji.count { it.level == level } >= kanji)
+            assertTrue("N$level sentences", lib.sentences.count { it.level == level } >= sentences)
+            assertTrue("N$level grammar", lib.grammar.count { it.level == level } >= grammar)
+        }
+        assertEquals(JLPT_LEVELS, lib.levels)
+    }
+
+    @Test fun kanjiMeaningsAreAllDifferent() {
+        // Two kanji with the same meaning would make a meaning question with two right answers.
+        val same = lib.kanji.groupBy { it.meaning }.filterValues { it.size > 1 }.mapValues { e -> e.value.map { it.char } }
+        assertEquals(emptyMap<String, List<String>>(), same)
+    }
+
+    @Test fun newKanjiExamplesAreWordsFromTheList() {
+        // N2 kanji examples are taken from the word list, so their readings are the checked ones.
+        val words = lib.words.map { it.written to it.reading }.toSet()
+        lib.kanji.filter { it.level == 2 }.forEach { k ->
+            assertTrue(k.char, k.examples.isNotEmpty())
+            k.examples.forEach { assertTrue("${k.char} ${it.japanese}", (it.japanese to it.reading) in words) }
+        }
+    }
+
+    @Test fun kanjiOnAndKunReadingsAreKana() {
+        val on = Regex("[ァ-ヺー]+")
+        val kun = Regex("[ぁ-ゖー.]+")
+        lib.kanji.forEach { k ->
+            k.on.forEach { assertTrue("${k.char} on $it", on.matches(it)) }
+            k.kun.forEach { assertTrue("${k.char} kun $it", kun.matches(it)) }
+        }
+    }
+
+    @Test fun grammarAnswersHaveKanaReadingsAndIdsAreUnique() {
+        assertEquals(lib.grammar.size, lib.grammar.map { it.id }.toSet().size)
+        val kana = Regex("[ぁ-ゖァ-ヺー〜～・]+")
+        lib.grammar.flatMap { it.questions }.forEach { q ->
+            // Wrong options are shown as written; a reading only belongs to the right answer, after "=".
+            q.wrong.forEach { assertFalse("${q.sentence}: $it", '=' in it) }
+            if (q.answer.any(::isKanji)) assertTrue("${q.sentence} needs a reading", q.reading != null && kana.matches(q.reading!!))
+        }
+        lib.grammar.flatMap { it.examples }.forEach { e ->
+            assertFalse("${e.japanese} reading still has kanji: ${e.reading}", e.reading.any(::isKanji))
+        }
+    }
+
+    @Test fun wordsInASentenceAreTheSameAsTryingEveryWord() {
+        // wordsIn only tries words whose first kanji is in the sentence; it must find exactly what trying all would.
+        lib.sentences.forEach { s ->
+            val slow = lib.words.filter { it.hasKanji && lib.finder(it)?.containsMatchIn(s.japanese) == true }
+                .sortedByDescending { it.written.length }.distinctBy { it.written }
+            assertEquals(s.japanese, slow, lib.wordsIn(s))
+        }
+    }
+
     @Test fun keysAreUnique() {
         val keys = lib.all.map { it.key }
         assertEquals(keys.size, keys.toSet().size)
@@ -98,7 +157,7 @@ class ContentTest {
     @Test fun examTextsStayWithinTheirLevel() {
         val kanjiUpTo = { level: Int -> lib.kanji.filter { it.level >= level }.map { it.char.single() }.toSet() }
         fun isKanji(c: Char) = c in '\u3400'..'\u9FFF'
-        for (level in listOf(5, 4, 3)) {
+        for (level in JLPT_LEVELS) {
             val allowed = kanjiUpTo(level)
             val passages = lib.passages.filter { it.level == level }
             val scripts = lib.scripts.filter { it.level == level }

@@ -126,12 +126,13 @@ class Progress(
 
     fun exam(level: Int): ExamResult? = exams[level]
 
-    /** The easiest level not passed yet: lessons and reviews are open for it and everything easier. N5 first, N2 after N3. */
-    val unlocked: Int get() {
-        var level = 5
-        while (level > 2 && exams[level]?.passed == true) level--
-        return level
-    }
+    /**
+     * The easiest level not passed yet: lessons and reviews are open for it and everything easier. N5 first, N2
+     * after N3. Once the N2 exam is passed it is [ALL_PASSED], and every level is open.
+     */
+    val unlocked: Int get() = JLPT_LEVELS.firstOrNull { exams[it]?.passed != true } ?: ALL_PASSED
+
+    val allPassed get() = unlocked == ALL_PASSED
 
     fun isOpen(item: Item) = item.level >= unlocked
 
@@ -182,32 +183,53 @@ class Progress(
         if (states.isNotEmpty()) io.execute { copyTo?.invoke(text) }
     }
 
-    /** Due items of open levels; items of a level not unlocked yet wait. */
-    fun due(items: List<Item>, now: Long): List<Item> = items.filter { item -> isOpen(item) && states[item.key]?.let { it.due <= now } == true }
+    // The lists below run over every item on each screen update, so the open level is looked up once per call.
 
-    fun hard(items: List<Item>): List<Item> = items.filter { isOpen(it) && Srs.isHard(states[it.key]) }
+    /** Due items of open levels; items of a level not unlocked yet wait. */
+    fun due(items: List<Item>, now: Long): List<Item> {
+        val open = unlocked
+        return items.filter { item -> item.level >= open && states[item.key]?.let { it.due <= now } == true }
+    }
+
+    fun hard(items: List<Item>): List<Item> {
+        val open = unlocked
+        return items.filter { it.level >= open && Srs.isHard(states[it.key]) }
+    }
 
     /** Counts of [items]; due only counts open levels. */
     fun stats(items: List<Item>, now: Long): Stats {
+        val open = unlocked
         var learned = 0; var due = 0; var mastered = 0
         for (item in items) {
             val s = states[item.key] ?: continue
             learned++
-            if (s.due <= now && isOpen(item)) due++
+            if (s.due <= now && item.level >= open) due++
             if (Srs.stage(s) == Stage.MASTERED) mastered++
         }
         return Stats(items.size, learned, due, mastered)
     }
 
     /** The earliest due time still in the future among the open [items], or null. */
-    fun nextDue(items: List<Item>, now: Long): Long? = items.filter(::isOpen).mapNotNull { states[it.key]?.due }.filter { it > now }.minOrNull()
+    fun nextDue(items: List<Item>, now: Long): Long? {
+        val open = unlocked
+        var next: Long? = null
+        for (item in items) {
+            if (item.level < open) continue
+            val due = states[item.key]?.due ?: continue
+            if (due > now && (next == null || due < next)) next = due
+        }
+        return next
+    }
 
     /** Reviews of the open [items] due on each of the next [count] days; today includes everything already due. */
     fun forecast(items: List<Item>, now: Long, count: Int = 7): List<Int> {
-        val today = date(now)
+        val open = unlocked
+        val today = date(now).toEpochDay()
         val out = IntArray(count)
-        for (s in items.filter(::isOpen).mapNotNull { states[it.key] }) {
-            val offset = (date(s.due).toEpochDay() - today.toEpochDay()).toInt().coerceAtLeast(0)
+        for (item in items) {
+            if (item.level < open) continue
+            val s = states[item.key] ?: continue
+            val offset = (date(s.due).toEpochDay() - today).toInt().coerceAtLeast(0)
             if (offset < count) out[offset]++
         }
         return out.toList()
@@ -234,6 +256,8 @@ class Progress(
     }
 
     companion object {
+        /** What [unlocked] is once every level's exam is passed: lower than every level, so all are open. */
+        const val ALL_PASSED = 1
         const val HEADER_PREFIX = "# kotoba progress"
         private const val HEADER = "$HEADER_PREFIX 2"
         private const val DAY = "@day"

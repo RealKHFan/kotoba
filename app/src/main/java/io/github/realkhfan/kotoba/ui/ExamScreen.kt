@@ -56,6 +56,7 @@ import io.github.realkhfan.kotoba.data.Exam
 import io.github.realkhfan.kotoba.data.ExamQuestion
 import io.github.realkhfan.kotoba.data.ExamResult
 import io.github.realkhfan.kotoba.data.ExamSpec
+import io.github.realkhfan.kotoba.data.JLPT_LEVELS
 import io.github.realkhfan.kotoba.data.Library
 import io.github.realkhfan.kotoba.data.Part
 import io.github.realkhfan.kotoba.data.Progress
@@ -91,6 +92,10 @@ fun ExamScreen(
     val left = spec.minutes * 60_000L - (now - startedAt)
 
     fun finish() {
+        // The clock can run out while a dialog is open; the exam is scored once and the dialogs go away.
+        leaving = false
+        finishing = false
+        if (result != null) return
         val r = Exam.score(spec, questions, answers.map { it.takeIf { a -> a >= 0 } }, clock())
         progress.recordExam(level, r)
         result = r.parts.toIntArray()
@@ -279,7 +284,11 @@ internal fun ExamResultView(spec: ExamSpec, questions: List<ExamQuestion>, answe
                 Text(if (result.passed) "Passed" else "Not passed yet", style = MaterialTheme.typography.headlineMedium)
                 Text("${result.total} of 180 · pass mark ${spec.pass}", style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 4.dp))
                 Text(
-                    if (result.passed) "N${spec.level - 1} lessons and reviews are open now." else "Keep reviewing and try again when you're ready. The next try has other questions.",
+                    when {
+                        !result.passed -> "Keep reviewing and try again when you're ready. The next try has other questions."
+                        spec.level == JLPT_LEVELS.last() -> "That was the last level: every exam Kotoba has is passed."
+                        else -> "N${spec.level - 1} lessons and reviews are open now."
+                    },
                     style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(top = 8.dp),
                 )
             }

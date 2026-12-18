@@ -140,6 +140,70 @@ class SrsTest {
         assertTrue(testLibrary.nextLesson(Section.WORDS, 1000, open = p::isOpen) { false }.all { it.level == 5 })
     }
 
+    @Test fun passingTheN2ExamOpensEveryLevelAndEndsTheWay() {
+        val p = Progress(null) { it.run() }
+        for (level in JLPT_LEVELS) {
+            assertEquals(level, p.unlocked)
+            assertFalse(p.allPassed)
+            p.recordExam(level, ExamResult(level.toLong(), true, listOf(60, 60, 60)))
+        }
+        assertEquals(Progress.ALL_PASSED, p.unlocked)
+        assertTrue(p.allPassed)
+        assertTrue(testLibrary.all.all(p::isOpen))
+        // N2 items are due like any other now, and a later failed try doesn't close anything again.
+        val n2 = testLibrary.words.first { it.level == 2 }
+        p.learn(listOf(n2), 0)
+        assertEquals(listOf(n2), p.due(listOf(n2), Long.MAX_VALUE))
+        p.recordExam(2, ExamResult(9, false, listOf(0, 0, 0)))
+        assertTrue(p.allPassed)
+    }
+
+    @Test fun anEasierLevelNotPassedKeepsTheHarderOnesShut() {
+        // Only possible with an edited file, but the levels must still open strictly in order.
+        val p = Progress(null) { it.run() }
+        p.recordExam(4, ExamResult(1, true, listOf(100, 50)))
+        p.recordExam(3, ExamResult(2, true, listOf(60, 60, 60)))
+        assertEquals(5, p.unlocked)
+        assertFalse(testLibrary.words.first { it.level == 4 }.let(p::isOpen))
+        p.recordExam(5, ExamResult(3, true, listOf(100, 50)))
+        assertEquals(2, p.unlocked)
+    }
+
+    @Test fun dueStatsNextDueAndForecastOnlyCountOpenLevels() {
+        val p = Progress(null) { it.run() }
+        val day = 24 * 3_600_000L
+        val now = 100 * day
+        val items = JLPT_LEVELS.map { level -> testLibrary.words.first { it.level == level } }
+        p.learn(items, now - day) // all due now
+        val later = JLPT_LEVELS.map { level -> testLibrary.kanji.first { it.level == level } }
+        p.learn(later, now + 2 * day) // due in two days
+        val all = items + later
+        for ((i, level) in JLPT_LEVELS.withIndex()) {
+            val open = JLPT_LEVELS.take(i + 1)
+            assertEquals("N$level", items.filter { it.level in open }, p.due(all, now))
+            assertEquals("N$level", open.size, p.stats(all, now).due)
+            assertEquals("N$level", all.size, p.stats(all, now).learned)
+            assertEquals("N$level", open.size, p.forecast(all, now)[0])
+            assertEquals("N$level", open.size, p.forecast(all, now).sum() - p.forecast(all, now)[0])
+            assertEquals("N$level", p[later[0].key]!!.due, p.nextDue(all, now))
+            p.recordExam(level, ExamResult(i.toLong(), true, listOf(60, 60, 60)))
+        }
+        assertEquals(items, p.due(all, now))
+        assertEquals(null, p.nextDue(items, now))
+    }
+
+    @Test fun levelStatusCountsOnlyItsOwnLevel() {
+        val p = Progress(null) { it.run() }
+        val n2 = testLibrary.all.filter { it.level == 2 }
+        val status = p.levelStatus(testLibrary.all, 2)
+        assertEquals(LevelStatus(2, n2.size, 0, 0), status)
+        assertFalse(status.ready)
+        p.learn(n2.take(3), 0)
+        n2.take(3).forEach { item -> repeat(Srs.WEEK_LEVEL - 1) { p.answer(item, true, 0) } }
+        assertEquals(LevelStatus(2, n2.size, 3, 3), p.levelStatus(testLibrary.all, 2))
+        assertTrue(p.levelStatus(n2.take(3), 2).ready)
+    }
+
     @Test fun knownItemsAndExamsSurviveTheFileAndTheBackup() {
         val states = mapOf("h:あ" to SrsState(4, 10, 1))
         val exams = mapOf(5 to ExamResult(123, true, listOf(101, 44)), 4 to ExamResult(456, false, listOf(60, 12)))

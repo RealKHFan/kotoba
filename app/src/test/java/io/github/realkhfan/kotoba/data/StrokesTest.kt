@@ -18,6 +18,18 @@ class StrokesTest {
         assertEquals(3, lib.strokesOf("あ")!!.size)
     }
 
+    @Test fun strokesAreReadWhenFirstDrawnAndMatchReadingThemAllAtOnce() {
+        val text = java.io.File("src/main/assets/strokes.txt").readText()
+        val all = Strokes.parse(text)
+        val index = Strokes.index(text)
+        assertEquals(all.keys, index.keys)
+        listOf("日", "館", "あ", "準", "響").forEach { c -> assertEquals(c, all[c], Strokes.parseOne(index.getValue(c))) }
+        // The library hands out the same list each time, and nothing for a character it has no strokes for.
+        assertTrue(lib.strokesOf("響") === lib.strokesOf("響"))
+        assertEquals(null, lib.strokesOf("A"))
+        assertEquals(listOf(listOf(Pt(1.2f, 3.4f), Pt(5f, 6f)), listOf(Pt(0f, 0f))), Strokes.parseOne("12,34 50,60|0,0"))
+    }
+
     @Test fun resampleKeepsEnds() {
         val s = listOf(Pt(0f, 0f), Pt(10f, 0f), Pt(10f, 10f))
         val r = Strokes.resample(s, 5)

@@ -38,18 +38,18 @@ Short lessons introduce new things; spaced-repetition reviews bring them back ri
 
 | Section | Content |
 | --- | --- |
-| **Words** | 2,829 words for JLPT N5 to N3 (668 N5, 376 N4, 1,785 N3), in topics (greetings, food, work, feelings, ...), with readings, romaji, their kanji and example sentences |
-| **Grammar** | 237 grammar points (63 N5, 56 N4, 118 N3), each with a plain-English explanation, the pattern, three examples and gap-fill questions |
+| **Words** | 4,608 words for JLPT N5 to N2 (668 N5, 376 N4, 1,785 N3, 1,779 N2), in topics (greetings, food, work, feelings, ...), with readings, romaji, their kanji and example sentences |
+| **Grammar** | 345 grammar points (63 N5, 56 N4, 118 N3, 108 N2), each with a plain-English explanation, the pattern, three examples and gap-fill questions |
 | **Hiragana** | The full chart: 46 basic sounds, ゛/゜ sounds and combinations like きゃ |
 | **Katakana** | The same, plus sounds for foreign words like ファ and ティ |
-| **Kanji** | 660 kanji (80 N5, 166 N4, 414 N3) with meanings, on and kun readings, example words and every word in the app that uses them |
-| **Sentences** | 241 everyday sentences with readings, in situations like shopping, work, health and the news |
-| **Exams** | For N5, N4 and N3: six reading texts and fifteen listening scripts each, written for Kotoba within each level's kanji, plus questions made from the words, grammar and sentences above |
+| **Kanji** | 1,315 kanji (80 N5, 168 N4, 455 N3, 612 N2) with meanings, on and kun readings, example words and every word in the app that uses them |
+| **Sentences** | 289 everyday sentences with readings, in situations like shopping, work, health and the news |
+| **Exams** | For N5, N4, N3 and N2: six reading texts and fifteen listening scripts each, written for Kotoba within each level's kanji, plus questions made from the words, grammar and sentences above |
 
 ## How it works
 
-- **Levels**: you go through JLPT N5, N4 and N3 in order. The bar at the top of the home screen shows how much of your level you've learned and how much you know well (reviewed up to the one-week step at least once). Once every item of the level is known, its exam opens; passing it opens the next level's lessons and reviews. Every section can still show all levels (All, N5, N4, N3) so you can look ahead. N2 is coming.
-- **Level exams**: a shorter exam with the real JLPT's parts and pass marks: vocabulary (kanji readings, spelling, words in context), grammar (the right form, the ★ word-order question), reading texts and listening (talks with a man's and a woman's voice, and quick replies). It's timed and scored like the real test, out of 180, with a minimum in every part (N5 and N4: 80 and 90 overall, 38 and 19 in the parts; N3: 95, 19 in each part). Afterwards you see your score and every question you missed, with what was said.
+- **Levels**: you go through JLPT N5, N4, N3 and N2 in order. The bar at the top of the home screen shows how much of your level you've learned and how much you know well (reviewed up to the one-week step at least once). Once every item of the level is known, its exam opens; passing it opens the next level's lessons and reviews. Every section can still show all levels (All, N5, N4, N3, N2) so you can look ahead.
+- **Level exams**: a shorter exam with the real JLPT's parts and pass marks: vocabulary (kanji readings, spelling, words in context), grammar (the right form, the ★ word-order question), reading texts and listening (talks with a man's and a woman's voice, and quick replies). It's timed and scored like the real test, out of 180, with a minimum in every part (N5 and N4: 80 and 90 overall, 38 and 19 in the parts; N3 and N2: 95 and 90, 19 in each part). Afterwards you see your score and every question you missed, with what was said.
 - **Learn**: each section has lessons of a few new items from one topic (by default 10 words, 5 kanji, one grammar point or one kana row). You read the cards, then do a short quiz.
 - **Review**: everything you've learned comes back for review after 4 hours, then 8 hours, 1 day, 2 days, 4 days, a week, 2 weeks, a month and 4 months. A wrong answer moves an item back two steps and asks it again at the end of the session.
 - **Questions** change each time: meaning ↔ Japanese, reading a kanji word, filling the gap in a grammar sentence, putting a sentence back in the right order, listening (hear a word, kana or sentence and say what it was) and writing a kanji or kana from memory. A missed item comes back later in the same session, asked the same way; the kind of question changes from one day's reviews to the next. Not sure? **I don't know** shows the answer instead of a guess, counts as wrong and asks again at the end.

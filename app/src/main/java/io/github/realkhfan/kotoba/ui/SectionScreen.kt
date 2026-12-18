@@ -46,6 +46,7 @@ import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.unit.dp
 import io.github.realkhfan.kotoba.data.Grammar
 import io.github.realkhfan.kotoba.data.Item
+import io.github.realkhfan.kotoba.data.JLPT_LEVELS
 import io.github.realkhfan.kotoba.data.Kana
 import io.github.realkhfan.kotoba.data.KanaChart
 import io.github.realkhfan.kotoba.data.Kanji
@@ -99,7 +100,8 @@ fun SectionScreen(section: Section, library: Library, progress: Progress, now: L
                         Text("Next lesson: $next", style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 6.dp))
                     } else if (waiting) {
                         Text(
-                            "N${progress.unlocked - 1} lessons open after you pass the N${progress.unlocked} exam on the home screen.",
+                            if (progress.unlocked == JLPT_LEVELS.last()) "Every level is open; nothing more to learn here for now."
+                            else "N${progress.unlocked - 1} lessons open after you pass the N${progress.unlocked} exam on the home screen.",
                             style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 6.dp),
                         )
                     }
@@ -130,7 +132,7 @@ fun SectionScreen(section: Section, library: Library, progress: Progress, now: L
     }
 }
 
-/** All, N5, N4, N3: which levels the list shows. A level not unlocked yet carries a lock but can still be looked at. */
+/** All, N5, N4, N3, N2: which levels the list shows. A level not unlocked yet carries a lock but can still be looked at. */
 @Composable
 private fun LevelChips(levels: List<Int>, selected: Int, unlocked: Int, onSelect: (Int) -> Unit) {
     Row(Modifier.horizontalScroll(rememberScrollState()).padding(bottom = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {

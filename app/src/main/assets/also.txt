@@ -2215,14 +2215,14 @@ j:説	explanation
 j:伝	transmit; tell
 j:報	news
 j:告	inform
-j:識	knowledge
+j:識	know; knowledge
 j:調	check
 j:査	inspect
 j:記	record; note
 j:示	indicate
 j:表	table; show
 j:論	discussion
-j:談	conversation
+j:談	talk; conversation
 j:決	decision
 j:定	set
 j:連	connect
@@ -2266,7 +2266,7 @@ j:乗	get on
 j:認	recognise; admit; acknowledge
 j:断	decline
 j:判	judgment; judgement
-j:確	sure; confirm
+j:確	certain; sure; confirm
 j:吸	inhale
 j:留	stop
 j:船	boat
@@ -2312,3 +2312,2125 @@ j:迎	greet
 j:招	beckon
 j:祝	celebration
 j:礼	manners; gratitude
+j:合	suit
+j:引	tug; jerk; admit; install; quote
+j:面	features
+j:当	himself
+j:保	preserve; sustain; support
+j:率	proportion; %; factor
+j:機	loom; airplane; opportunity; potency
+j:素	elementary; principle; naked; uncovered
+j:規	measure
+j:差	distinction; variation; discrepancy; margin; balance
+j:所	extent
+j:直	straightaway; honesty; frankness; repair
+j:成	turn into; get; elapse; reach
+j:護	safeguard
+j:換	interchange; period; convert; replace; renew
+j:格	capacity; character
+j:設	establishment; provision; prepare
+j:流	current; a sink; forfeit
+j:量	weight; consider; estimate
+j:好	pleasing; like something
+j:得	find; earn; acquire; can
+j:客	visitor; client
+j:活	resuscitation; being helped; living
+j:能	skill; capacity
+j:補	supply; make good; offset; compensate; assistant
+j:役	war; campaign; drafted labor; office
+j:向	yonder; facing; beyond; confront; defy; tend toward
+j:提	take along; carry in hand
+j:応	yes; OK; reply; accept
+j:身	somebody; person; one's station in life
+j:処	dispose; sentence; condemn; act
+j:支	sustain
+j:対	vis-a-vis; even; equal; versus; anti-
+j:改	reformation; modify; mend; renew; examine
+j:積	acreage; contents; stack
+j:施	bestow; perform; alms
+j:芸	technique; craft; acting; trick
+j:協	co-
+j:満	fullness; enough
+j:照	bashful
+j:惑	beguile; delusion; perplexity
+j:視	inspection; regard as; see
+j:推	conjecture; infer; suppose; support
+j:張	lengthen
+j:効	merit; efficacy; efficiency; benefit
+j:暮	twilight; season's end; livelihood; make a living; spend time
+j:則	follow; model after
+j:散	disperse; squander
+j:材	lumber; log; wood; materials; ingredients
+j:置	placement; set; deposit; leave behind; keep
+j:放	fire; shoot; emit; banish
+j:額	tablet; plaque; framed picture; sum
+j:割	proportion; comparatively; cut; separate
+j:管	wind instrument; drunken talk; control; jurisdiction
+j:継	patch
+j:縮	contract; shrivel; wrinkle
+j:密	secrecy; minuteness; carefulness
+j:演	performance; play; render; stage
+j:障	hurt; harm
+j:被	incur; veil; brood over; shelter; wear
+j:害	injury
+j:承	acquiesce; listen to; be informed; receive
+j:類	variety; class; genus
+j:儀	affair; case; a matter
+j:負	defeat; minus; bear; owe; assume a responsibility
+j:善	virtuous; goodness
+j:撃	beat; defeat; conquer
+j:絶	discontinue; sever; abstain; interrupt; suppress
+j:測	fathom; plan; scheme
+j:否	negate; noes; refuse; decline
+j:極	poles; settlement; conclusion; end; highest rank; electric poles
+j:企	scheme; design; attempt
+j:遣	despatch; give; donate; do
+j:弁	petal; braid; dialect; discrimination
+j:請	solicit; invite; ask
+j:助	rescue
+j:圧	push; overwhelm; oppress; dominate
+j:臓	entrails; viscera; bowels
+j:聴	headstrong; naughty; careful inquiry
+j:労	thank for; reward for; toil; trouble
+j:副	assistant; aide; duplicate; copy
+j:帯	sash; obi; region
+j:命	fate; decree; destiny; appoint
+j:常	ordinary; common; regular; continually
+j:器	utensil; vessel; receptacle; implement; instrument
+j:防	ward off; protect; resist
+j:献	offering; counter for drinks; present
+j:総	all; full
+j:財	assets
+j:座	squat; cushion; gathering
+j:替	spare; substitute; per-
+j:部	bureau; dept; class; copy
+j:契	promise; vow
+j:欠	gap; fail
+j:昇	rise up
+j:績	exploits; achievements; unreeling cocoons
+j:接	adjoin; piece together
+j:略	abbreviation; omission; shorten; capture; plunder
+j:策	scheme; step; means
+j:模	mock
+j:術	means; trick; resources
+j:修	discipline; conduct oneself well
+j:装	attire; disguise; profess
+j:著	renowned; publish; remarkable; phenomenal; put on
+j:更	grow late; night watch; sit up late; of course; renovate
+j:端	origin; point; border; verge
+j:義	righteousness; morality; honor; loyalty
+j:述	speak; relate
+j:備	provision; preparation
+j:域	range; limits; stage; level
+j:潮	salt water; opportunity
+j:省	focus; government ministry; conserve
+j:再	twice; second time
+j:快	cheerful; agreeable; comfortable
+j:災	calamity; woe; curse; evil
+j:震	tremble; quiver; shiver
+j:余	too much; myself; other; remainder
+j:変	unusual
+j:順	right; docility; occasion
+j:居	reside; to be; exist; live with
+j:異	uncommon; queerness; strangeness; wonderful; curious
+j:個	counter for articles
+j:恩	grace; goodness; mercy; blessing
+j:勢	forces; military strength
+j:帳	album; curtain; veil; net
+j:精	ghost; fairy; vitality; semen
+j:独	spontaneously; Germany
+j:焦	char; irritate; scorch
+j:敬	awe; honor; revere
+j:仮	sham; interim; informal
+j:賛	approve; assist; agree with
+j:討	chastise; defeat; destroy; conquer
+j:慮	prudence; concern; deliberate; fear
+j:批	criticism; strike
+j:脈	hope
+j:脳	memory
+j:節	node; period; occasion; verse; clause
+j:染	color; paint; print
+j:救	salvation; help; reclaim
+j:児	newborn babe; child; young of animals
+j:師	model; exemplar
+j:干	parch; ebb; recede; intercede
+j:納	settlement; obtain; reap; pay
+j:浴	be favored with; bask in
+j:締	lock; fasten
+j:菜	side dish
+j:盛	boom; copulate
+j:毒	virus; venom; germ; harm; injury
+j:米	USA
+j:続	series; sequel
+j:従	accompany; submit to; comply; secondary
+j:育	bring up; rear
+j:賃	fare; hire; wages; charge
+j:段	steps
+j:倒	overthrow; drop; break down
+j:拡	broaden; extend; enlarge
+j:株	stocks; counter for small plants
+j:択	elect; prefer
+j:優	tenderness; excel; surpass; superiority; gentleness
+j:技	art; craft; ability; feat; performance
+j:酸	bitterness; tart
+j:士	scholar; samurai
+j:編	compilation; plait; braid; twist; editing
+j:掲	hoist; hang out
+j:載	ride; board; get on; place; spread
+j:覧	perusal; see
+j:候	climate; wait for; expect
+j:緩	slacken; lessen; be moderate; ease
+j:籍	enroll; domiciliary register
+j:紛	distract; be mistaken for; go astray; divert
+j:刑	punish; penalty
+j:暴	outburst; rave; fret; force; violence; cruelty
+j:訴	accusation; complain of pain; appeal to
+j:償	reparation; recompense; redeem
+j:占	divining; forecasting; hold; have
+j:可	passable; mustn't; should not; do not
+j:象	pattern after; imitate; shape
+j:崩	die; demolish; level
+j:露	tears
+j:臨	look to; meet; confront; call on
+j:倍	twice; fold
+j:寸	measurement; tenth of a shaku; small
+j:角	square; antlers
+j:跡	tracks; print; impression
+j:沿	run alongside; follow along; run along; lie along
+j:頂	place on the head; top of head; peak
+j:停	stopping
+j:傾	incline; trend; wane; sink
+j:混	blend; confuse
+j:垂	droop; suspend; hang; slouch
+j:繰	winding; look up; refer to
+j:拝	adore; pray to
+j:参	nonplussed; going; coming; visiting
+j:援	abet; save
+j:拒	repel; decline
+j:延	prolong; stretching
+j:潔	undefiled; righteous; gallant
+j:厳	stern; strictness; severity; rigidity
+j:軒	flats
+j:形	style
+j:構	pretend
+j:恵	grace; kindness
+j:評	criticism; comment
+j:筋	sinew; tendon; fiber; plan
+j:園	yard; farm
+j:街	boulevard
+j:損	disadvantage; hurt; injure
+j:及	reach out; exert; exercise; cause
+j:幼	infancy
+j:棒	cane; club; line
+j:姿	shape
+j:誠	admonish; warn; prohibit; fidelity
+j:朗	melodious; serene
+j:沈	be submerged; subside; be depressed; aloes
+j:鈍	foolish; blunt
+j:欲	longing; covetousness; passion; craving
+j:尊	revered; valuable; noble; exalted
+j:憎	detest
+j:衝	brunt; highway; thrust; pierce
+j:希	beg; request; pray; beseech; Greece
+j:拠	foothold; follow; therefore
+j:検	examination; investigate
+j:狙	sight; shadow; stalk
+j:宣	proclaim; say
+j:渉	ford; go cross; transit; ferry; import; involve
+j:忠	fidelity; faithfulness
+j:摘	pinch; pluck; trim; clip; summarize
+j:称	appellation; admire; title; fame
+j:謝	refuse
+j:毛	feather; down
+j:穴	aperture; slit; cave; den
+j:看	see
+j:介	jammed in; shellfish; concern oneself with
+j:患	afflicted; disease; suffer from; be ill
+j:舞	flit; circle; wheel
+j:肥	get fat; manure; pamper
+j:郷	home town; native place; district
+j:香	incense; perfume
+j:脂	tallow; lard; rosin; gum
+j:穀	cereals
+j:粒	grains; counter for tiny particles
+j:融	dissolve
+j:札	paper money; counter for bonds; placard; bid
+j:振	wag
+j:貨	property
+j:販	marketing
+j:署	govt office; police station
+j:派	party; clique; sect; school
+j:標	signpost; seal; stamp; imprint; symbol
+j:裁	tailor; decision
+j:創	genesis; injury; hurt; originate
+j:併	join; get together; unite; collective
+j:革	skin; become serious
+j:削	plane; whittle; pare; shave
+j:授	impart; instruct; confer
+j:講	club; association
+j:専	mainly; solely
+j:攻	aggression; criticize; polish
+j:志	plan; resolve; aspire; motive; hopes
+j:均	level
+j:秀	excel; excellence; beauty; surpass
+j:舎	cottage; inn; house; mansion
+j:票	label; sign
+j:版	printing block; printing plate; impression; label
+j:刊	carve; engrave
+j:誌	document; records
+j:板	plate; stage
+j:与	bestow; participate in; award; impart; provide
+j:抗	confront; defy
+j:募	campaign; enlist; grow violent
+j:令	orders; laws; decree; good
+j:捜	search; locate
+j:為	change; make; benefit; welfare; be of use
+j:需	request
+j:競	emulate; compete with; bid; sell at auction; bout; contest
+j:畜	domestic fowl and animals
+j:樹	timber; trees; wood; set up
+j:粉	dust
+j:幹	tree trunk; talent; capability
+j:河	river
+j:沖	offing; rise high into sky
+j:湾	inlet
+j:廃	obsolete; cessation; discarding; abandon
+j:棄	discard; resign; reject; sacrifice
+j:燥	dry up
+j:突	stab; protruding; pierce; prick; collision
+j:巻	scroll; book; part; roll up; wind up
+j:避	avert; ward off; shirk; shun
+j:旧	old times; old things; old friend; ex-
+j:興	entertain; retrieve; pleasure
+j:歳	year-end; occasion; opportunity
+j:般	carrier; carry; sort; kind
+j:尺	shaku; Japanese foot; scale; rule
+j:激	get excited; enraged; chafe; incite
+j:周	circuit; lap
+j:辺	environs; boundary; border
+j:郊	outskirts; rural area
+j:岸	beach
+j:側	lean; oppose; regret
+j:途	road
+j:狭	cramped; contract; tight
+j:蒸	heat; sultry; foment; get musty
+j:撤	disarm; dismantle; reject; exclude
+j:詰	packed; close; pressed; reprove; rebuke
+j:磨	grind; scour; improve
+j:畳	tatami mat; counter for tatami mats; shut up; do away with
+j:浮	floating; rise to surface
+j:伺	pay respects; visit; ask; inquire; question; implore
+j:召	seduce; send for; wear; put on; ride in
+j:採	take; fetch; take up
+j:導	guidance; leading; conduct; usher
+j:貢	support; finance
+j:維	tie; rope
+j:促	stimulate; press; demand; incite
+j:揮	brandish; wag; swing; shake
+j:譲	defer; turnover; transfer; convey
+j:賢	intelligent; wisdom; cleverness
+j:簡	simplicity; brevity
+j:懸	state of suspension; depend; consult; distant; far apart
+j:柔	tender; weakness; gentleness; softness
+j:宝	wealth; valuables
+j:吉	joy; congratulations
+j:審	hearing; trial
+j:到	arrival; proceed; attain; result in
+j:底	sole; depth; bottom price; base; kind
+j:離	detach; separation; disjoin; digress
+j:腰	loins; hips; low wainscoting
+j:局	board; affair; conclusion; court lady
+j:序	beginning; precedence; occasion; chance
+j:織	fabric
+j:典	code; law
+j:詞	words; poetry
+j:筆	writing brush; painting brush; handwriting
+j:盤	shallow bowl; platter; tub; phonograph record
+j:勝	prevail; excel
+j:敗	failure; reversal
+j:踏	step; trample; carry through; appraise; evade payment
+j:団	association
+j:築	fabricate
+j:層	social class; story; floor
+j:漁	fishery
+j:抱	hold in arms
+j:養	foster; bring up; rear; develop; nurture
+j:挑	contend for; make love to
+j:至	climax; proceed; attain; result in
+j:基	fundamentals; counter for machines
+j:伴	consort; bring with; companion
+j:訳	circumstance; case
+j:裏	amidst; in; reverse; inside; palm
+j:貴	value; prize; esteem; honor
+j:誤	do wrong; mislead
+j:位	grade; throne; crown; some
+j:措	set aside; give up; suspend; discontinue; lay aside; except
+j:緒	thong; inception; end; strap
+j:却	instead; on the contrary; step back; retreat
+j:栄	flourish; prosperity; honor; splendor
+j:油	fat
+j:益	advantage
+j:免	dismissal
+j:嫌	detest
+j:診	checkup; seeing; examine
+j:暇	spare time; rest; leisure; time; leave of absence
+j:携	portable; armed with; bring along
+j:範	pattern
+j:縁	affinity; relation; border; verge
+j:揺	swing; rock; tremble; vibrate
+j:概	condition; approximation; generally
+j:劣	inferiority; be inferior to; be worse
+j:微	delicate; minuteness; insignificance
+j:扱	entertain; thresh; strip
+j:堅	strict; tough; tight; reliable
+j:騒	boisterous; clamor; disturb; excite
+j:頑	foolish; firmly
+j:丈	ten shaku; measure; Mr.; Ms.
+j:即	instant; as is; conform; agree; adapt
+j:繁	luxuriant; overgrown; frequency; complexity; trouble
+j:兼	concurrently; and; beforehand; in advance
+j:剤	dose
+j:炎	blaze
+j:排	repudiate; line up; arrange
+j:臭	stinking; ill-smelling; suspicious looking; odor; savor; fragrance
+j:添	annexed; marry; suit; meet; satisfy
+j:偏	partial; side; left-side radical; inclining
+j:怠	laziness
+j:潤	wet; be watered; profit by; receive benefits; favor; charm
+j:脇	the other way; another place; flank; supporting role
+j:敏	cleverness; alert
+j:奇	strangeness; curiosity
+j:誇	pride; triumphantly
+j:悔	repent
+j:惜	pity; be sparing of; frugal; stingy; regret
+j:矛	halberd; arms; festival float
+j:盾	escutcheon; pretext
+j:把	faggot; bunch; counter for bundles
+j:握	mould sushi; bribe
+j:癖	mannerism; vice; trait; fault; kink
+j:睡	die
+j:煮	cook
+j:幣	cash; bad habit; humble prefix; gift; Shinto offerings of cloth; rope
+j:遇	interview; entertain; receive
+j:顧	review; examine oneself; turn around
+j:奨	exhort; urge
+j:稿	copy; straw
+j:釈	explanation
+j:詐	falsehood; pretend
+j:欺	deceit; delude
+j:滅	ruin; overthrow
+j:噴	emit; flush out
+j:豪	overpowering; excelling; Australia
+j:覆	capsize; shade; mantle; be ruined
+j:砕	crush; familiar; popular
+j:裂	rend
+j:訂	decide
+j:克	kindly; skillfully
+j:遂	consummate; attain
+j:慌	disconcerted; be confused; lose one's head
+j:甚	tremendously; great; exceedingly
+j:穏	moderation
+j:剰	besides
+j:窮	destitute; suffer; perplexed; cornered
+j:屈	flinch; submit
+j:爽	bracing; resonant; sweet; clear
+j:酷	atrocious; unjust
+j:粗	rugged
+j:滑	slip; fail exam
+j:凡	commonplace; mediocre
+j:緯	woof; prediction
+j:秩	regularity; salary
+j:鑑	specimen; take warning from; learn from
+j:娯	recreation
+j:培	foster
+j:蓄	amass; raise; hoard
+j:励	be diligent; inspire
+j:慰	consolation; amusement; seduce; cheer; make sport of
+j:悟	perceive; discern; understand
+j:循	sequential
+j:架	erect; mount; support; construct
+j:陥	cave in; slide into
+j:裕	rich; fertile
+j:準	correspond to; proportionate to; conform; imitate
+j:具	means; possess; ingredients
+j:門	counter for cannons
+j:布	linen; distribute
+j:像	picture; figure; portrait
+j:豆	pea; midget
+j:刺	prick; sting; calling card
+j:囲	besiege; store; paling; enclosure; encircle
+j:誕	nativity; declension; lie; be arbitrary
+j:奥	heart
+j:閉	closed
+j:辞	term; expression
+j:横	width; woof; unreasonable
+j:濯	laundry; pour on
+j:丁	street; ward; town; even number
+j:紹	inherit; help
+j:焼	burning
+j:沸	seethe; ferment; uproar; breed
+j:触	contact; hit; proclaim; announce
+j:故	happenstance; especially; intentionally; cause; circumstances
+j:坊	priest's residence; priest
+j:敵	foe
+j:我	selfish; our; oneself
+j:勇	cheer up; be in high spirits; bravery; heroism
+j:肌	body; grain
+j:司	govt office; rule; administer
+j:往	travel; chase away; let go; going; before
+j:泥	mire; adhere to; be attached to
+j:季	seasons
+j:操	manipulate; steer; virginity
+j:偶	accidentally; couple; same kind
+j:逆	inverted; wicked
+j:伸	expand; lengthen; increase
+j:針	staple; stinger
+j:徒	junior; emptiness; vanity; futility; uselessness
+j:乳	breasts
+j:卵	ovum; spawn; roe
+j:菓	candy; cakes; fruit
+j:喫	consume
+j:忙	occupied; restless
+j:郵	stagecoach stop
+j:蔵	hide; have; possess
+j:封	closing
+j:筒	cylinder; gun barrel; sleeve
+j:涼	nice and cool
+j:帽	headgear
+j:絵	drawing; sketch
+j:束	sheaf; ream; tie in bundles; govern; manage
+j:普	generally; Prussia
+j:射	onto; archery
+j:亡	deceased; dying; perish
+j:贈	presents; send; give to; award to; confer on; presenting something
+j:械	contraption; fetter; instrument
+j:輪	link; loop; counter for wheels and flowers
+j:双	set; comparison; counter for pairs
+j:偉	greatness; remarkable; conceited; famous; excellent
+j:奮	stirred up; be invigorated; flourish
+j:印	imprint; symbol; emblem
+j:依	reliant; consequently; therefore; due to
+j:句	sentence; passage; paragraph; counter for haiku
+j:秘	conceal
+j:叫	exclaim
+j:膚	body; grain; texture; disposition
+j:舌	reed; clapper
+j:胃	paunch; crop; craw
+j:井	well crib; town; community
+j:壁	fence
+j:柱	cylinder; support
+j:塔	steeple
+j:畑	farm; field; garden; one's specialty
+j:芽	spear; germ
+j:羽	feathers; counter for birds rabbits
+j:飼	domesticate; keep; feed
+j:翌	next
+j:就	concerning; take position; depart; study; per
+j:功	achievement; merits; honor; credit
+j:臣	subject
+j:隊	regiment; party; company
+j:兵	private; troops; army; warfare; strategy
+j:武	chivalry; arms
+j:豊	bountiful; excellent
+j:憲	law
+j:奏	play music; speak to a ruler; complete
+j:宗	denomination; main point; origin; essence
+j:仏	the dead
+j:幅	hanging scroll
+j:縦	height; self-indulgent; wayward
+j:掘	delve; excavate
+j:埋	be filled up; embedded
+j:挟	between
+j:超	transcend; ultra-
+j:整	organize; arranging; tune; tone; meter
+j:荒	laid waste; rude
+j:鋭	pointed; sharpness; edge; weapon; violent
+j:清	cleanse; exorcise; Manchu dynasty
+j:純	purity; innocence
+j:爆	bomb; burst open; pop; split
+j:賀	congratulations; joy
+j:章	composition; poem; design
+j:枯	die; be seasoned
+j:灯	a light; counter for lights
+j:灰	ashes; puckery juice; cremate
+j:湯	bath; hot spring
+j:誰	someone; somebody
+j:僕	servant; manservant
+j:趣	purport; gist; proceed to; tend
+j:輩	comrade; people; companions
+j:僚	official; companion
+j:撮	snapshot; take pictures
+j:影	silhouette; phantom
+j:響	sound; ring; vibrate
+j:緊	solid; hard; reliable
+j:詳	full; minute; accurate; well-informed
+j:寂	loneliness; quietly; mellow; mature; death of a priest
+j:鮮	clear; brilliant; Korea
+j:鍋	kettle
+j:寧	preferably; peaceful; quiet; tranquility
+j:飾	ornament; adorn; embellish
+j:噂	hearsay
+j:黙	silence; become silent; stop speaking; leave as is
+j:喉	voice
+j:廊	hall; tower
+j:浜	seacoast
+j:丘	knoll
+j:尾	counter for fish; lower slope of mountain
+j:監	official; govt office; rule; administer
+j:督	coach; urge; lead
+j:距	long-distance; spur; fetlock
+j:怪	mystery; apparition
+j:徴	indications; omen; symptom; seek
+j:華	petal; shine; luster; ostentatious
+j:棚	ledge; rack; mount; mantle; trellis
+j:房	tassel; fringe
+j:腐	decay; sour
+j:缶	tin can; container
+j:弾	twang; flip; snap
+j:瞬	wink; twinkle
+j:憶	recollection; think
+j:慎	humility; be careful; prudent
+j:汁	broth; sap; gravy; pus
+j:炊	cook; boil
+j:玄	occultness; black; deep; profound
+j:履	perform; complete; footgear; shoes; boots
+j:釣	angling; fish; allure; ensnare
+j:吐	belch; confess
+j:爪	talon
+j:柄	design; nature; character
+j:淡	thin; fleeting
+j:妥	peace; depravity
+j:鉛	lead
+w:人物|じんぶつ	figure; personage; man; woman; one's character
+w:人間|にんげん	human; person; man; mankind; humankind
+w:人類|じんるい	mankind; humanity
+w:個性|こせい	quirk; idiosyncrasy; character; individual characteristic
+w:当人|とうにん	the person in question; the said person
+w:他者|たしゃ	another person
+w:目上|めうえ	superior; superiors; senior
+w:目下|めした	subordinate; subordinates; inferior; inferiors; junior
+w:年上|としうえ	senior
+w:年下|としした	junior
+w:上下関係|じょうげかんけい	pecking order; hierarchical relationship; vertical relationship; hyponymy
+w:人間関係|にんげんかんけい	personal relationships
+w:親友|しんゆう	close friend; bosom friend; buddy; crony; chum
+w:知人|ちじん	friend
+w:恩人|おんじん	patron
+w:仲直り|なかなおり	reconciliation; make peace with
+w:絆|きずな	bonds; relationship; connection; link; tether
+w:信頼関係|しんらいかんけい	relationship of mutual trust; fiduciary relation
+w:付き合い|つきあい	socializing; socialising; fellowship
+w:縁|えん	fate; destiny; relationship; bond; link
+w:婚約|こんやく	betrothal
+w:新婚|しんこん	newly-wed
+w:夫妻|ふさい	married couple
+w:兄弟姉妹|きょうだいしまい	brothers and sisters
+w:子孫|しそん	posterity; offspring
+w:家族連れ|かぞくづれ	taking the family along
+w:親類|しんるい	relative; relation
+w:世代|せだい	the world; the age
+w:同世代|どうせだい	one's generation
+w:中年|ちゅうねん	middle-age; midlife; one's middle years
+w:高齢者|こうれいしゃ	old person; old people
+w:未成年|みせいねん	not of age
+w:成人|せいじん	grownup; becoming an adult; growing up
+w:保護者|ほごしゃ	protector; patron
+w:幼なじみ|おさななじみ	friend from infancy; old playmate
+w:仲人|なこうど	intermediary; middleman; mediator; intercessor
+w:相棒|あいぼう	pal; accomplice
+w:主役|しゅやく	leading part; leading actor; leading actress
+w:脇役|わきやく	minor role
+w:人柄|ひとがら	character; personal appearance; gentility
+w:気質|きしつ	disposition; nature; mentality; spirit; character
+w:態度|たいど	behaviour; demeanour; bearing; position; stance
+w:姿勢|しせい	pose; position; carriage; attitude; approach
+w:礼儀|れいぎ	etiquette
+w:行儀|ぎょうぎ	behaviour
+w:品|ひん	elegance; grace; class; article; item
+w:誠実|せいじつ	honest
+w:勤勉|きんべん	industrious
+w:几帳面|きちょうめん	meticulous; scrupulous; regular; punctual
+w:大らか|おおらか	placid; composed; serene; calm; big hearted
+w:朗らか|ほがらか	merry; sunny; melodious; fine; clear
+w:冷静|れいせい	calmness; composure; coolness; serenity; presence of mind
+w:沈着|ちんちゃく	settling or depositing; deposition; pigmentation; composure; calmness
+w:大胆|だいたん	audacious
+w:繊細|せんさい	dainty; fine; slim; subtle
+w:敏感|びんかん	alert; aware; susceptible
+w:鈍感|どんかん	thickheaded; dull; thick-skinned
+w:素朴|そぼく	artless; naive
+w:傲慢|ごうまん	haughty; insolent; proud; overbearing
+w:謙遜|けんそん	humility
+w:寛大|かんだい	lenient; broad-minded; magnanimous
+w:無責任|むせきにん	irresponsibility
+w:意地悪|いじわる	malicious; ill-tempered; unkind
+w:強気|つよき	assured; self-assured; firm; strong; cocksure
+w:弱気|よわき	weak-kneed; fainthearted; bearish
+w:負けず嫌い|まけずぎらい	unyielding; unbending; sore loser; determined
+w:気まぐれ|きまぐれ	caprice; whimsy; moody; uneven temper
+w:のんき|のんき	optimistic; careless; reckless; heedless; happy-go-lucky
+w:いい加減|いいかげん	perfunctory; careless; lukewarm; half-baked; halfhearted
+w:熱意|ねつい	ardor; ardour
+w:根気|こんき	persistence; tenacity; energy
+w:意欲|いよく	will; desire; ambition; urge
+w:好奇心|こうきしん	inquisitiveness
+w:向上心|こうじょうしん	ambition; aspiration
+w:自尊心|じそんしん	self-esteem; self-importance; conceit
+w:協調性|きょうちょうせい	spirit of cooperation
+w:内気|うちき	bashful; timid; reserved
+w:人見知り|ひとみしり	shyness; fear of strangers; stranger anxiety
+w:お人よし|おひとよし	good-naturedness; good-natured person; credulous person; easy mark; simple soul
+w:頼りない|たよりない	undependable; indefinite; vague; helpless; forlorn
+w:しつけ|しつけ	tacking; basting; planting
+w:感覚|かんかく	sensation; intuition
+w:感性|かんせい	sensitivity; sensitiveness; sense
+w:心理|しんり	mentality
+w:精神|せいしん	soul; heart; ethos; attitude; mentality
+w:本音|ほんね	real intention; motive; true opinion; what one really thinks
+w:建前|たてまえ	face; public position or attitude
+w:誇り|ほこり	boast; credit
+w:恥|はじ	disgrace
+w:罪悪感|ざいあくかん	feelings of guilt
+w:孤独|こどく	isolation
+w:憂鬱|ゆううつ	depression; melancholy; dejection; gloom; despondency
+w:不満足|ふまんぞく	dissatisfaction; discontent; displeasure
+w:物足りない|ものたりない	unsatisfied; unsatisfactory; insufficient
+w:切ない|せつない	painful; heartrending; trying; oppressive; suffocating
+w:心細い|こころぼそい	helpless; forlorn; hopeless; unpromising; lonely
+w:情けない|なさけない	miserable; pitiable; deplorable
+w:照れる|てれる	to be bashful; to feel awkward
+w:戸惑う|とまどう	to be bewildered; to be perplexed
+w:ためらう|ためらう	to waver
+w:落ち込む|おちこむ	to feel sad; to be in low spirits; to be in a slump
+w:立ち直る|たちなおる	to regain one's footing; to improve
+w:和む|なごむ	to be softened
+w:癒やす|いやす	to cure; to satisfy; to alleviate
+w:慕う|したう	to yearn for; to pine for; to miss; to love dearly; to follow
+w:敬う|うやまう	to show respect for; to revere; to honour; to worship; to hold in esteem
+w:妬む|ねたむ	to begrudge
+w:憎む|にくむ	to detest
+w:嘆く|なげく	to regret; to deplore
+w:悔やむ|くやむ	to lament; to be sorry; to repent
+w:惜しむ|おしむ	to be frugal; to be sparing; to hold dear
+w:呆れる|あきれる	to be shocked; to be astonished; to be astounded; to be disgusted; to be exasperated
+w:感じ取る|かんじとる	to take in; to grasp; to feel
+w:気分転換|きぶんてんかん	change of pace; break; refreshment
+w:気配|けはい	hint; sensation; feeling; tone
+w:愛着|あいちゃく	love; affection
+w:敬意|けいい	honour; honor
+w:好意|こうい	kindness; favor; favour; friendliness; affection
+w:悪意|あくい	spite; evil intention; bad meaning
+w:善意|ぜんい	virtuous mind; good will
+w:動揺|どうよう	shaking; trembling; pitching; rolling; oscillation
+w:衝撃|しょうげき	crash
+w:絶望|ぜつぼう	hopelessness
+w:思考|しこう	consideration
+w:発想|はっそう	conception; expression
+w:概念|がいねん	general idea; notion
+w:視点|してん	opinion; point of view; visual point
+w:見解|けんかい	point of view
+w:前提|ぜんてい	condition; assumption; prerequisite; hypothesis; intention
+w:仮定|かてい	hypothesis
+w:推定|すいてい	assumption; estimation
+w:予測|よそく	estimation
+w:予想外|よそうがい	unexpected; strange
+w:想定|そうてい	hypothesis; supposition
+w:根拠|こんきょ	foundation; authority
+w:論理|ろんり	logical
+w:矛盾|むじゅん	inconsistency
+w:妥当|だとう	valid; proper; right
+w:適否|てきひ	propriety; fitness; aptitude
+w:是非|ぜひ	certainly; without fail
+w:賛否|さんぴ	yes and no; for and against
+w:検討|けんとう	investigation; study; scrutiny; discussion; analysis
+w:考慮|こうりょ	consideration
+w:判定|はんてい	judgement; adjudication; award; verdict; determination
+w:見当|けんとう	guess; conjecture; aim; direction; bearings
+w:見込み|みこみ	hope; promise; possibility; chance; probability
+w:見通し|みとおし	unobstructed view; perspective; visibility; vista; prospect
+w:見極める|みきわめる	to ascertain; to make sure of; to probe; to get to the bottom
+w:見落とす|みおとす	to fail to notice
+w:見抜く|みぬく	to see into; to perceive; to find out; to detect
+w:思い付き|おもいつき	plan; idea; suggestion
+w:思い込み|おもいこみ	wrong impression; subjective impression; prejudice
+w:勘|かん	perception; the sixth sense
+w:直感|ちょっかん	instinct; insight; hunch; immediacy
+w:認識|にんしき	perception; understanding; knowledge; cognition; cognizance
+w:把握|はあく	catch
+w:意図|いと	design
+w:企て|くわだて	attempt; undertaking
+w:思惑|おもわく	anticipation; prediction; forecast; calculations; purpose
+w:疑問|ぎもん	suspicion; dubiousness
+w:疑い|うたがい	question; uncertainty; skepticism; scepticism; distrust
+w:確信|かくしん	belief; confidence
+w:自覚|じかく	self-consciousness
+w:反論|はんろん	objection; refutation; rebuttal
+w:同感|どうかん	same sentiment; same opinion; sympathy; concurrence
+w:共感|きょうかん	response
+w:話し手|はなして	one who is skilled at speaking
+w:聞き手|ききて	hearer; audience; interviewer; questioner
+w:話し方|はなしかた	way of talking; speaking style
+w:口調|くちょう	tone; manner of talking
+w:言葉遣い|ことばづかい	speech; expression; language
+w:口癖|くちぐせ	pet saying; stock phrase; manner of talking
+w:冗談半分|じょうだんはんぶん	being somewhat joking; half seriously; half in jest; in a jocular vein
+w:皮肉|ひにく	cynicism; satire; unexpected; not as one had planned
+w:悪口|わるくち	slander; bad-mouthing; abuse; insult; speaking ill
+w:陰口|かげぐち	malicious gossip; backbiting
+w:愚痴|ぐち	idle complaint; grumble; moha
+w:弁解|べんかい	justification; defense; defence
+w:弁明|べんめい	excuse; clarification; vindication; apology
+w:主張|しゅちょう	assertion; advocacy; emphasis; contention; opinion
+w:要請|ようせい	appeal; call for something; claim; demand; axiom
+w:申し出|もうしで	request; claim; report; notice
+w:申請|しんせい	request; petition
+w:回答|かいとう	answer
+w:応答|おうとう	answer
+w:問いかけ|といかけ	query; interrogation; enquiry; question; inquiry
+w:告白|こくはく	acknowledgement; acknowledgment; confession of love; professing one's feelings
+w:宣言|せんげん	proclamation; announcement
+w:発表会|はっぴょうかい	presentation
+w:議論|ぎろん	dispute; controversy
+w:口論|こうろん	row; dispute
+w:交渉|こうしょう	negotiations; discussions; connection
+w:助言|じょげん	suggestion; tip; hint
+w:指摘|してき	identification
+w:批判|ひはん	judgement; judgment; comment
+w:非難|ひなん	censure; attack; reproach
+w:称賛|しょうさん	admiration; commendation; approbation
+w:感謝状|かんしゃじょう	thank-you letter
+w:伝言|でんごん	verbal message; word
+w:打ち明ける|うちあける	to reveal; to disclose; to lay bare; to speak frankly; to open
+w:言い張る|いいはる	to assert; to be obstinate in saying
+w:言い付ける|いいつける	to tell; to charge; to direct; to tell on; to tattle
+w:話し掛ける|はなしかける	to address; to accost a person; to talk; to begin to talk; to start a conversation
+w:問い合わせ先|といあわせさき	contact information; reference
+w:お知らせ|おしらせ	notification
+w:身体|しんたい	physical system; person
+w:体格|たいかく	constitution
+w:体力作り|たいりょくづくり	fitness training; building stamina; keeping up one's fitness
+w:体温|たいおん	temperature
+w:脈|みゃく	vein
+w:神経|しんけい	sensitivity
+w:内臓|ないぞう	intestines; viscera
+w:脳|のう	brains; mind
+w:皮|かわ	hide; pelt; fur; rind; husk
+w:指先|ゆびさき	finger; toe tip; toe
+w:背骨|せぼね	spinal column
+w:視力|しりょく	vision; visual acuity
+w:目まい|めまい	giddiness; vertigo
+w:寒気|さむけ	chill; the shivers; shivering fit; cold; coldness
+w:発熱|はつねつ	generation of heat; pyrexia
+w:炎症|えんしょう	irritation
+w:感染症|かんせんしょう	infection
+w:伝染|でんせん	infection
+w:菌|きん	fungus; bacterium; bacillus
+w:細菌|さいきん	bacterium; germ
+w:免疫|めんえき	immunization; immunisation; being hardened; being unaffected; being accustomed
+w:疲労|ひろう	weariness
+w:過労|かろう	strain
+w:不眠|ふみん	insomnia; wakefulness
+w:睡眠薬|すいみんやく	sleep medication
+w:処方|しょほう	formulation; formula; recipe
+w:服用|ふくよう	taking medicine; dosing
+w:錠剤|じょうざい	lozenge
+w:副作用|ふくさよう	adverse reaction
+w:効き目|ききめ	virtue; efficacy; impression; one's dominant eye
+w:点滴|てんてき	raindrops; falling drop of water; intravenous drip; IV; drip-feed
+w:包帯|ほうたい	dressing
+w:傷口|きずぐち	a wound; cut
+w:負傷|ふしょう	wound
+w:重傷|じゅうしょう	serious wound
+w:救急|きゅうきゅう	first-aid
+w:医療|いりょう	medical treatment
+w:看護|かんご	nurse
+w:介護|かいご	nursing; care; caring
+w:診断|しんだん	medical examination
+w:外科|げか	department of surgery
+w:耳鼻科|じびか	otolaryngology; ear nose and throat department
+w:薬剤師|やくざいし	chemist
+w:見舞い客|みまいきゃく	inquirer
+w:回復期|かいふくき	convalescence
+w:体調不良|たいちょうふりょう	poor physical health; bad shape
+w:肥満|ひまん	corpulence; fatness
+w:日常|にちじょう	everyday; daily; ordinary; usual; routine
+w:日常生活|にちじょうせいかつ	everyday life
+w:生活費|せいかつひ	living expenses
+w:暮らし向き|くらしむき	life circumstances; lifestyle; finances
+w:身の回り|みのまわり	one's personal belongings; one's vicinity; one's daily life; everyday necessities
+w:手入れ|ていれ	looking after; repair; maintenance; tending; trimming
+w:後片付け|あとかたづけ	tidying up; clearing up; cleaning up; clearing away; putting in order
+w:大掃除|おおそうじ	major cleanup; spring cleaning
+w:洗い物|あらいもの	washing
+w:洗剤|せんざい	cleanser; cleaning agent; washing material
+w:物干し|ものほし	frame for drying clothes; clotheshorse
+w:収納|しゅうのう	putting or stowing away; receipt
+w:物入れ|ものいれ	place for storing things; compartment; closet; pocket
+w:家電|かでん	household appliances; consumer electronics
+w:照明|しょうめい	illumination
+w:暖炉|だんろ	hearth; stove
+w:換気扇|かんきせん	extractor fan
+w:排水|はいすい	draining; pumping out; sewerage; displacement
+w:水道|すいどう	water service; waterworks; channel; strait
+w:光熱費|こうねつひ	cost of fuel and lighting; cost of heat and electricity; energy bill; utility cost
+w:電気代|でんきだい	electric utility expense
+w:自炊|じすい	cooking one's own food; doing one's own cooking; making food oneself; self-catering
+w:外食|がいしょく	dining out
+w:早寝早起き|はやねはやおき	early to bed early to rise
+w:規則正しい|きそくただしい	well-regulated; systematic
+w:身支度|みじたく	dress; outfit; getup; to dress oneself; to outfit oneself
+w:寝不足|ねぶそく	lack of sleep; insufficient sleep
+w:目覚め|めざめ	waking
+w:戸締り|とじまり	locking up; fastening the doors
+w:防犯|ぼうはん	prevention of crime; security
+w:留守電|るすでん	answerphone
+w:宅配便|たくはいびん	express home delivery service; express home delivery parcel
+w:不在|ふざい	disregard; indifference
+w:在宅|ざいたく	being in
+w:近所迷惑|きんじょめいわく	neighborhood nuisance; neighbourhood nuisance
+w:ペット|ペット	trumpet
+w:散髪|さんぱつ	hair-cutting; hair-dressing
+w:献立|こんだて	bill of fare; program; programme; schedule
+w:食材|しょくざい	ingredient; foodstuff
+w:主菜|しゅさい	principal dish
+w:和食|わしょく	Japanese-style meal; Japanese cuisine
+w:洋食|ようしょく	Western cooking; Western-style meal; Western-style food; Japanized Western cuisine
+w:中華|ちゅうか	China
+w:郷土料理|きょうどりょうり	regional cuisine; local cuisine
+w:手料理|てりょうり	home cooking
+w:出来立て|できたて	just made; fresh; newly-built
+w:作り置き|つくりおき	pre-made; prepared in advance
+w:残り物|のこりもの	remnants
+w:食べ残し|たべのこし	leftovers; half-eaten food; leftover food
+w:食べ放題|たべほうだい	eating as much as one likes
+w:飲み放題|のみほうだい	all you can drink; bottomless cup
+w:大盛り|おおもり	large portion
+w:旨味|うまみ	good flavor; good taste; deliciousness
+w:風味|ふうみ	taste; flavour
+w:食感|しょっかん	food texture; mouthfeel
+w:歯ごたえ|はごたえ	challenge; toughness
+w:甘味|あまみ	sugary taste; sweets; dessert; cake
+w:苦味|にがみ	bitter taste
+w:辛味|からみ	hot taste; sharp taste; pungent taste; salty taste
+w:濃厚|のうこう	dense; strong; very likely; highly possible
+w:淡白|たんぱく	simple; frank; candid; ingenuous; indifferent
+w:香ばしい|こうばしい	aromatic; pleasant-smelling; savory-smelling; savoury; appetizing
+w:脂っこい|あぶらっこい	oily
+w:生臭い|なまぐさい	smelling of fish; fishy; smelling of blood; bloody; degenerate
+w:刻む|きざむ	to cut fine; to chop up; to hash; to shred; to carve
+w:千切り|せんぎり	finely cut strips; shredded vegetables
+w:下ごしらえ|したごしらえ	preliminary arrangements; spadework; pre-cooking
+w:味付け|あじつけ	flavour; flavor
+w:煮込む|にこむ	to boil well; to simmer; to cook together
+w:炊く|たく	to boil; to simmer; to stew; to seethe
+w:焦がす|こがす	to singe; to char
+w:解凍|かいとう	thaw; decompression; unpacking; extracting; unzipping
+w:冷凍|れいとう	cold storage; refrigeration
+w:賞味期限|しょうみきげん	sell-by date
+w:消費期限|しょうひきげん	expiry date; expiration date
+w:穀物|こくもつ	cereal; corn
+w:玄米|げんまい	unpolished rice; unmilled rice
+w:金銭|きんせん	cash
+w:金額|きんがく	sum of money
+w:総額|そうがく	sum total
+w:残高|ざんだか	remainder
+w:所持金|しょじきん	money in one's possession
+w:小遣い|こづかい	spending money; pin money; allowance
+w:出費|しゅっぴ	expenses; disbursements
+w:節税|せつぜい	tax reduction; tax avoidance; tax planning
+w:免税|めんぜい	duty exemption
+w:手数料|てすうりょう	fee; charge; brokerage
+w:借金|しゃっきん	loan; liabilities; borrowing money
+w:返済|へんさい	reimbursement; refund; redemption
+w:資産|しさん	fortune; means
+w:財産|ざいさん	assets
+w:相続|そうぞく	succession
+w:保険|ほけん	guarantee
+w:時給|じきゅう	hourly pay
+w:手取り|てどり	after tax income; net income
+w:値札|ねふだ	price label
+w:格安|かくやす	cheap; reasonable
+w:割高|わりだか	comparatively high; fairly expensive
+w:割安|わりやす	economical
+w:定額|ていがく	ration
+w:前払い|まえばらい	prepayment
+w:後払い|あとばらい	deferred payment
+w:分割払い|ぶんかつばらい	payment by installments; payment by instalments; hire-purchase
+w:一括|いっかつ	lumping together; summing up; bundle; lump; batch
+w:引き落とし|ひきおとし	debit; withdrawal; pulling down; frontal pull-down; hiki-otoshi
+w:口座|こうざ	account
+w:通帳|つうちょう	passbook
+w:硬貨|こうか	hard currency
+w:紙幣|しへい	note; bill
+w:両替機|りょうがえき	money-changing machine
+w:請求書|せいきゅうしょ	job invoice
+w:領収書|りょうしゅうしょ	hand-written receipt
+w:品切れ|しなぎれ	sold out
+w:入荷|にゅうか	goods received
+w:返品|へんぴん	returned goods; returning purchased goods
+w:交換|こうかん	interchange; switching; reciprocity; barter; substitution
+w:通販|つうはん	e-commerce
+w:景品|けいひん	gift; premium; freebie; giveaway; something additional
+w:業界|ぎょうかい	business circles
+w:職種|しょくしゅ	type of occupation; occupational category
+w:職務|しょくむ	professional duties
+w:勤務先|きんむさき	place of employment
+w:勤め先|つとめさき	place of work
+w:本業|ほんぎょう	principal occupation; core business
+w:副業|ふくぎょう	sideline; subsidiary business
+w:人事|じんじ	human affairs; human resources
+w:人材|じんざい	capable person; talented person; personnel
+w:新入社員|しんにゅうしゃいん	freshman employee; new hire
+w:同期|どうき	same period; corresponding period; same year; contemporary; classmate
+w:上役|うわやく	one's superior; higher-up; boss; senior
+w:役職|やくしょく	post; official position; executive position
+w:管理職|かんりしょく	management; managerial position; administrative post
+w:部署|ぶしょ	one's post; one's station; bureau; section
+w:職員|しょくいん	personnel
+w:派遣|はけん	despatch; deployment; temporary employee; temporary worker; agency temp
+w:正社員|せいしゃいん	permanent employee; full-time employee
+w:雇用|こよう	hire
+w:解雇|かいこ	discharge
+w:退社|たいしゃ	resignation; leaving office; leaving work
+w:欠勤|けっきん	absence
+w:休職|きゅうしょく	temporary retirement; suspension from office
+w:育児休暇|いくじきゅうか	maternity leave
+w:昇給|しょうきゅう	salary raise
+w:賃金|ちんぎん	pay; rental payment
+w:報酬|ほうしゅう	remuneration; recompense; toll
+w:待遇|たいぐう	reception; service; salary; pay; remuneration
+w:勤務時間|きんむじかん	office hours; business hours
+w:業績|ぎょうせき	achievement; performance; results; work; contribution
+w:実績|じっせき	achievements; actual results; accomplishments; past results
+w:成果|せいか	fruits; product; accomplishment
+w:目標達成|もくひょうたっせい	achievement of one's goal; goal achievement
+w:達成|たっせい	attainment; accomplishment; realization
+w:進捗|しんちょく	being under way
+w:納期|のうき	appointed day of delivery; time for payment
+w:日程|にってい	program; programme; agenda
+w:段取り|だんどり	programme; program; plans
+w:手配|てはい	preparations; search
+w:引き継ぎ|ひきつぎ	taking over; handing over; transfer of control; inheriting; passing on the baton
+w:決裁|けっさい	sanction
+w:提出物|ていしゅつぶつ	documents to be presented; work to be submitted; submitted document; submitted work
+w:議事録|ぎじろく	record of proceedings
+w:会議資料|かいぎしりょう	records; transactions
+w:得意先|とくいさき	customer; patron; clientele
+w:取引先|とりひきさき	customer; client company; business connection; trade partner
+w:顧客|こきゃく	patron
+w:接客|せっきゃく	looking after visitors; reception
+w:来客|らいきゃく	caller
+w:企業間|きぎょうかん	business-to-business; inter-business; inter-enterprise
+w:大手|おおて	big company; front castle gate
+w:本部|ほんぶ	head office; main office
+w:支社|ししゃ	branch office
+w:工場長|こうじょうちょう	works manager
+w:社長室|しゃちょうしつ	director's office
+w:経営者|けいえいしゃ	proprietor
+w:創業|そうぎょう	establishment
+w:設立|せつりつ	incorporation
+w:倒産|とうさん	insolvency; commercial failure; failed business
+w:合併|がっぺい	combination; union; amalgamation; consolidation; coalition
+w:買収|ばいしゅう	buy-out; takeover; purchase; bribery; buying off
+w:提携|ていけい	joint business; partnership; alliance; sponsorship
+w:事業|じぎょう	project; industry; operations; venture; service
+w:新規|しんき	new; fresh; new item; newly created object
+w:戦略|せんりゃく	tactics
+w:方策|ほうさく	plan
+w:対策|たいさく	measure; step; counterplan; countermove; strategy
+w:改善|かいぜん	betterment; kaizen
+w:改革|かいかく	reformation; reorganization
+w:規模|きぼ	scope; plan; structure
+w:拡大|かくだい	magnification; enlargement; amplification
+w:縮小|しゅくしょう	curtailment
+w:削減|さくげん	curtailment
+w:赤字経営|あかじけいえい	deficit operation; operating at a loss; being in the red
+w:黒字化|くろじか	moving into the black
+w:株主|かぶぬし	stockholder
+w:株価|かぶか	stock prices
+w:決算|けっさん	closing accounts; financial results; reporting
+w:予算案|よさんあん	draft budget
+w:見積もり|みつもり	estimation; valuation; quotation
+w:発注|はっちゅう	ordering; order
+w:受注|じゅちゅう	accepting an order; orders received
+w:出荷|しゅっか	shipping; forwarding
+w:物流|ぶつりゅう	physical distribution; distribution of goods
+w:流通|りゅうつう	circulation; ventilation; flow
+w:学問|がくもん	study; discipline; branch of learning; science
+w:学術|がくじゅつ	learning; arts and sciences; academic pursuits
+w:教授|きょうじゅ	teaching; instruction
+w:助手|じょしゅ	helper
+w:学会|がっかい	learned society; scientific society; academy; academic meeting; academic conference
+w:論文集|ろんぶんしゅう	collected papers; collected works
+w:文献|ぶんけん	books; document
+w:資格|しかく	qualifications; requirements; capabilities
+w:免許証|めんきょしょう	licence; permit; certificate
+w:専攻|せんこう	major subject; special study
+w:選択科目|せんたくかもく	elective subject or course
+w:在学|ざいがく	attending; being a student
+w:退学|たいがく	dropping out of school; withdrawing from school; expulsion from school; dismissal
+w:休学|きゅうがく	temporary absence from school
+w:進路|しんろ	route; course; path; one's future course
+w:志望|しぼう	desire; ambition
+w:受験生|じゅけんせい	test-taker
+w:模試|もし	practice exam; practice test
+w:出題|しゅつだい	setting a question; setting a theme
+w:設問|せつもん	posing a question
+w:解説|かいせつ	exposition; elucidation
+w:平均点|へいきんてん	average mark; mean point
+w:偏差値|へんさち	deviation value; deviation; T-score
+w:優秀|ゆうしゅう	superior; brilliant
+w:成績表|せいせきひょう	result sheet
+w:教育費|きょういくひ	education or school expenses
+w:教員|きょういん	instructor; teaching staff; faculty member
+w:校舎|こうしゃ	schoolhouse
+w:校則|こうそく	school regulations
+w:寮|りょう	hostel; bureau
+w:留学先|りゅうがくさき	study abroad destination
+w:語学|ごがく	study of foreign languages; linguistics
+w:実習|じっしゅう	practice; training; practical exercise; drill
+w:観測|かんそく	survey; measurement
+w:調査票|ちょうさひょう	questionnaire
+w:分類|ぶんるい	categorization; sorting
+w:科学技術|かがくぎじゅつ	scientific technique
+w:理科|りか	natural science; science department; science course
+w:分子|ぶんし	numerator
+w:物質|ぶっしつ	material
+w:元素|げんそ	chemical element
+w:磁石|じしゃく	compass
+w:重力|じゅうりょく	gravitation; gravitational pull
+w:圧力|あつりょく	stress; coercion; arm-twisting
+w:天体|てんたい	celestial body; astronomical object
+w:衛星|えいせい	moon
+w:軌道|きどう	trajectory; railroad track
+w:装置|そうち	installation; apparatus; stage setting
+w:機器|きき	device; machinery; apparatus
+w:精密|せいみつ	exact; detailed; accurate; minute; close
+w:人工|じんこう	human work; human skill; artificiality
+w:人工知能|じんこうちのう	AI
+w:仕様|しよう	way; method; means; resource; remedy
+w:性能|せいのう	ability; efficiency
+w:改良|かいりょう	reform
+w:特許|とっきょ	special permission; licence; concession; franchise; charter
+w:原理|げんり	fundamental truth
+w:仕掛け|しかけ	contrivance; gadget; trick; trap; calculated manipulation
+w:資源開発|しげんかいはつ	resource exploitation
+w:原子力|げんしりょく	atomic energy
+w:風力|ふうりょく	force
+w:電池切れ|でんちぎれ	running out of battery; battery depletion; going flat; going dead; loss of energy
+w:報道機関|ほうどうきかん	information media; press; news organs
+w:マスコミ|マスコミ	mass communication
+w:新聞記事|しんぶんきじ	newspaper story
+w:見出し語|みだしご	entry word
+w:社説|しゃせつ	leading article; leader
+w:世論|よろん	popular voice; public sentiment; consensus
+w:世論調査|よろんちょうさ	public opinion poll
+w:速報|そくほう	prompt report; bulletin; quick announcement
+w:特集|とくしゅう	feature; special edition; report
+w:取材|しゅざい	news coverage; collecting data; covering
+w:放映|ほうえい	televising; broadcasting; airing
+w:視聴者|しちょうしゃ	audience
+w:視聴率|しちょうりつ	ratings; audience rating; viewing rate
+w:番組表|ばんぐみひょう	program guide; channel guide
+w:出演|しゅつえん	performance
+w:出版社|しゅっぱんしゃ	publishing house; publishing company
+w:雑誌社|ざっししゃ	magazine
+w:編集|へんしゅう	compilation
+w:著者|ちょしゃ	writer
+w:掲示板|けいじばん	display board; notice board; electronic bulletin board; BBS
+w:掲載|けいさい	carrying; running; insertion; printing; posting
+w:広報|こうほう	PR; publicity; public information; publicizing
+w:情報源|じょうほうげん	intelligence source; message source
+w:流出|りゅうしゅつ	discharge; outward flow; efflux; effluence; haemorrhage
+w:炎上|えんじょう	going up in flames; destruction by fire
+w:拡散|かくさん	scattering; diffusion; spread
+w:投稿|とうこう	submission
+w:閲覧|えつらん	inspection; perusal
+w:更新|こうしん	innovation; improvement
+w:設定|せってい	establishment; creation; posing; setting; scene
+w:画面上|がめんじょう	on-screen
+w:端末|たんまつ	computer terminal; information access device
+w:回線|かいせん	circuit
+w:通信料|つうしんりょう	communication fee
+w:福祉施設|ふくししせつ	welfare institution
+w:少子高齢化|しょうしこうれいか	low birthrate and longevity
+w:都市化|としか	urbanisation
+w:地方自治|ちほうじち	local autonomy
+w:自治体|じちたい	municipality; self-governing body; autonomous body
+w:行政|ぎょうせい	governance; the authorities; authority
+w:政策|せいさく	political measures
+w:外交|がいこう	selling; canvassing
+w:条約|じょうやく	pact; convention; agreement
+w:同盟|どうめい	union; league
+w:国連|こくれん	UN
+w:首脳|しゅのう	top; important part
+w:与党|よとう	government party; party in power; government
+w:野党|やとう	political opposition; opposition
+w:議会|ぎかい	congress; diet; legislative assembly
+w:国会議員|こっかいぎいん	Diet member; member of parliament; MP
+w:有権者|ゆうけんしゃ	elector; constituent; the electorate; holder of a right; rightsholder
+w:立候補|りっこうほ	standing as a candidate; bidding
+w:当選|とうせん	being selected
+w:落選|らくせん	election loss; rejection
+w:政権|せいけん	political power
+w:法案|ほうあん	measure
+w:改正|かいせい	alteration
+w:施行|しこう	execution; enforcing; carrying out; giving alms
+w:規制|きせい	policing; control; restriction
+w:緩和|かんわ	relief; mitigation; alleviation; softening
+w:格差|かくさ	qualitative difference
+w:貧困|ひんこん	penury; need; destitution; shortage; lack
+w:人権|じんけん	civil liberties
+w:自由化|じゆうか	liberalisation; freeing
+w:主権|しゅけん	supremacy; dominion
+w:国籍|こくせき	citizenship; registration; flag
+w:移民|いみん	emigration; emigrant
+w:難民|なんみん	displaced person; person inconvenienced by
+w:紛争|ふんそう	trouble; strife
+w:戦後|せんご	postwar period; period after Second World War
+w:抗議|こうぎ	objection
+w:寄付|きふ	contribution
+w:募金|ぼきん	fund-raising; collection of funds
+w:奉仕|ほうし	ministry; attendance; church work; providing a service for free
+w:多様性|たようせい	variety
+w:法令|ほうれい	laws and ordinances; acts
+w:規定|きてい	stipulation; prescription; rule
+w:条例|じょうれい	regulations; rules; regulation; ordinance; bylaw
+w:合法|ごうほう	legitimate
+w:違法|いほう	illicit; unlawful
+w:犯行|はんこう	offence; offense
+w:被告|ひこく	the accused
+w:原告|げんこく	accuser; prosecutor
+w:判決|はんけつ	judicial decision; judgement; sentence; decree
+w:有罪|ゆうざい	guilt; culpability
+w:無罪|むざい	innocence; being not guilty
+w:刑|けい	penalty
+w:刑務所|けいむしょ	penitentiary
+w:釈放|しゃくほう	liberation; acquittal
+w:詐欺|さぎ	graft; cheating; trick; scam
+w:窃盗|せっとう	stealing; larceny
+w:暴力|ぼうりょく	mayhem
+w:被害届|ひがいとどけ	filing a complaint; reporting a crime
+w:通報|つうほう	notification; tip; bulletin; message
+w:捜査|そうさ	search; inquiry; enquiry
+w:目撃|もくげき	observing; sighting
+w:目撃者|もくげきしゃ	eye-witness
+w:供述|きょうじゅつ	affidavit; deposition
+w:証言|しょうげん	evidence
+w:弁護|べんご	defence; pleading; advocacy
+w:訴える|うったえる	to raise; to bring to; to work on; to play on
+w:訴訟|そしょう	litigation
+w:賠償|ばいしょう	reparations; indemnity; damages
+w:罰則|ばっそく	punishment; penal code
+w:処罰|しょばつ	penalty
+w:取り締まり|とりしまり	management; supervision
+w:警備|けいび	defense; defence; policing
+w:防止|ぼうし	check
+w:好景気|こうけいき	good times; boom; prosperity
+w:不況|ふきょう	depression
+w:円高|えんだか	appreciation of the yen; strengthening of the yen; high-valued yen; exchange in favor of the yen
+w:円安|えんやす	cheap yen
+w:為替|かわせ	money order; draft
+w:物価上昇|ぶっかじょうしょう	price increase; prise rise
+w:相場|そうば	speculation
+w:独占|どくせん	monopolization; exclusivity; hogging; keeping to oneself
+w:輸出入|ゆしゅつにゅう	export and import
+w:関税|かんぜい	duty; customs
+w:産地|さんち	producing area
+w:特産品|とくさんひん	special product
+w:生産量|せいさんりょう	production output; number of goods manufactured
+w:農産物|のうさんぶつ	agricultural produce
+w:水産業|すいさんぎょう	fisheries industry
+w:畜産|ちくさん	animal husbandry; livestock industry
+w:鉱業|こうぎょう	mining industry
+w:製造業|せいぞうぎょう	manufacturing industry
+w:建設業|けんせつぎょう	construction business
+w:サービス業|サービスぎょう	service sector
+w:観光業|かんこうぎょう	tourist trade; travel industry; tourist business; tourist enterprise
+w:卸売|おろしうり	wholesaling
+w:所得|しょとく	earnings
+w:税収|ぜいしゅう	tax yields; revenue
+w:財政|ざいせい	financial affairs; financial situation
+w:国債|こくさい	national debt; national securities; government bonds; government securities
+w:動植物|どうしょくぶつ	plants and animals; flora and fauna
+w:野生|やせい	growing wild; living in the wild; I
+w:絶滅|ぜつめつ	extermination; eradication; stamping out; wiping out
+w:保護|ほご	safeguard; guardianship; custody; patronage; preservation
+w:森林|しんりん	woods
+w:樹木|じゅもく	tree; trees and shrubs
+w:落葉|らくよう	fallen leaves; leaf litter; leaf fall; dropping leaves; defoliation
+w:草花|くさばな	flower; flowering plant
+w:苗|なえ	young plant; rice seedling
+w:幹|みき	shaft; handle; backbone; base
+w:土壌|どじょう	breeding ground; fertile ground; foundation
+w:平野|へいや	open field
+w:山脈|さんみゃく	mountain belt
+w:噴火|ふんか	volcanic eruption
+w:湖畔|こはん	lake shore
+w:流域|りゅういき	drainage basin; catchment basin; watershed; valley
+w:海面|かいめん	sea
+w:潮|しお	current; sea water
+w:干潮|かんちょう	low water; ebb
+w:満潮|まんちょう	high water; full tide
+w:沖|おき	Okinawa
+w:湾|わん	gulf; inlet
+w:海峡|かいきょう	channel
+w:水源|すいげん	source of river; fountainhead
+w:地下水|ちかすい	underground water
+w:大気|たいき	magnanimity; generosity
+w:排気ガス|はいきガス	exhaust fumes
+w:廃棄物|はいきぶつ	waste matter; garbage; trash
+w:ごみ処理|ごみしょり	garbage disposal; refuse disposal; waste treatment
+w:省エネ|しょうエネ	energy conservation; economical use of energy
+w:気象|きしょう	climate; disposition; temperament
+w:温暖|おんだん	temperate
+w:寒冷|かんれい	coldness; chilliness
+w:湿気|しっけ	dampness
+w:乾燥|かんそう	aridity; drying; dehydration; desiccation; insipidity
+w:猛暑|もうしょ	heat wave; fierce heat
+w:熱帯夜|ねったいや	sultry night; sweltering night
+w:吹雪|ふぶき	snow storm; blizzard
+w:雪崩|なだれ	snowslide
+w:霜|しも	white hair; grey hair; gray hair
+w:露|つゆ	tears
+w:豪雨|ごうう	heavy rain; cloudburst; downpour
+w:暴風|ぼうふう	storm; windstorm
+w:突風|とっぷう	gust; blast
+w:竜巻|たつまき	waterspout
+w:晴天|せいてん	fair weather; clear weather; clear sky; fair skies
+w:快晴|かいせい	clear weather; cloudless weather; good weather
+w:降水量|こうすいりょう	amount of precipitation; precipitation
+w:降水確率|こうすいかくりつ	chance of precipitation
+w:注意報|ちゅういほう	warning; advisory
+w:避難所|ひなんじょ	shelter; safe shelter; place of refuge
+w:被災|ひさい	being a victim of; suffering from
+w:被災地|ひさいち	area struck; location of a disaster
+w:復旧|ふっきゅう	restitution; rehabilitation
+w:復興|ふっこう	revival; restoration; rebuilding; renaissance
+w:防災|ぼうさい	disaster preparedness; protection against disaster
+w:浸水|しんすい	inundation; submersion; flood
+w:震源|しんげん	hypocentre; hypocenter
+w:年月|ねんげつ	months and years
+w:年代|ねんだい	period; date
+w:年度|ねんど	financial year; academic year
+w:上半期|かみはんき	first half of the fiscal year
+w:下半期|しもはんき	second half of the fiscal year
+w:年明け|としあけ	beginning of the year; early in the New Year
+w:年の暮れ|としのくれ	year end
+w:暮れ|くれ	sunset; sundown; nightfall; end; close
+w:夕暮れ|ゆうぐれ	evening; twilight
+w:明け方|あけがた	dawn
+w:真夜中|まよなか	dead of night; midnight
+w:夜中|よなか	dead of night
+w:昼間|ひるま	during the day; time from sunrise until sunset; diurnal period
+w:期日|きじつ	settlement date
+w:初日|しょにち	opening day
+w:最終日|さいしゅうび	final day
+w:後日|ごじつ	in the future; another day
+w:連日|れんじつ	every day
+w:隔週|かくしゅう	every two weeks
+w:毎度|まいど	each time; always; often
+w:随時|ずいじ	whenever necessary; as required; as occasion demands; at all times
+w:常時|じょうじ	usually; ordinarily; continuous; constant; always on
+w:臨時|りんじ	provisional; interim; extraordinary; extra
+w:定期|ていき	fixed period; fixed term; periodical
+w:短期|たんき	short-term
+w:長期|ちょうき	long-term
+w:期間中|きかんちゅう	during; for the duration of
+w:過去最高|かこさいこう	highest ever; record-high; highest on record
+w:将来性|しょうらいせい	promise
+w:今にも|いまにも	at any minute; on the verge of; just about to
+w:今更|いまさら	at this stage; afresh; anew; again
+w:未だに|いまだに	to this day
+w:昨今|さっこん	nowadays
+w:現代|げんだい	nowadays; modern era; present-day
+w:多量|たりょう	large quantity
+w:微量|びりょう	minuscule amount; extremely small quantity
+w:数量|すうりょう	volume; amount
+w:総数|そうすう	total; count
+w:半数|はんすう	half the number; haploid
+w:一部分|いちぶぶん	one part; one portion; one section
+w:全般|ぜんぱん	as a whole; in general; at large
+w:程度|ていど	amount; grade; standard; of the order of; about
+w:上限|じょうげん	supremum
+w:下限|かげん	infimum
+w:倍率|ばいりつ	leverage; amplification; scaling factor; scale factor; competitiveness rating
+w:比率|ひりつ	proportion; percentage
+w:確率|かくりつ	likelihood; chances
+w:目盛り|めもり	gradations; division
+w:寸法|すんぽう	measurement; size; extent; dimension; plan
+w:容量|ようりょう	volume; capacitance
+w:体積|たいせき	capacity
+w:重量|じゅうりょう	heavyweight boxer
+w:濃度|のうど	thickness; density; cardinality
+w:速度|そくど	pace; rate
+w:尺度|しゃくど	gauge; standard; criterion; index; length
+w:増減|ぞうげん	fluctuation
+w:倍増|ばいぞう	double
+w:激増|げきぞう	sudden rise
+w:急増|きゅうぞう	proliferation; surge; explosion
+w:急減|きゅうげん	sudden decrease
+w:地点|ちてん	site; point on a map
+w:地帯|ちたい	belt
+w:区域|くいき	limits; boundary; domain; sphere; territory
+w:領域|りょういき	area; domain; range; region; regime
+w:現場|げんば	actual spot; scene of the crime; location; setting; shop floor
+w:現地|げんち	actual place; local; on-site
+w:跡|あと	tracks; mark; sign; site; remains
+w:跡地|あとち	site
+w:周辺|しゅうへん	circumference; outskirts; environs; around; in the area of
+w:近郊|きんこう	environs; surrounding area; surroundings
+w:沿岸|えんがん	shore; littoral
+w:海外旅行|かいがいりょこう	overseas travel
+w:各地|かくち	every place
+w:全国|ぜんこく	the whole country
+w:国土|こくど	country; territory; domain; realm
+w:東西|とうざい	Orient and Occident
+w:南北|なんぼく	north to south; South Korea and North Korea
+w:方角|ほうがく	way; point of the compass; cardinal direction; bearing
+w:方面|ほうめん	district; field; sphere; quarter; aspect
+w:正面|しょうめん	frontage; facade; main
+w:側面|そくめん	flank; profile; sidelight; lateral; dimension
+w:背後|はいご	back; rear; behind the scenes
+w:頂上|ちょうじょう	peak
+w:頂点|ちょうてん	summit; vertex
+w:中央|ちゅうおう	centre; middle; heart; metropolis; capital city
+w:中間|ちゅうかん	halfway; centre; center; middle position; moderate position
+w:行き先|いきさき	whereabouts
+w:行き止まり|いきどまり	cul-de-sac; blind alley; no through road; end; end of the road
+w:出入り口|でいりぐち	exit and entrance
+w:変動|へんどう	change
+w:変遷|へんせん	change; vicissitudes
+w:転換|てんかん	diversion; changeover; commutation; switchover
+w:転じる|てんじる	to alter; to distract
+w:移行|いこう	switching over to; migration
+w:推移|すいい	transition; progress; development; shift; passing
+w:進行|しんこう	moving forward; onward movement; advancement
+w:後退|こうたい	falling back; moving backwards; reversing; retrogression; retraction
+w:停滞|ていたい	tie-up; standstill; congestion; delay; accumulation
+w:上昇|じょうしょう	rising; ascending; climbing
+w:下降|かこう	fall; drop; downturn; subsidence
+w:低下|ていか	lowering; deterioration; degradation
+w:向上|こうじょう	elevation; advancement; progress
+w:悪化|あっか	deterioration; growing worse; aggravation; degeneration; corruption
+w:膨らむ|ふくらむ	to get big; to become inflated
+w:縮める|ちぢめる	to reduce; to condense; to crumple; to wrinkle
+w:狭める|せばめる	to reduce; to contract
+w:広まる|ひろまる	to be propagated
+w:広める|ひろめる	to propagate; to popularize; to disseminate; to broaden; to extend
+w:高まる|たかまる	to swell; to be promoted
+w:高める|たかめる	to lift; to boost; to enhance
+w:弱まる|よわまる	to abate; to be emaciated; to be dejected; to be perplexed
+w:強まる|つよまる	to get strong; to gain strength
+w:強める|つよめる	to emphasize; to emphasise
+w:深まる|ふかまる	to heighten; to intensify
+w:深める|ふかめる	to heighten; to intensify
+w:静まる|しずまる	to quiet down; to quieten down; to die down; to subside; to abate
+w:収まる|おさまる	to fit into; to be contained within; to fall within; to be installed; to be returned
+w:定まる|さだまる	to be fixed
+w:固まる|かたまる	to solidify; to become firm; to become certain
+w:蒸発|じょうはつ	disappearance; unexplained disappearance
+w:凍える|こごえる	to be frozen; to become numb; to be chilled
+w:傾ける|かたむける	to incline; to tip; to slant; to bend; to list
+w:揺れ動く|ゆれうごく	to shake; to tremble; to flicker; to be unsettled; to be unstable
+w:漂う|ただよう	to waft; to hang in the air
+w:流れ込む|ながれこむ	to pour into; to stream into
+w:進出|しんしゅつ	launching; expanding; stepping forward; emerging
+w:撤退|てったい	evacuation; revocation; repeal; retreat
+w:扱い|あつかい	service
+w:取り扱い|とりあつかい	treatment; service; management
+w:組み合わせる|くみあわせる	to join together; to join up
+w:組み込む|くみこむ	to insert; to incorporate; to cut in
+w:取り付ける|とりつける	to furnish; to get someone's agreement
+w:取り外す|とりはずす	to dismantle; to demount; to take something away
+w:取り除く|とりのぞく	to deinstall; to take away; to set apart
+w:取り入れる|とりいれる	to harvest; to reap; to gather in
+w:取り寄せる|とりよせる	to send away for; to have sent to one; to pull closer
+w:差し込む|さしこむ	to put in; to thrust in; to have a griping pain
+w:差し出す|さしだす	to present; to tender
+w:持ち上げる|もちあげる	to elevate; to raise; to flatter; to extol; to praise to the sky
+w:持ち帰る|もちかえる	to bring back; to carry home; to take out
+w:持ち運ぶ|もちはこぶ	to carry; to bring
+w:積む|つむ	to stack; to pack
+w:積もる|つもる	to accumulate; to estimate
+w:並べ替える|ならべかえる	to reorder; to move around; to sort; to collate
+w:詰め込む|つめこむ	to stuff; to jam; to squeeze; to compress; to pack
+w:敷く|しく	to lay out; to take a position
+w:覆う|おおう	to hide; to conceal; to wrap; to disguise
+w:包装|ほうそう	packing
+w:梱包|こんぽう	crating; packaging
+w:磨き上げる|みがきあげる	to shine up
+w:ねじる|ねじる	to screw; to distort; to parody; to make a pun
+w:しぼる|しぼる	to press; to extract; to milk; to express milk
+w:砕く|くだく	to break; to smash
+w:裂く|さく	to rip up; to cut up; to cleave; to cut open
+w:破く|やぶく	to rip
+w:畳み込む|たたみこむ	to bear deep in mind; to follow up
+w:混ぜ合わせる|まぜあわせる	to mix; to blend; to combine
+w:掻き混ぜる|かきまぜる	to mix; to scramble; to churn
+w:注ぐ|そそぐ	to sprinkle on; to water; to pour onto; to spray
+w:浸す|ひたす	to steep; to immerse; to moisten; to wet
+w:垂らす|たらす	to dribble; to spill; to suspend; to hang down; to slouch
+w:吊り下げる|つりさげる	to be suspended
+w:据える|すえる	to place; to fix; to lay; to install; to seat
+w:言い切る|いいきる	to declare; to assert; to state definitively; to finish saying; to say it all
+w:言い換える|いいかえる	to put another way; to express in different words; to reword; to rephrase
+w:言い残す|いいのこす	to leave word with; to state in one's will; to forget to mention
+w:書き込む|かきこむ	to fill out; to post a message
+w:書き上げる|かきあげる	to complete; to write down; to write out
+w:読み上げる|よみあげる	to read out; to read aloud; to call out; to finish reading; to read through
+w:読み返す|よみかえす	to read again
+w:見直し|みなおし	revision
+w:見合わせる|みあわせる	to exchange glances; to put off; to withhold; to abandon
+w:見違える|みちがえる	to hardly recognise
+w:見慣れる|みなれる	to become used to seeing; to be familiar with
+w:聞き返す|ききかえす	to listen repeatedly; to listen again; to ask a question in return
+w:聞き流す|ききながす	to pay no attention to; to take no notice of
+w:思い出|おもいで	memories; recollections; reminiscence
+w:思い浮かぶ|おもいうかぶ	to occur to; to remind of
+w:思い知る|おもいしる	to realise
+w:引き受ける|ひきうける	to undertake; to accept; to take charge of; to assume responsibility for; to take over
+w:引き起こす|ひきおこす	to induce; to provoke; to pull upright; to help up
+w:引き上げる|ひきあげる	to drag up; to lift up; to increase
+w:引き下げる|ひきさげる	to pull down; to withdraw
+w:引き止める|ひきとめる	to detain; to check; to restrain
+w:引っ込む|ひっこむ	to draw back; to sink; to cave in; to be set back
+w:打ち合わせる|うちあわせる	to knock together; to strike against each other; to arrange; to discuss
+w:打ち消す|うちけす	to contradict; to negate; to drown out
+w:打ち込む|うちこむ	to drive in; to hammer in; to hit; to drive; to smash
+w:売り出す|うりだす	to put on the market; to put out for sale; to begin selling; to market; to become popular
+w:売れ残る|うれのこる	to be left on the shelf
+w:使い分ける|つかいわける	to use properly; to use for different purposes
+w:使いこなす|つかいこなす	to handle; to manage; to acquire a command of
+w:食い違う|くいちがう	to cross each other; to run counter to; to go awry
+w:立ち去る|たちさる	to depart; to take one's leave
+w:立ち入る|たちいる	to trespass; to meddle; to pry into
+w:落ち合う|おちあう	to meet; to rendezvous; to get together; to join; to flow together
+w:乗り越える|のりこえる	to climb over; to get over; to ride across; to surmount
+w:乗り継ぐ|のりつぐ	to connect; to make a connection
+w:行き渡る|いきわたる	to diffuse; to prevail; to become widespread; to reach everyone
+w:出来上がる|できあがる	to be completed; to be very drunk
+w:出回る|でまわる	to be in season; to circulate widely; to make the rounds; to go around; to float around
+w:押し付ける|おしつける	to press against; to force against; to foist on; to impose
+w:繰り上げる|くりあげる	to advance
+w:繰り下げる|くりさげる	to defer
+w:承る|うけたまわる	to be told; to know; to undertake; to comply; to take
+w:申し上げる|もうしあげる	to tell; to state; to express; to offer; to extend
+w:拝見|はいけん	looking at
+w:参る|まいる	to call; to be defeated; to collapse; to die
+w:伺い|うかがい	call; enquiry; question
+w:おっしゃる|おっしゃる	to speak; to tell; to talk
+w:くださる|くださる	to confer; to bestow; to kindly do for one; to oblige; to favour
+w:いただく|いただく	to get; to accept; to take; to buy; to eat
+w:差し上げる|さしあげる	to offer; to lift up; to hold up; to raise
+w:お目にかかる|おめにかかる	to be recognized; to be visible; to be seen; to be noticed
+w:ご覧になる|ごらんになる	to look; to watch; to try to
+w:恐縮|きょうしゅく	feeling obliged; being grateful; being thankful; being sorry; being ashamed
+w:遠慮なく|えんりょなく	without reservation; frankly
+w:活用|かつよう	practical use; application; inflection
+w:適用|てきよう	applying; adoption
+w:採択|さいたく	selection; choice
+w:導入|どうにゅう	bringing in; leading in; installation
+w:実施|じっし	enforcement; putting into practice; operation; working; enactment
+w:開催|かいさい	opening; hosting
+w:主催者|しゅさいしゃ	promoter; impresario; organiser
+w:参照|さんしょう	bibliographical reference; consultation; browsing; checking out
+w:照合|しょうごう	comparison
+w:確保|かくほ	obtaining; guarantee; maintaining; belay; belaying
+w:保証|ほしょう	security; assurance; pledge; warranty
+w:保障|ほしょう	assurance; pledge; warranty
+w:補償|ほしょう	reparation
+w:補充|ほじゅう	supplementation; supplement; replacement; refilling
+w:補足|ほそく	complement
+w:修正|しゅうせい	amendment; modification; alteration; retouching; update
+w:訂正|ていせい	revision; amendment
+w:追加|ついか	supplement; appending; appendix
+w:変換|へんかん	change; transformation
+w:転送|てんそう	transfer; redirection; transmission
+w:返信|へんしん	answer
+w:送付|そうふ	forwarding; remitting
+w:受領|じゅりょう	acceptance
+w:提示|ていじ	exhibit; suggest; citation
+w:提供|ていきょう	tender; supplying; making available; donating; sponsoring
+w:支援|しえん	backing; aid
+w:援助|えんじょ	support
+w:貢献|こうけん	services
+w:協議|きょうぎ	consultation; negotiation
+w:合意|ごうい	mutual understanding; accord; consensus
+w:承認|しょうにん	recognition; acknowledgement; acknowledgment; consent; agreement
+w:承知|しょうち	knowledge; awareness; acceptance; assent; admitting
+w:拒否|きょひ	rejection; denial; veto
+w:拒絶|きょぜつ	refusal
+w:反発|はんぱつ	rebellion; revolt; resistance; backlash; refusal
+w:対応|たいおう	correspondence; equivalence; suitability; coordination; matching
+w:対処|たいしょ	dealing with; coping with
+w:処理|しょり	dealing with; treatment; disposition
+w:運営|うんえい	administration
+w:運用|うんよう	making use of; practical use; effective management; operation; handling
+w:維持|いじ	preservation; improvement
+w:継承|けいしょう	accession; share-alike
+w:促進|そくしん	acceleration; facilitation; spurring on
+w:推進|すいしん	propulsion; drive; furtherance; implementation
+w:展開|てんかい	evolution; progression; unfolding; twist; spreading out
+w:発揮|はっき	show; exhibition; demonstration; display; manifestation
+w:克服|こくふく	conquest; bringing under control; subjugation; victory over
+w:妥協|だきょう	giving in
+w:譲歩|じょうほ	conciliation; compromise
+w:遂行|すいこう	execution
+w:中断|ちゅうだん	suspension; break
+w:再開|さいかい	reopening; restarting
+w:延長|えんちょう	elongation; prolongation; lengthening; Enchō era
+w:短縮|たんしゅく	contraction; reduction; curtailment; abbreviation
+w:集中|しゅうちゅう	focusing; convergence; centralization; integration; gathering together
+w:分散|ぶんさん	breakup; scattering; decentralization; decentralisation; distribution
+w:省略|しょうりゃく	abridgment; abridgement
+w:強調|きょうちょう	highlight; stress; stressed point
+w:要約|ようやく	digest
+w:説明会|せつめいかい	briefing; explanatory meeting
+w:あくどい|あくどい	gaudy; showy; garish; loud; vicious
+w:あっけない|あっけない	unsatisfying; disappointing; abrupt; not enough; too quick
+w:あどけない|あどけない	cherubic
+w:慌ただしい|あわただしい	confused; flurried
+w:潔い|いさぎよい	sportsmanlike; gracious; gallant; resolute; brave
+w:著しい|いちじるしい	considerable
+w:いやらしい|いやらしい	disagreeable; lewd; lascivious; obscene; filthy
+w:うっとうしい|うっとうしい	depressing; irritating; troublesome
+w:疑わしい|うたがわしい	questionable; uncertain; disputable
+w:おびただしい|おびただしい	large number; innumerable; great many; immense; vast
+w:思いがけない|おもいがけない	unexpected; contrary to expectations; by chance; casual
+w:重苦しい|おもくるしい	gloomy; stifling; strained
+w:賢明|けんめい	well-advised; intelligent; sagacious; prudent
+w:くすぐったい|くすぐったい	embarrassing
+w:煙たい|けむたい	awkward; ill at ease
+w:心強い|こころづよい	heartening
+w:快い|こころよい	comfortable; refreshing
+w:好ましい|このましい	nice; likeable
+w:騒々しい|そうぞうしい	loud; clamorous; raucous; turbulent; unsettled
+w:そっけない|そっけない	short; blunt
+w:たくましい|たくましい	burly; sturdy; indomitable; indefatigable; strong-willed
+w:だらしない|だらしない	untidy; undisciplined; careless; loose; slack
+w:手厚い|てあつい	kind; cordial; courteous; respectful
+w:手ごろ|てごろ	convenient; suitable; moderate
+w:とんでもない|とんでもない	unthinkable; absurd; preposterous; terrible; absolutely not!
+w:情け深い|なさけぶかい	tender-hearted; charitable; good-hearted
+w:名高い|なだかい	noted; renowned; well-known
+w:悩ましい|なやましい	seductive; carnal; enchanting; thorny; hard
+w:望ましい|のぞましい	hoped for; preferable; advisable
+w:はかない|はかない	transient; momentary; ephemeral; fickle; vain
+w:甚だしい|はなはだしい	terrible; intense; severe; serious; tremendous
+w:華々しい|はなばなしい	glorious; magnificent; spectacular
+w:平たい|ひらたい	even; level; simple
+w:相応しい|ふさわしい	adequate; fitting; worthy
+w:真新しい|まあたらしい	brand new
+w:紛らわしい|まぎらわしい	easily mixed up; easily mistaken; confusingly similar; equivocal; ambiguous
+w:見苦しい|みぐるしい	ugly; unseemly; indecent; deplorable; disgraceful
+w:みすぼらしい|みすぼらしい	seedy
+w:目覚ましい|めざましい	striking; brilliant; splendid; spectacular; wonderful
+w:面倒臭い|めんどうくさい	tiresome; bother to do
+w:用心深い|ようじんぶかい	cautious; watchful; vigilant; prudent
+w:喜ばしい|よろこばしい	delightful; joyous; desirable; welcome
+w:若々しい|わかわかしい	young; young-looking
+w:煩わしい|わずらわしい	complicated
+w:曖昧さ|あいまいさ	ambiguity
+w:厳か|おごそか	austere; grave; majestic; dignified; stately
+w:おおげさ|おおげさ	grandiose
+w:穏便|おんびん	gentle; peaceable; amicable; quiet; simply
+w:過剰|かじょう	excess; surplus; superabundance; overabundance
+w:過大|かだい	too much; unreasonable
+w:画期的|かっきてき	ground-breaking; revolutionary; unprecedented; epoch-making
+w:活発化|かっぱつか	increase in activity; activation
+w:寛容|かんよう	tolerance; open-mindedness; forbearance; generosity; magnanimity
+w:簡潔|かんけつ	brief; succinct; compact
+w:頑丈|がんじょう	firm; stout; burly; strong
+w:気軽|きがる	buoyant; lighthearted; sprightly; ease
+w:気の毒|きのどく	poor; miserable; wretched; unpardonable; regrettable
+w:窮屈|きゅうくつ	narrow; tight; formal; stiff; strict
+w:極端|きょくたん	extremity
+w:軽率|けいそつ	rash; thoughtless; imprudent
+w:懸命|けんめい	strenuous; fervent; assiduous; with utmost effort
+w:厳重|げんじゅう	severe; stringent; rigorous; rigid; firm
+w:健全|けんぜん	wholesome
+w:高度|こうど	altitude; height; elevation; high-degree; high-grade
+w:好調|こうちょう	favourable; favorable; promising; satisfactory
+w:公平|こうへい	fairness; impartiality; justice; objectivity
+w:合理的|ごうりてき	logical
+w:ささやか|ささやか	meagre; meager
+w:爽やか|さわやか	invigorating; clear; fluent; eloquent
+w:残酷|ざんこく	brutal; ruthless; merciless; inhuman
+w:質素|しっそ	plain; modest; reserved
+w:地道|じみち	sober; straightforward
+w:柔軟|じゅうなん	lithe; soft; pliable
+w:順調|じゅんちょう	favourable; favorable; doing well; OK; all right
+w:深刻|しんこく	severe; acute
+w:迅速|じんそく	fast; rapid; swift; streamlined; expedited
+w:健やか|すこやか	vigorous; sound
+w:速やか|すみやか	quick; rapid; swift
+w:切実|せつじつ	sincere; acute; keen; fervent; urgent
+w:善良|ぜんりょう	goodness; excellence; virtue
+w:率直|そっちょく	straightforward; openhearted; direct; outspoken
+w:粗末|そまつ	rough; plain; shabby
+w:怠惰|たいだ	indolent; slothful
+w:多彩|たさい	variegated; varicoloured; varicolored; multi-coloured; multi-colored
+w:妥当性|だとうせい	verification; propriety
+w:単調|たんちょう	monotony; monotone; dullness; monotonic
+w:淡々|たんたん	uninterested; unconcerned; indifferent; dispassionate; detached
+w:着実|ちゃくじつ	solid; reliable; trustworthy
+w:重宝|ちょうほう	convenient; helpful; finding useful; coming in handy; using often
+w:痛切|つうせつ	heartfelt
+w:手軽|てがる	simple; informal; offhand; cheap
+w:的確|てきかく	appropriate; exactly the right
+w:なだらか|なだらか	gently sloping; easy; smooth
+w:滑らか|なめらか	glassy; velvety; soft; fluent; fluid
+w:のどか|のどか	calm; quiet
+w:華やか|はなやか	showy; florid; gay
+w:半端|はんぱ	remnant; fragment; incomplete set; incompleteness; fraction
+w:悲惨|ひさん	disastrous; wretched; pitiful; woeful
+w:密接|みっせつ	intimate; near
+w:不可欠|ふかけつ	essential
+w:不規則|ふきそく	irregularity; unsteadiness; disorderly
+w:不吉|ふきつ	sinister; inauspicious
+w:不審|ふしん	incomplete understanding; doubt; question; distrust; suspicion
+w:不調|ふちょう	bad condition; not to work out; disagreement; break-off; disorder
+w:不当|ふとう	injustice; impropriety; unreasonableness; undeserved; invalid
+w:不利|ふり	disadvantage; handicap; unfavorable position
+w:不良|ふりょう	poor; inferior; hoodlum; hooligan
+w:平凡|へいぼん	commonplace; mediocre; unremarkable; undistinguished; uneventful
+w:膨大|ぼうだい	vast; colossal; extensive; large; swelling
+w:本格的|ほんかくてき	genuine; regular; normal; typical; standard
+w:真っ当|まっとう	respectable; honest; entirely; completely; wholly
+w:無邪気|むじゃき	simple-minded
+w:無口|むくち	reticent; silent; untalkative
+w:明白|めいはく	plain; evident; apparent; explicit; overt
+w:有望|ゆうぼう	good prospects; full of hope
+w:有利|ゆうり	favourable; better; stronger; profitable; lucrative
+w:有力|ゆうりょく	prominent; strong; likely; plausible; potent
+w:愉快|ゆかい	enjoyable; joyful; cheerful; amusing; happy
+w:緩やか|ゆるやか	loose; slack
+w:陽気|ようき	jovial; lively; weather; season
+w:利口|りこう	intelligent; wise; bright; sharp; sensible
+w:冷淡|れいたん	cool; apathetic; half-hearted; cold-hearted; heartless
+w:露骨|ろこつ	unconcealed; undisguised; plain; frank; broad
+w:あくまで|あくまで	to the bitter end; to the last; stubbornly; persistently; consistently
+w:あらかじめ|あらかじめ	previously
+w:あらゆる|あらゆる	all
+w:案の定|あんのじょう	just as one thought; as usual; sure enough
+w:いかにも|いかにも	really; just; very; extremely; totally
+w:いずれにしても|いずれにしても	anyhow; at all events; anyway
+w:一挙に|いっきょに	with a single swoop
+w:一気に|いっきに	in one gulp; in one breath; without stopping; without pausing; without resting
+w:一斉に|いっせいに	all at once; in unison
+w:一向に|いっこうに	completely; absolutely; totally; at all; a bit
+w:一旦|いったん	for a short time; briefly; temporarily
+w:未だ|いまだ	as yet; only
+w:おおむね|おおむね	in general; roughly; largely; mainly; on the whole
+w:おのずから|おのずから	in due course; of its own accord
+w:概して|がいして	as a rule
+w:かつて|かつて	before; ever; former; ex-; never yet
+w:仮に|かりに	even if; granting that; for argument's sake; provisionally; for the time being
+w:極めて|きわめて	decisively
+w:くれぐれも|くれぐれも	earnestly; repeatedly; over and over; again and again
+w:現に|げんに	really
+w:ことごとく|ことごとく	altogether
+w:今後とも|こんごとも	from now on
+w:さほど|さほど	so; particularly; very; that much
+w:さぞ|さぞ	certainly; no doubt; indeed
+w:更なる|さらなる	even more; still more
+w:しきりに|しきりに	repeatedly; often; incessantly; constantly; strongly
+w:次第に|しだいに	in sequence; in order; in turn
+w:始終|しじゅう	continuously; from beginning to end; from first to last
+w:実に|じつに	indeed; absolutely; actually; very; quite
+w:終始|しゅうし	beginning and end
+w:すでに|すでに	too late
+w:ずばり|ずばり	decisively; decidedly; boldly; once and for all; unreservedly
+w:総じて|そうじて	in general; as a whole; all in all; altogether; summing it up
+w:即座に|そくざに	right away
+w:多少|たしょう	some; slightly; to some degree; to some extent; amount
+w:たちどころに|たちどころに	there and then
+w:到底|とうてい	possibly; by any means; utterly; absolutely
+w:当分|とうぶん	for the present; for a while; for some time
+w:とかく|とかく	various things; this and that; being apt to; being prone to; tending to
+w:とっくに|とっくに	a long time ago
+w:とりわけ|とりわけ	inter alia; among others
+w:なおさら|なおさら	still more; even more; still less; even less
+w:なにしろ|なにしろ	at any rate; anyhow; in any case; because; as you know
+w:軒並み|のきなみ	row of houses; every house; each house; every door
+w:はなはだ|はなはだ	greatly; exceedingly
+w:ひたすら|ひたすら	intently; devotedly; solely; with all one's heart
+w:ひとまず|ひとまず	for the present; after a fashion
+w:ひょっとすると|ひょっとすると	perhaps
+w:本来|ほんらい	primarily; essentially; intrinsically; naturally; in itself
+w:まさに|まさに	surely; certainly; just; right then; just then
+w:まして|まして	to say nothing of; not to mention; still less
+w:まるで|まるで	quite; entirely; completely; at all; as though
+w:無論|むろん	certainly; naturally
+w:めったに|めったに	seldom
+w:もはや|もはや	now; not any more
+w:やけに|やけに	frightfully; desperately; violently; unduly; extremely
+w:うんざり|うんざり	tedious; boring; being fed up with
+w:がっしり|がっしり	firmly; solidly; sturdily; strongly; toughly
+w:がらがら|がらがら	with a clatter; with a rattle; bare; uninhabited; vacant
+w:きっぱり|きっぱり	plainly; distinctly; decisively; definitely; resolutely
+w:ぎくっと|ぎくっと	start; fright; alarm; creaking; cracking
+w:くよくよ|くよくよ	to fret; to brood; to mope; to worry; worriedly
+w:ぐったり|ぐったり	limply; wearily; listlessly; languidly; exhaustedly
+w:こっそり|こっそり	stealthily; in secret
+w:ごちゃごちゃ|ごちゃごちゃ	confused; chaotic; disorderly; mixed-up; jumbled up
+w:ざっと|ざっと	approximately; round about; more or less; cursorily; quickly
+w:しっとり|しっとり	calm; graceful; gentle; soft; quiet
+w:じめじめ|じめじめ	wet; clammy; muggy; soggy; gloomy
+w:しんみり|しんみり	softly; seriously; intimately; heart-to-heart; solemnly
+w:すらすら|すらすら	easily; readily
+w:ずらり|ずらり	in a line
+w:せかせか|せかせか	restlessly; hurriedly; agitatedly; fidgeting
+w:そわそわ|そわそわ	restlessly; nervously; uneasily; in a fidget
+w:たっぷり|たっぷり	full; in plenty; ample
+w:だぶだぶ|だぶだぶ	flabby; saggy
+w:ちやほや|ちやほや	to pamper; to make a fuss of; to spoil; to fawn over
+w:てきぱき|てきぱき	quickly; promptly
+w:どっさり|どっさり	a lot; plenty; oodles; with a thud
+w:にやにや|にやにや	smirking
+w:ねばねば|ねばねば	gluey; gummy; glutinous; viscous; gooey
+w:はらはら|はらはら	to feel anxious; to feel nervous; to be kept in suspense; to feel excited; to feel thrilled
+w:ばったり|ばったり	with a clash; with a thud; with a bang; with a flop; plump
+w:ひそひそ|ひそひそ	in a whisper; in a low voice; in undertones
+w:びくびく|びくびく	being afraid of; being fearful; being timid; being nervous; trembling
+w:ぴんと|ぴんと	tensely; tautly; erectly
+w:ぶかぶか|ぶかぶか	too large; baggy; loose-fitting; bulging; warping
+w:へとへと|へとへと	completely exhausted; knackered
+w:ぼろぼろ|ぼろぼろ	worn-out; ragged; battered; scruffy; crumbling
+w:まごまご|まごまご	flustered
+w:むっと|むっと	to be sullen; to be offended; to be huffy; to be petulant; to be indignant
+w:めちゃくちゃ|めちゃくちゃ	absurd; unreasonable; nonsensical; preposterous; incoherent
+w:もやもや|もやもや	hazy; misty; foggy; murky; fuzzy
+w:わいわい|わいわい	clamorously; boisterously; incessantly; going on and on; making a fuss
+w:それにしても|それにしても	at any rate; all things considered; be that as it may
+w:それはそうと|それはそうと	by the way; incidentally; well; to change the subject
+w:とはいえ|とはいえ	though; although; be that as it may; nonetheless
+w:ともかく|ともかく	anyhow; somehow or other; generally speaking; in any case; be that as it may
+w:いわば|いわば	so to call it; as it were
+w:なお書き|なおがき	proviso; explanatory note
+w:しかしながら|しかしながら	nevertheless
+w:ゆえに|ゆえに	consequently
+w:よって|よって	accordingly; for that reason
+w:加えて|くわえて	additionally; in addition; moreover; at the same time
+w:従来|じゅうらい	so far; traditional; usual; existing
+w:以降|いこう	on and after; as from; hereafter; thereafter; since
+w:以来|いらい	henceforth
+w:前述|ぜんじゅつ	above-mentioned
+w:後述|こうじゅつ	mentioning later; discussing below
+w:上記|じょうき	above-mentioned; above-named; above
+w:次第|しだい	immediately after; upon
+w:際に|さいに	in case of; at that time; at this time
+w:程度問題|ていどもんだい	question of degree
+w:気が利く|きがきく	to be sensible; to be smart; to be tasteful; to be thoughtful; to be tactful
+w:気が済む|きがすむ	to find peace of mind; to feel good
+w:気が向く|きがむく	to feel like; to feel inclined to do
+w:気が散る|きがちる	to get distracted; to jump off the track
+w:気が重い|きがおもい	depressed; bummed out; down; heavy-spirited; feeling reluctant
+w:気が短い|きがみじかい	quick-tempered; having little patience
+w:気を配る|きをくばる	to pay attention; to be watchful
+w:気に障る|きにさわる	to hurt one's feelings; to rub someone the wrong way
+w:気になる|きになる	to weigh on one's mind; to bother one; to worry about; to be concerned about; to care about
+w:気に食わない|きにくわない	unable to stomach; sticking in one's throat; displeased with
+w:手が空く|てがあく	to be available
+w:手が離せない|てがはなせない	tied up; busy
+w:手を抜く|てをぬく	to be shoddy
+w:手を貸す|てをかす	to help
+w:手に入れる|てにいれる	to procure
+w:手に負えない|てにおえない	too much for one to handle; beyond one's capacity; unmanageable; uncontrollable; incorrigible
+w:目が回る|めがまわる	to feel faint; to feel giddy
+w:目に付く|めにつく	to be noticeable; to notice
+w:目を通す|めをとおす	to scan
+w:目をつぶる|めをつぶる	to shut one's eyes; to ignore; to pretend not to know
+w:目が高い|めがたかい	having an expert eye; having a discerning eye
+w:耳が痛い|みみがいたい	being painfully-true; making one's ears burn; striking home; having an earache; feeling pain in one's ear
+w:耳にする|みみにする	to hear by chance; to hear by accident; to catch
+w:口が軽い|くちがかるい	having a loose tongue; being talkative; speaking without thinking; being unable to keep a secret
+w:口が堅い|くちがかたい	tight-lipped; able to keep a secret
+w:口を出す|くちをだす	to interrupt; to meddle; to intrude; to poke one's nose into
+w:顔が広い|かおがひろい	well connected; well known
+w:顔を出す|かおをだす	to turn up; to make an appearance; to put in an appearance; to drop by
+w:頭が固い|あたまがかたい	thickheaded; obstinate
+w:頭に来る|あたまにくる	to be highly offended; to get pissed off; to get angry; to lose one's cool
+w:腹が立つ|はらがたつ	to get angry; to take offense; to take offence; to be furious
+w:足を運ぶ|あしをはこぶ	to come; to turn out; to show up; to make your way to
+w:足を引っ張る|あしをひっぱる	to stand in the way of; to sabotage
+w:骨を折る|ほねをおる	to break one's bone
+w:胸を張る|むねをはる	to throw out one's chest; to be puffed up with pride
+w:肩を持つ|かたをもつ	to side with; to support
+w:首を傾げる|くびをかしげる	to tilt one's head to the side
+w:鼻が高い|はながたかい	proud; having a prominent nose
+w:息が合う|いきがあう	to together smoothly
+w:歯が立たない|はがたたない	unable to compete with; not able to make a dent in; not able to get a solid hit in; hard to chew
+w:アピール|アピール	plea; request; attractiveness; allure
+w:アプローチ|アプローチ	approach shot
+w:アレンジ|アレンジ	organization; adaptation
+w:インパクト|インパクト	impression; effect; influence
+w:エピソード|エピソード	vignette
+w:オーバー|オーバー	overcoat; exceeding; going over; going beyond
+w:キャリア|キャリア	carrier
+w:クレーム|クレーム	claim; objection
+w:コンセプト|コンセプト	general idea; notion; intention; aim; design
+w:シェア|シェア	market share
+w:スタイル|スタイル	figure; build; physique; shape
+w:ストーリー|ストーリー	tale; legend; plot; storyline
+w:チャレンジ|チャレンジ	taking on; attempt; try; tackling; challenging
+w:デメリット|デメリット	drawback
+w:ニーズ|ニーズ	demands; requests
+w:パターン|パターン	behavioural pattern; behavioral pattern; predictability; force of habit
+w:ピーク|ピーク	peek
+w:フォロー|フォロー	follow; following
+w:プラン|プラン	scheme; package; deal; offer
+w:マニュアル|マニュアル	operations manual; basic rules; standards
+w:メリット|メリット	benefit
+w:リラックス|リラックス	relax
+w:ルート|ルート	path; channel
+w:価値観|かちかん	values; value system
+w:理念|りねん	ideal; foundational principle; idea; conception; doctrine
+w:本質|ほんしつ	true nature; substance; reality
+w:実態|じったい	true state; actual condition; reality
+w:実情|じつじょう	real condition; actual circumstances; actual state of affairs
+w:実感|じっかん	real feeling; to actually feel; to have a real feeling; to experience personally
+w:要因|よういん	main cause; primary factor
+w:要素|ようそ	component; item; member
+w:動機|どうき	incentive; motif
+w:契機|けいき	chance; cause
+w:経緯|けいい	particulars; whole story; sequence of events; chronology; circumstances
+w:背景|はいけい	scenery; backdrop; setting; circumstances; context
+w:過程|かてい	course; mechanism
+w:段階|だんかい	grade; level; class; phase; steps
+w:局面|きょくめん	state of the game; aspect of an affair
+w:一面|いちめん	one face; one surface; the whole surface
+w:全貌|ぜんぼう	whole story; full picture; full particulars
+w:規範|きはん	model; pattern; criterion; example
+w:秩序|ちつじょ	regularity; system; method
+w:形式|けいしき	formality; method; system; style
+w:様式|ようしき	form; pattern
+w:体制|たいせい	order; set-up; organization; organisation
+w:構造|こうぞう	construction; makeup; framework; organization; pattern
+w:組織|そしき	organisation; formation; structure; construction; setup
+w:機構|きこう	organisation
+w:主体|しゅたい	main constituent; core; nucleus; protagonist
+w:対象|たいしょう	subject
+w:弊害|へいがい	harmful influence; evil practice; abuse; malady
+w:得失|とくしつ	advantages and disadvantages; plus and minuses
+w:長短|ちょうたん	length; advantages and disadvantages; pluses and minuses; strong and weak points
+w:是正|ぜせい	revision; redressing; rectifying
+w:典型|てんけい	type; pattern; epitome; exemplar; archetype
+w:模範|もはん	exemplar; pattern
+w:手本|てほん	copybook; pattern
+w:見本|みほん	specimen; pattern; model; example
+w:試み|こころみ	experiment; endeavour; effort; venture; initiative
+w:営み|いとなみ	action; performance; execution; occupation; business
+w:恵み|めぐみ	grace
+w:文化財|ぶんかざい	cultural assets; cultural property
+w:芸能|げいのう	public entertainment; accomplishments; attainments
+w:芸能人|げいのうじん	performer
+w:作曲|さっきょく	composition; setting
+w:作詞|さくし	song lyrics
+w:上演|じょうえん	performance; presentation
+w:上映|じょうえい	showing; to screen a movie
+w:観賞|かんしょう	admiration; appreciation; enjoyment
+w:批評|ひひょう	commentary
+w:傑作|けっさく	best work; amusing blunder; funny mistake; boner
+w:続編|ぞくへん	continuation
+w:連載|れんさい	serialisation; serial story
+w:随筆|ずいひつ	essays; miscellaneous writings; literary jottings
+w:小説家|しょうせつか	fiction writer
+w:登場人物|とうじょうじんぶつ	dramatis personae
+w:筋|すじ	muscle; tendon; sinew; vein; artery
+w:場面転換|ばめんてんかん	scene change; cutaway; cut
+w:陶器|とうき	porcelain; china; chinaware; earthenware; ceramics
+w:彫刻|ちょうこく	carving; engraving
+w:工芸|こうげい	industrial arts
+w:書籍|しょせき	book; publication
+w:娯楽|ごらく	pleasure
+w:余暇|よか	leisure; spare time
+w:行楽|こうらく	pleasure trip; going on a picnic
+w:行楽地|こうらくち	tourist resort
+w:動物愛護|どうぶつあいご	animal rights; animal welfare
+w:手芸|しゅげい	handicrafts
+w:勝敗|しょうはい	issue; outcome
+w:交通機関|こうつうきかん	transportation; transport; transportation facilities; transportation system; transit system
+w:公共交通|こうきょうこうつう	public transportation
+w:運行|うんこう	operation; motion; revolution; movement
+w:運休|うんきゅう	suspension; stoppage
+w:遅延|ちえん	latency
+w:満員|まんいん	full house; sold out; standing room only; crowded
+w:空席|くうせき	empty seat; unoccupied seat; vacancy; vacant post
+w:優先席|ゆうせんせき	courtesy seat
+w:車内|しゃない	inside a car
+w:車両|しゃりょう	rolling stock; railroad cars; wheeled vehicles
+w:線路|せんろ	railway line; railroad; railway; track; line
+w:踏切|ふみきり	railway crossing; train crossing; level crossing; starting line; scratch
+w:停留所|ていりゅうじょ	stop; station; stopping place
+w:終点|しゅうてん	terminus
+w:経由|けいゆ	going through; going via; going by way of
+w:直行|ちょっこう	through; non-stop; direct; going straight to
+w:乗車|じょうしゃ	getting into
+w:下車|げしゃ	alighting; getting out
+w:運転士|うんてんし	driver; motorman; mate; officer
+w:通行|つうこう	passage; common usage
+w:通行止め|つうこうどめ	closure; suspension of traffic; closed to traffic; no through road
+w:歩行者|ほこうしゃ	walker
+w:自転車置き場|じてんしゃおきば	place for storing bicycles
+w:高速道路|こうそくどうろ	highway; freeway; motorway
+w:交差|こうさ	crossing over
+w:信号待ち|しんごうまち	waiting for a traffic light
+w:旅程|りょてい	travel plans; distance; journey
+w:宿泊先|しゅくはくさき	lodging host; lodging place
+w:名物|めいぶつ	special product; speciality; specialty
+w:土産物|みやげもの	souvenir
+w:一泊|いっぱく	stopping one night
+w:添乗員|てんじょういん	tour guide
+w:住居|じゅうきょ	house; address
+w:住宅地|じゅうたくち	housing district; residential district
+w:団地|だんち	multi-unit apartments; apartment complex
+w:一軒家|いっけんや	detached house; single house; single building; isolated house; house in isolated location
+w:賃貸|ちんたい	lease; rent; hire
+w:物件|ぶっけん	article; thing; object
+w:敷金|しききん	caution money
+w:礼金|れいきん	money; reward money; fee; recompense; remuneration
+w:契約書|けいやくしょ	contract; agreement
+w:入居|にゅうきょ	moving into
+w:転居|てんきょ	moving; changing residence
+w:近隣|きんりん	neighbourhood; neighborhood; vicinity
+w:町内会|ちょうないかい	neighbourhood association
+w:公共施設|こうきょうしせつ	public facilities; utilities
+w:施設|しせつ	institution; establishment; home
+w:高層|こうそう	multistory; multistoried; tall; high; upper
+w:改装|かいそう	remodelling; remodeling; reorganization; reorganisation
+w:解体|かいたい	taking down; dismantling; disassembly; taking apart; dissolution
+w:街並み|まちなみ	townscape; street; stores and houses on street
+w:繁華街|はんかがい	business district; shopping district; bustling street; shopping centre; shopping center
+w:下町|したまち	low-lying part of a city; Shitamachi
+w:田園|でんえん	the country; rural districts; cultivated land; fields
+w:農村|のうそん	agricultural community; farm village; rural
+w:怠る|おこたる	to shirk; to be off one's guard
+w:補う|おぎなう	to compensate for; to cover; to fill
+w:抱く|いだく	to hold in one's arms; to hug; to have; to hold; to harbour
+w:営む|いとなむ	to operate; to conduct; to practice; to carry out; to perform
+w:携わる|たずさわる	to engage in; to participate in; to take part in
+w:損なう|そこなう	to hurt; to injure; to spoil; to mar; to fail to ...
+w:賄う|まかなう	to supply; to pay; to finance; to maintain; to give board
+w:養う|やしなう	to maintain; to provide for; to bring up; to raise; to rear
+w:備わる|そなわる	to be furnished with; to be provided with; to be possessed of; to be gifted with
+w:蓄積|ちくせき	accumulate; store
+w:潤う|うるおう	to be damp; to get wet; to be watered; to profit by; to receive benefits
+w:潤す|うるおす	to wet; to profit; to benefit
+w:励む|はげむ	to endeavour; to endeavor; to make an effort; to be zealous
+w:挑む|いどむ	to challenge to; to throw down the gauntlet; to contend for; to tackle; to attempt
+w:臨む|のぞむ	to look out on; to overlook; to front onto; to meet; to be confronted by
+w:試みる|こころみる	to have a go
+w:省く|はぶく	to leave out; to exclude; to eliminate; to curtail; to save
+w:除く|のぞく	to eliminate; to eradicate; to except
+w:略す|りゃくす	to omit; to take; to capture
+w:異なる|ことなる	to vary; to disagree
+w:劣化|れっか	degradation; drop in quality; becoming unattractive
+w:及ぶ|およぶ	to amount to; to befall; to happen to; to extend; to go on
+w:及ぼす|およぼす	to exercise; to do; to bring about; to extend; to have an effect
+w:至急|しきゅう	pressing; immediate; prompt; express; urgently
+w:生かす|いかす	to put to good use; to leverage; to capitalise on; to let live
+w:活かす|いかす	to make use of; to leverage; to capitalise on; to let live; to keep alive
+w:基づく|もとづく	to be grounded on; to be due to; to originate from
+w:伴う|ともなう	to go hand in hand with; to be consequent upon; to be accompanied by; to bring with; to take with
+w:応じる|おうじる	to respond; to satisfy; to comply with; to apply for
+w:命ずる|めいずる	to command
+w:報じる|ほうじる	to inform
+w:論じる|ろんじる	to talk about; to deal with; to dispute
+w:生ずる|しょうずる	to produce; to yield; to cause; to result from; to be generated
+w:重んじる|おもんじる	to honor; to honour; to esteem; to prize
+w:軽んじる|かろんじる	to look down on
+w:甘やかす|あまやかす	to pamper
+w:冷やかす|ひやかす	to banter; to make fun of; to jeer at; to cool; to refrigerate
+w:ごまかす|ごまかす	to falsify; to misrepresent; to swindle; to tamper; to juggle
+w:仕上がる|しあがる	to be completed; to be done
+w:片寄る|かたよる	to lean; to incline; to be unbalanced; to be unduly weighted towards; to be concentrated on
+w:偏る|かたよる	to lean; to incline; to be unbalanced; to be unduly weighted towards; to be concentrated on
+w:傷む|いたむ	to hurt; to ache; to feel a pain; to be injured; to be spoiled
+w:傷つける|きずつける	to wound; to hurt someone's feelings
+w:慰め|なぐさめ	diversion
+w:悟る|さとる	to perceive; to sense; to discern; to understand; to comprehend
+w:察する|さっする	to presume; to judge; to sympathize with; to sympathise with
+w:察し|さっし	consideration; guess; conjecture; judgment; judgement
+w:見なす|みなす	to consider as; to regard; to deem; to equate
+w:ためになる|ためになる	to be of benefit
+w:求人広告|きゅうじんこうこく	help wanted advertisements
+w:合図|あいず	cue
+w:相づち|あいづち	aizuchi; back-channeling
+w:悪循環|あくじゅんかん	vicious cycle
+w:意地|いじ	obstinacy; willpower; disposition; nature
+w:異動|いどう	change; reshuffle
+w:内訳|うちわけ	itemization; the items; classification
+w:裏付け|うらづけ	proof; evidence; corroboration; substantiation; guarantee
+w:縁起|えんぎ	sign of luck; origin; history; causation
+w:大筋|おおすじ	summary; basic points
+w:恩恵|おんけい	grace; favor; favour
+w:架空|かくう	fanciful; fabricated; aerial; overhead
+w:過失|かしつ	accident; blunder; fault; defect
+w:片言|かたこと	prattle; broken language; halting language; baby talk; imperfect speech
+w:加減|かげん	extent; amount; balance; state; condition
+w:気配り|きくばり	attention; consideration; solicitude
+w:規格|きかく	norm
+w:気兼ね|きがね	constraint; reserve; feeling hesitant
+w:機嫌|きげん	humour; humor; spirits; safety; health
+w:貴重品|きちょうひん	valuable article
+w:境界|きょうかい	border; limit; bounds; frontier
+w:業者|ぎょうしゃ	dealer; businessman; vendor; supplier; manufacturer
+w:工夫|くふう	devising; contriving; figuring out; coming up with; working out
+w:苦労|くろう	difficulty; labour; labor; toil; pains
+w:経費|けいひ	expenditure; outgoings; outlays; costs
+w:形勢|けいせい	condition; prospects
+w:欠陥|けっかん	fault; deformity; deficiency; shortage; gap
+w:見学|けんがく	inspection; study by observation; field trip; review
+w:限定|げんてい	limit; restriction
+w:効能|こうのう	virtue; benefit
+w:誤差|ごさ	measurement error; calculation error
+w:心得|こころえ	understanding; rules; regulations; guideline; directions
+w:心掛け|こころがけ	way of thinking; attention; care; prudence; intention
+w:根本|こんぽん	source; origin; basis; essence
+w:差し支え|さしつかえ	impediment
+w:雑談|ざつだん	chatting; idle talk
+w:仕草|しぐさ	movement; action; behaviour; bearing; mannerism
+w:実物|じつぶつ	real thing; original; actual
+w:始末|しまつ	dealing with; settlement; cleaning up; disposal; course of events
+w:弱点|じゃくてん	weak point; shortcoming; defect; flaw; sore spot
+w:順位|じゅんい	rank; position; precedence
+w:障害|しょうがい	impediment; hindrance; difficulty; barrier; handicap
+w:真相|しんそう	truth; real situation
+w:寸前|すんぜん	on the brink of; just in front of; just ahead of
+w:制限|せいげん	restraint; limitation
+w:相違|そうい	variation
+w:措置|そち	action
+w:妥協案|だきょうあん	compromise plan
+w:近道|ちかみち	short way
+w:中継|ちゅうけい	hook-up; relay broadcasting
+w:手順|てじゅん	process; sequence; protocol; instruction
+w:手間|てま	time; labour; labor
+w:手元|てもと	on hand; nearby; close at hand; way of moving one's arms; skill
+w:当番|とうばん	person on duty
+w:土台|どだい	basis; from the beginning; from the outset; by nature
+w:内緒|ないしょ	secrecy; confidentiality; privacy; one's circumstances
+w:名残|なごり	vestiges; relics
+w:日当たり|ひあたり	exposure to the sun; sunny place; per day
+w:人手|ひとで	starfish; sea star; asteroid; northern Pacific seastar
+w:人目|ひとめ	notice; public eye
+w:評判|ひょうばん	fame; popularity; rumour; talk
+w:不備|ふび	imperfection; inadequacy; lack; Yours in haste
+w:返却|へんきゃく	return of something; repayment
+w:本番|ほんばん	performance; take; game; season; crucial moment
+w:真心|まごころ	devotion
+w:見栄|みえ	airs; pretensions; ostentation; display; appearance
+w:身分|みぶん	standing; position; rank; identity; birth
+w:名義|めいぎ	moral duty
+w:目安箱|めやすばこ	comment box
+w:役目柄|やくめがら	by virtue of one's office; in the nature of one's duties
+w:油断|ゆだん	negligence; inattention; unpreparedness
+w:要領|ようりょう	point; gist; essentials; tenets; outline
+w:余裕|よゆう	surplus; margin; leeway; room; space
+w:利益率|りえきりつ	profit ratio
+w:両立|りょうりつ	compatibility; coexistence; standing together
+w:礼儀作法|れいぎさほう	courtesy
+w:話題作|わだいさく	much-discussed work
+w:割り込み|わりこみ	queue jumping; breaking into a line; muscling in on; wedging oneself in; interruption
+j:貿	trade

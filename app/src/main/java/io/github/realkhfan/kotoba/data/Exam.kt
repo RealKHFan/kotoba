@@ -146,7 +146,8 @@ object Exam {
         sentence.substring(0, at) + "⟦" + replacement + "⟧" + sentence.substring(at + length)
 
     private fun kanjiReading(w: Word, library: Library, contexts: List<Example>, random: Random): ExamQuestion? {
-        val others = library.words.filter { it.written == w.written }.map { it.reading }.toSet()
+        // Another reading the word list has for the same word would be right too.
+        val others = library.readingsOf(w.written)
         val wrong = Readings.near(w.reading, others, random)
         if (wrong.size < 3) return null
         val ctx = contextFor(w, contexts, random)
@@ -155,14 +156,14 @@ object Exam {
     }
 
     private fun spelling(w: Word, library: Library, contexts: List<Example>, level: Int, random: Random): ExamQuestion? {
-        val byChar = library.kanji.associateBy { it.char }
         // Another real spelling of the same reading would be right too, so those are never offered.
-        val sameReading = library.words.filter { it.reading == w.reading }.map { it.written }.toSet()
+        val sameReading = library.spellingsOf(w.reading)
         val candidates = mutableSetOf<String>()
         for ((i, c) in w.written.withIndex()) {
-            val k = byChar[c.toString()] ?: continue
-            val sounds = (k.on + k.kun.map { it.substringBefore('.') }).toSet()
-            val similar = library.kanji.filter { it.char != k.char && (it.on + it.kun.map { r -> r.substringBefore('.') }).any(sounds::contains) }
+            val k = library.kanjiOf(c.toString()) ?: continue
+            // Kanji of the exam's level or easier that share a sound: what a learner could really mix up.
+            val similar = library.soundsOf(k).flatMap { library.kanjiSounding(it) }.distinct()
+                .filter { it.char != k.char && it.level >= level }
             val fallback = library.kanji.filter { it.char != k.char && it.level >= level }
             for (other in similar.shuffled(random) + fallback.shuffled(random).take(6)) {
                 candidates += w.written.substring(0, i) + other.char + w.written.substring(i + 1)

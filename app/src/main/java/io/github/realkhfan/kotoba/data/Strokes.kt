@@ -14,18 +14,31 @@ typealias Stroke = List<Pt>
 object Strokes {
     const val GRID = 109f
 
-    /** Reads assets/strokes.txt (see tools/strokes.py). */
-    fun parse(text: String): Map<String, List<Stroke>> = text.lineSequence()
-        .filter { it.isNotBlank() && !it.startsWith("#") }
-        .associate { line ->
-            val (char, data) = line.split('\t', limit = 2)
-            char to data.split('|').map { stroke ->
-                stroke.split(' ').map { p ->
-                    val (x, y) = p.split(',')
-                    Pt(x.toInt() / 10f, y.toInt() / 10f)
-                }
-            }
+    /**
+     * Splits assets/strokes.txt (see tools/strokes.py) into one line of points per character. The points are only
+     * read by [parseOne] when a character is drawn, which keeps the 2.7 MB file from slowing down the start.
+     */
+    fun index(text: String): Map<String, String> {
+        val out = HashMap<String, String>(2048)
+        for (line in text.lineSequence()) {
+            if (line.isBlank() || line.startsWith("#")) continue
+            val tab = line.indexOf('\t')
+            require(tab > 0) { "Bad stroke line: ${line.take(20)}" }
+            out[line.substring(0, tab)] = line.substring(tab + 1)
         }
+        return out
+    }
+
+    /** One character's strokes from its line in strokes.txt: strokes split by '|', points "x,y" by spaces. */
+    fun parseOne(data: String): List<Stroke> = data.split('|').map { stroke ->
+        stroke.split(' ').map { p ->
+            val comma = p.indexOf(',')
+            Pt(p.substring(0, comma).toInt() / 10f, p.substring(comma + 1).toInt() / 10f)
+        }
+    }
+
+    /** Every character at once; [index] and [parseOne] do the same lazily. */
+    fun parse(text: String): Map<String, List<Stroke>> = index(text).mapValues { parseOne(it.value) }
 
     fun length(s: Stroke) = s.zipWithNext { a, b -> hypot(b.x - a.x, b.y - a.y) }.sum()
 

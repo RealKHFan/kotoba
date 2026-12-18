@@ -170,6 +170,10 @@ object Meaning {
 }
 
 class Quiz(private val library: Library, private val random: Random, private val settings: Settings = Settings()) {
+    private companion object {
+        /** Random picks tried before falling back to a full shuffle; plenty for three options. */
+        const val SAMPLES = 60
+    }
 
     private fun typing() = when (settings.answers) {
         AnswerMode.CHOICE -> false
@@ -185,11 +189,20 @@ class Quiz(private val library: Library, private val random: Random, private val
         is Sentence -> sentence(item)
     }
 
-    /** Three wrong options from [pool]: same group first, never one that [clashes] with the item. */
+    /**
+     * Three wrong options from [pool]: same group first, never one that [clashes] with the item. The rest of the
+     * pool is sampled at random rather than shuffled, since it can hold thousands of words.
+     */
     private fun <T : Item> wrong(item: T, pool: List<T>, label: (T) -> String, clashes: (T) -> Boolean): List<String> {
         val right = label(item)
-        val (same, other) = pool.filter { it.key != item.key && !clashes(it) }.partition { it.group == item.group }
-        return (same.shuffled(random) + other.shuffled(random)).map(label).filter { it != right }.distinct().take(3)
+        val out = LinkedHashSet<String>()
+        fun take(o: T) {
+            if (out.size < 3 && o.key != item.key && label(o) != right && label(o) !in out && !clashes(o)) out += label(o)
+        }
+        pool.filter { it.group == item.group }.shuffled(random).forEach(::take)
+        repeat(SAMPLES) { if (out.size < 3 && pool.isNotEmpty()) take(pool[random.nextInt(pool.size)]) }
+        if (out.size < 3) pool.shuffled(random).forEach(::take)
+        return out.toList()
     }
 
     private fun options(right: String, wrong: List<String>): Pair<List<String>, Int> {
@@ -295,9 +308,15 @@ class Quiz(private val library: Library, private val random: Random, private val
         }
         val e = k.examples.random(random)
         if (type) return Typed(k, "Type the reading of this word", e.japanese, true, hint = e.english, kana = true, accepted = listOf(e.reading))
-        val wrong = library.kanji.filter { it.key != k.key }.flatMap { it.examples }.map { it.reading }
-            .filter { it != e.reading }.distinct().shuffled(random).take(3)
-        val (opts, i) = options(e.reading, wrong)
+        // Another reading of the same word (一日 is いちにち and ついたち) would look right too, so none is offered as wrong.
+        val right = library.readingsOf(e.japanese) + e.reading
+        val others = library.kanji.filter { it.key != k.key }
+        val wrong = LinkedHashSet<String>()
+        repeat(SAMPLES) {
+            if (wrong.size < 3) others.random(random).examples.random(random).reading.takeIf { it !in right }?.let { wrong += it }
+        }
+        if (wrong.size < 3) others.flatMap { it.examples }.map { it.reading }.filter { it !in right }.shuffled(random).forEach { if (wrong.size < 3) wrong += it }
+        val (opts, i) = options(e.reading, wrong.toList())
         return Choice(k, "How do you read this word?", e.japanese, true, hint = e.english, options = opts, optionsJapanese = true, answer = i)
     }
 

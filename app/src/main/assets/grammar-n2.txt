@@ -1,0 +1,1298 @@
+# Kotoba grammar, JLPT N2. Same format as grammar-n5.txt.
+## 2
+
+= ageku
+title: ～あげく(に)
+meaning: after a lot of (trouble); in the end (usually a bad result)
+form: た-form + あげく / noun + の + あげく
+note: Something went on for a long time, often with effort or worry, and the result was disappointing.
+note: さんざん～たあげく and いろいろ～たあげく are common: さんざん迷ったあげく.
+ex: さんざん迷ったあげく、何も買わずに帰った。|さんざんまよったあげく、なにもかわずにかえった。|After agonizing over it for ages, I went home without buying anything.
+ex: 三時間も待たされたあげく、会議は中止になった。|さんじかんもまたされたあげく、かいぎはちゅうしになった。|After being kept waiting for three hours, the meeting was cancelled in the end.
+ex: 長い議論のあげく、結局何も決まらなかった。|ながいぎろんのあげく、けっきょくなにもきまらなかった。|After a long argument, nothing was decided in the end.
+q: いろいろ悩んだ＿＿、大学を辞めることにした。|After worrying about it a lot, I decided in the end to quit university.|あげく|うえに|ところ|ばかりに
+q: 一時間も道に迷った＿＿、店は閉まっていた。|After being lost for a whole hour, we found the shop was closed.|あげく|とたん|うちに|かぎり
+
+= amari
+title: ～あまり
+meaning: so much that; because of too much (feeling)
+form: Dictionary / た-form + あまり / noun + の + あまり
+note: A strong feeling or state goes too far and leads to an unusual result: 緊張のあまり, 心配のあまり.
+note: It's used with feelings and states, not with simple actions; the result is often something you didn't intend.
+ex: 緊張のあまり、名前を言うのを忘れてしまった。|きんちょうのあまり、なまえをいうのをわすれてしまった。|I was so nervous that I forgot to say my name.
+ex: 彼女は嬉しさのあまり、泣き出した。|かのじょはうれしさのあまり、なきだした。|She was so happy that she started to cry.
+ex: 子どもを心配するあまり、親は何でも禁止してしまう。|こどもをしんぱいするあまり、おやはなんでもきんししてしまう。|Parents worry about their children so much that they end up forbidding everything.
+q: 驚きの＿＿、声も出なかった。|I was so surprised that I couldn't even make a sound.|あまり|ばかり|うえに|せいか
+q: 仕事に熱中する＿＿、食事をするのも忘れた。|I was so absorbed in work that I forgot to eat.|あまり|ものの|うちに|ところ
+
+= ijou-wa
+title: ～以上(は)
+meaning: now that; since (so naturally)
+form: Plain form + 以上(は) (な-adjective + である / noun + である)
+note: Because something is true or you've decided it, you must take the consequence: 約束した以上は守る.
+note: The second half is often べきだ, なければならない, つもりだ or a firm decision.
+ex: 約束した以上は、守らなければならない。|やくそくしたいじょうは、まもらなければならない。|Now that I've promised, I have to keep it.
+ex: 学生である以上、勉強するのは当然だ。|がくせいであるいじょう、べんきょうするのはとうぜんだ。|As long as you're a student, it's natural to study.
+ex: やると決めた以上、最後まで頑張るつもりだ。|やるときめたいじょう、さいごまでがんばるつもりだ。|Since I decided to do it, I intend to keep going to the end.
+q: 引き受けた＿＿、責任を持ってやります。|Now that I've taken it on, I'll do it responsibly.|以上=いじょう|ものの|あげく|とたん
+q: プロである＿＿、言い訳はできない。|As a professional, you can't make excuses.|以上=いじょう|わりに|くせに|ばかりに
+
+= ue-de
+title: ～上で
+meaning: after (doing), then; when (doing), in (doing)
+form: た-form + 上で / noun + の + 上で (after); dictionary form + 上で (when, in)
+note: After the た-form it means "first do A, and on that basis do B": よく考えた上で決める.
+note: After the dictionary form it means "in doing, for": 日本で生活する上で大切なこと.
+ex: 家族と相談した上で、お返事します。|かぞくとそうだんしたうえで、おへんじします。|I'll give you my answer after talking it over with my family.
+ex: 内容を確認の上で、サインしてください。|ないようをかくにんのうえで、サインしてください。|Please sign after checking the contents.
+ex: 外国語を学ぶ上で、一番大切なのは続けることだ。|がいこくごをまなぶうえで、いちばんたいせつなのはつづけることだ。|The most important thing in learning a foreign language is to keep at it.
+q: よく考えた＿＿決めてください。|Please decide after thinking it over carefully.|上で=うえで|うちに|あげく|ところへ
+q: 仕事をする＿＿、時間を守ることは基本だ。|In doing a job, being on time is basic.|上で=うえで|あまり|ものの|かわりに
+
+= ue-ni
+title: ～上(に)
+meaning: on top of; not only... but also
+form: Plain form + 上(に) (な-adjective + な / noun + の)
+note: It adds a second point of the same kind, good or bad: 安い上においしい.
+note: Both parts point the same way, so you can't join a good point and a bad point with it.
+ex: この店は安い上に、味もいい。|このみせはやすいうえに、あじもいい。|This shop is cheap, and on top of that the food tastes good.
+ex: 道に迷った上に、雨まで降ってきた。|みちにまよったうえに、あめまでふってきた。|We got lost, and on top of that it started to rain.
+ex: 彼は頭がいい上に、性格もいい。|かれはあたまがいいうえに、せいかくもいい。|He's smart, and he has a good personality too.
+q: 今日は寒い＿＿風も強い。|Today it's cold and the wind is strong too.|上に=うえに|ものの|わりに|くせに
+q: 彼女は英語が話せる＿＿、中国語もできる。|Not only can she speak English, she can speak Chinese too.|上に=うえに|ところで|とたん|うちに
+
+= eru
+title: ～得る・～得ない
+meaning: can happen; is possible / impossible
+form: ます-stem + 得る (うる・える) / 得ない (えない)
+note: It's about whether something is possible at all, not about someone's ability: 起こり得る, あり得ない.
+note: 得る is read うる or える in the dictionary form; the negative and other forms are always え: 得ない, 得た.
+ex: 地震はいつでも起こり得る。|じしんはいつでもおこりうる。|An earthquake can happen at any time.
+ex: そんなことはあり得ない。|そんなことはありえない。|That's impossible. (That can't happen.)
+ex: 考え得る方法はすべて試した。|かんがえうるほうほうはすべてためした。|We tried every method we could think of.
+q: 彼が嘘をつくなんて、あり＿＿。|Him telling a lie? That's impossible.|得ない=えない|かねる|がたい|きれない
+q: このようなミスは誰にでも起こり＿＿ことだ。|A mistake like this is something that can happen to anyone.|得る=うる|がちな|っぽい|かねない
+
+= kagiri
+title: ～限り
+meaning: as long as; as far as
+form: Dictionary / ない / ている-form + 限り / noun + である + 限り
+note: While a condition holds, the result holds: 雨が降らない限り, 体が元気な限り.
+note: 私の知る限り means "as far as I know".
+ex: 体が元気な限り、働き続けたい。|からだがげんきなかぎり、はたらきつづけたい。|As long as I'm healthy, I want to keep working.
+ex: 私の知る限り、彼は一度も遅刻したことがない。|わたしのしるかぎり、かれはいちどもちこくしたことがない。|As far as I know, he has never once been late.
+ex: 練習しない限り、上手にはならない。|れんしゅうしないかぎり、じょうずにはならない。|Unless you practice, you won't get better.
+q: 雨が降らない＿＿、試合は行われます。|As long as it doesn't rain, the match will be held.|限り=かぎり|ものの|あまり|上に
+q: 私が覚えている＿＿、彼女は眼鏡をかけていなかった。|As far as I remember, she wasn't wearing glasses.|限り=かぎり|ばかりに|あげく|とたん
+
+= ni-kagitte
+title: ～に限って
+meaning: (of all times / people) just when; X of all people
+form: Noun + に限って
+note: It complains that the bad thing happens exactly at that time or with that person: 急いでいる時に限って.
+note: うちの子に限って～ない means "my child, of all children, would never".
+ex: 急いでいる時に限って、電車が遅れる。|いそいでいるときにかぎって、でんしゃがおくれる。|Just when I'm in a hurry, the train is late.
+ex: 傘を持っていない日に限って、雨が降る。|かさをもっていないひにかぎって、あめがふる。|It always rains on the very day I don't have an umbrella.
+ex: うちの子に限って、そんなことをするはずがない。|うちのこにかぎって、そんなことをするはずがない。|My child, of all children, would never do something like that.
+q: 大事な日＿＿、寝坊してしまう。|It's on important days, of all days, that I oversleep.|に限って=にかぎって|に限らず|にとって|について
+q: テストの前の日＿＿、部屋の掃除をしたくなる。|It's always the day before a test that I feel like cleaning my room.|に限って=にかぎって|において|に対して|によって
+
+= ni-kagirazu
+title: ～に限らず
+meaning: not only; not limited to
+form: Noun + に限らず
+note: It widens the range: 子どもに限らず大人も (not just children, adults too).
+note: The second half often has も, みんな or 誰でも.
+ex: この映画は子どもに限らず、大人にも人気がある。|このえいがはこどもにかぎらず、おとなにもにんきがある。|This film is popular not only with children but with adults too.
+ex: 日本に限らず、多くの国で少子化が進んでいる。|にほんにかぎらず、おおくのくにでしょうしかがすすんでいる。|Not just in Japan, the birth rate is falling in many countries.
+ex: 週末に限らず、平日も店は混んでいる。|しゅうまつにかぎらず、へいじつもみせはこんでいる。|The shop is crowded not only at weekends but on weekdays too.
+q: この問題は若者＿＿、誰にでも関係がある。|This problem concerns everyone, not just young people.|に限らず=にかぎらず|に限って|に反して|に沿って
+q: 東京＿＿、大きな町はどこも家賃が高い。|Not only in Tokyo; rent is high in every big town.|に限らず=にかぎらず|にかけて|にわたって|に際して
+
+= gatai
+title: ～がたい
+meaning: hard to; can hardly (feeling)
+form: ます-stem + がたい
+note: Unlike ～にくい, it's about what you can hardly bring yourself to accept or believe: 信じがたい, 許しがたい.
+note: It goes with verbs of thinking and feeling: 理解しがたい, 想像しがたい, 忘れがたい.
+ex: 彼が犯人だとは信じがたい。|かれがはんにんだとはしんじがたい。|It's hard to believe that he's the culprit.
+ex: あの人の態度は許しがたい。|あのひとのたいどはゆるしがたい。|That person's attitude is hard to forgive.
+ex: 留学した一年は忘れがたい思い出だ。|りゅうがくしたいちねんはわすれがたいおもいでだ。|The year I studied abroad is a memory I can hardly forget.
+q: そんな高い値段は受け入れ＿＿。|A price that high is hard to accept.|がたい|がちだ|っぽい|ぎみだ
+q: 彼の説明は理解し＿＿ものだった。|His explanation was hard to understand.|がたい|かけの|がちな|だらけの
+
+= kaneru
+title: ～かねる
+meaning: can't (politely); find it hard to
+form: ます-stem + かねる
+note: A polite way to refuse in business: 分かりかねます (I'm afraid I can't say), お答えしかねます.
+note: It means you'd like to, but for some reason you can't; 見るに見かねて means "unable to just watch".
+ex: その件については、お答えしかねます。|そのけんについては、おこたえしかねます。|I'm afraid I can't answer about that matter.
+ex: 申し訳ございませんが、ご希望には応じかねます。|もうしわけございませんが、ごきぼうにはおうじかねます。|I'm very sorry, but we are unable to meet your request.
+ex: 彼の意見には賛成しかねる。|かれのいけんにはさんせいしかねる。|I find it hard to agree with his opinion.
+q: 恐れ入りますが、私には分かり＿＿。|I'm sorry, but I'm afraid I can't say.|かねます|かねません|がちです|きれます
+q: このような急な変更はお受けし＿＿。|We're unable to accept such a sudden change.|かねます|得ます|つつあります|ぬきます
+
+= kanenai
+title: ～かねない
+meaning: might well (do something bad); could easily
+form: ます-stem + かねない
+note: Despite the ない, it means a bad result is quite possible: 事故になりかねない.
+note: It's only for bad outcomes; for good ones use ～かもしれない.
+ex: そんなにスピードを出したら、事故を起こしかねない。|そんなにスピードをだしたら、じこをおこしかねない。|If you drive that fast, you might well cause an accident.
+ex: 無理をすると、病気になりかねない。|むりをすると、びょうきになりかねない。|If you overdo it, you could easily get ill.
+ex: あの人なら、そんな嘘も言いかねない。|あのひとなら、そんなうそもいいかねない。|He's the type who might well tell a lie like that.
+q: このままでは会社がつぶれ＿＿。|At this rate the company could easily go under.|かねない|かねる|がたい|得る
+q: 一言の失言が信用を失うことになり＿＿。|One slip of the tongue could well cost you your credibility.|かねない|かねます|っこない|つつある
+
+= kanoyouda
+title: ～かのようだ
+meaning: as if; as though (it isn't really so)
+form: Plain form + かのようだ・かのように (な-adjective / noun + である)
+note: It compares with something that isn't true: 何も知らないかのように (as if he knew nothing).
+note: まるで often comes before it.
+ex: 彼はまるで何も知らないかのような顔をしている。|かれはまるでなにもしらないかのようなかおをしている。|He's looking as if he knows nothing at all.
+ex: 今日は春が来たかのように暖かい。|きょうははるがきたかのようにあたたかい。|Today is as warm as if spring had come.
+ex: 彼女はその話を自分で見たかのように話した。|かのじょはそのはなしをじぶんでみたかのようにはなした。|She told the story as if she had seen it herself.
+q: 彼は何もなかった＿＿、笑っている。|He's laughing as if nothing had happened.|かのように|ものの|ばかりに|あげく
+q: まるで夢を見ている＿＿だった。|It was as if I were dreaming.|かのよう|わけ|はず|もの
+
+= kara-suruto
+title: ～からすると・～からすれば・～からいうと
+meaning: judging from; from the point of view of
+form: Noun + からすると / からすれば / からいうと
+note: It gives the basis for a judgment, or whose viewpoint you take: 親からすれば (from a parent's point of view).
+note: ～から言うと is close in meaning: 経験から言うと.
+ex: あの話し方からすると、彼は関西の人だろう。|あのはなしかたからすると、かれはかんさいのひとだろう。|Judging from the way he talks, he's probably from Kansai.
+ex: 親からすれば、子どもはいつまでも子どもだ。|おやからすれば、こどもはいつまでもこどもだ。|From a parent's point of view, a child is always a child.
+ex: 私の経験から言うと、この方法が一番早い。|わたしのけいけんからいうと、このほうほうがいちばんはやい。|Going by my experience, this method is the fastest.
+q: 空の様子＿＿、午後は雨になりそうだ。|Judging from the sky, it looks like it'll rain in the afternoon.|からすると|からこそ|からには|からといって
+q: 店の立場＿＿、客が多いのはありがたい。|From the shop's point of view, having lots of customers is a blessing.|からすれば|からこそ|からには|からして
+
+= kara-koso
+title: ～からこそ
+meaning: precisely because
+form: Plain form + からこそ
+note: It stresses that this is the real reason, often one the listener might not expect: 好きだからこそ厳しくする.
+note: The sentence often ends with のだ: 君のことを思うからこそ言うのだ.
+ex: 好きだからこそ、厳しく言うのだ。|すきだからこそ、きびしくいうのだ。|It's precisely because I like you that I'm being strict.
+ex: 失敗したからこそ、学べたこともある。|しっぱいしたからこそ、まなべたこともある。|There are things I could learn precisely because I failed.
+ex: 健康だからこそ、毎日働けるのです。|けんこうだからこそ、まいにちはたらけるのです。|It's precisely because I'm healthy that I can work every day.
+q: 忙しい＿＿、時間を大切に使っている。|It's precisely because I'm busy that I use my time carefully.|からこそ|からには|からといって|からして
+q: あなたを信じている＿＿、お願いするのです。|It's precisely because I trust you that I'm asking.|からこそ|からすると|くせに|わりに
+
+= kara-toitte
+title: ～からといって
+meaning: just because... doesn't mean
+form: Plain form + からといって
+note: The second half denies the obvious conclusion: ～とは限らない, ～わけではない, ～てはいけない.
+note: In speech it becomes ～からって.
+ex: 高いからといって、品質がいいとは限らない。|たかいからといって、ひんしつがいいとはかぎらない。|Just because it's expensive doesn't mean the quality is good.
+ex: 日本人だからといって、敬語が上手なわけではない。|にほんじんだからといって、けいごがじょうずなわけではない。|Just because someone is Japanese doesn't mean they're good at keigo.
+ex: 忙しいからといって、食事を抜いてはいけない。|いそがしいからといって、しょくじをぬいてはいけない。|Being busy is no reason to skip meals.
+q: 一度失敗した＿＿、あきらめることはない。|Failing once is no reason to give up.|からといって|からこそ|からには|からすると
+q: 有名な大学を出た＿＿、仕事ができるとは限らない。|Graduating from a famous university doesn't necessarily mean you're good at your job.|からといって|からこそ|ばかりに|あげく
+
+= kara-miru
+title: ～から見ると・～から見て
+meaning: from the viewpoint of; judging by
+form: Noun + から見ると / から見れば / から見て
+note: It takes the viewpoint of someone or something: 外国人から見ると (to a foreigner's eyes).
+note: It can also give the basis for a judgment: この結果から見て.
+ex: 外国人から見ると、日本の習慣は不思議に思えるだろう。|がいこくにんからみると、にほんのしゅうかんはふしぎにおもえるだろう。|To foreigners, Japanese customs probably seem strange.
+ex: 子どもから見れば、大人は何でもできるように見える。|こどもからみれば、おとなはなんでもできるようにみえる。|From a child's point of view, adults seem able to do anything.
+ex: この結果から見て、計画は成功したと言える。|このけっかからみて、けいかくはせいこうしたといえる。|Judging by these results, we can say the plan succeeded.
+q: 専門家＿＿、この絵は本物らしい。|In the eyes of experts, this painting seems to be genuine.|から見ると=からみると|からこそ|からには|からといって
+q: 今の成績＿＿、合格は難しいだろう。|Judging by your current grades, passing will probably be difficult.|から見て=からみて|にかけて|にとって|について
+
+= gimi
+title: ～気味
+meaning: a bit; slightly (a bad tendency)
+form: ます-stem / noun + 気味 (ぎみ)
+note: It describes a slight, usually unwelcome tendency or feeling: 風邪気味, 疲れ気味, 太り気味.
+note: It's softer than ～がち, which is about something that happens often.
+ex: 今日は少し風邪気味なので、早く寝ます。|きょうはすこしかぜぎみなので、はやくねます。|I've got a bit of a cold today, so I'll go to bed early.
+ex: 最近、仕事が忙しくて疲れ気味だ。|さいきん、しごとがいそがしくてつかれぎみだ。|I've been a bit tired lately because work is busy.
+ex: 予定より遅れ気味なので、急ぎましょう。|よていよりおくれぎみなので、いそぎましょう。|We're running a little behind schedule, so let's hurry.
+q: 最近運動していないので、太り＿＿だ。|I haven't been exercising lately, so I've put on a bit of weight.|気味=ぎみ|がたい|っこない|かけ
+q: 彼は緊張＿＿の顔で部屋に入ってきた。|He came into the room looking a little nervous.|気味=ぎみ|だらけ|がたい|放題
+
+= kiri
+title: ～きり・～っきり
+meaning: only; since (and not after); left in that state
+form: Noun + きり / た-form + きり
+note: After a noun it means "only": 二人きり. After the た-form it means "and then never again": 出かけたきり帰ってこない.
+note: In speech it's often っきり: 一回っきり.
+ex: 今夜は二人きりで話したい。|こんやはふたりきりではなしたい。|Tonight I want to talk with just the two of us.
+ex: 彼は朝出かけたきり、まだ帰ってこない。|かれはあさでかけたきり、まだかえってこない。|He went out in the morning and still hasn't come back.
+ex: 彼女とは十年前に一度会ったきりだ。|かのじょとはじゅうねんまえにいちどあったきりだ。|I've only met her once, ten years ago.
+q: 彼は部屋に入った＿＿、出てこない。|He went into his room and hasn't come out since.|きり|ばかり|うちに|とたん
+q: 弟は一日中テレビを見た＿＿で、何もしない。|My brother just watches TV all day and does nothing else.|きり|ほど|あげく|まま
+
+= ge
+title: ～げ
+meaning: looking; seeming (from outside)
+form: い-adjective stem / な-adjective stem / ます-stem + げ
+note: It describes how someone looks from the outside: 悲しげな顔, 楽しげに話す. It's a little more written than ～そう.
+note: Common ones are 楽しげ, 悲しげ, 寂しげ, 不安げ, 自信ありげ.
+ex: 子どもたちが楽しげに遊んでいる。|こどもたちがたのしげにあそんでいる。|The children are playing happily.
+ex: 彼女は寂しげな顔で窓の外を見ていた。|かのじょはさびしげなかおでまどのそとをみていた。|She was looking out of the window with a lonely face.
+ex: 彼は何か言いたげだった。|かれはなにかいいたげだった。|He looked as if he wanted to say something.
+q: 彼は自信あり＿＿に答えた。|He answered as if he were confident.|げ|がち|ぎみ|っぽさ
+q: その犬は悲し＿＿な目でこちらを見ていた。|The dog was looking at us with sad eyes.|げ|さ|み|がたい
+
+= koto-kara
+title: ～ことから
+meaning: from the fact that; because (which is why)
+form: Plain form + ことから (な-adjective + な・である / noun + である)
+note: It gives the reason or origin for a name or judgment: 形が似ていることから、そう呼ばれる.
+note: It's common in explanations of names and in written reports.
+ex: 富士山が見えることから、この町は富士見町と呼ばれている。|ふじさんがみえることから、このまちはふじみちょうとよばれている。|Because you can see Mt. Fuji, this town is called Fujimi-cho.
+ex: 道がぬれていることから、夜中に雨が降ったと分かる。|みちがぬれていることから、よなかにあめがふったとわかる。|From the fact that the road is wet, we know it rained during the night.
+ex: 彼は顔が広いことから、みんなに頼りにされている。|かれはかおがひろいことから、みんなにたよりにされている。|Because he knows a lot of people, everyone relies on him.
+q: 窓が割れていた＿＿、泥棒が入ったと分かった。|From the fact that the window was broken, we knew a thief had got in.|ことから|ことなく|ことに|ことか
+q: 形が星に似ている＿＿、この花は星草と呼ばれる。|Because its shape looks like a star, this flower is called "star grass".|ことから|ことには|ことだ|ことか
+
+= koto-ka
+title: ～ことか
+meaning: how (very)...!; so much
+form: Plain form + ことか (な-adjective + な・である); often with どんなに・何度
+note: It's an exclamation about how strong a feeling or how great a number was: どんなに心配したことか.
+note: It goes with question words like どれほど, 何度, どんなに.
+ex: 無事だと聞いて、どんなに安心したことか。|ぶじだときいて、どんなにあんしんしたことか。|How relieved I was to hear that you were safe!
+ex: この日を何年待ったことか。|このひをなんねんまったことか。|How many years I've waited for this day!
+ex: 一人暮らしはどれほど寂しいことか。|ひとりぐらしはどれほどさびしいことか。|How lonely it is to live alone!
+q: 合格の知らせを聞いて、どんなに嬉しかった＿＿。|How happy I was to hear I'd passed!|ことか|ことだ|ものか|わけだ
+q: 子どもの頃、何度この海で泳いだ＿＿。|How many times I swam in this sea as a child!|ことか|ものだ|ことに|ことから
+
+= koto-ni
+title: ～ことに
+meaning: to my (surprise, joy...); what is (strange) is that
+form: Dictionary / た-form / adjective + ことに
+note: It states the speaker's feeling first, then the fact: 驚いたことに, 残念なことに, 嬉しいことに.
+note: It goes with words of feeling only.
+ex: 驚いたことに、彼はもう結婚していた。|おどろいたことに、かれはもうけっこんしていた。|To my surprise, he was already married.
+ex: 残念なことに、雨で花火大会は中止になった。|ざんねんなことに、あめではなびたいかいはちゅうしになった。|Unfortunately, the fireworks were cancelled because of the rain.
+ex: ありがたいことに、たくさんの人が手伝ってくれた。|ありがたいことに、たくさんのひとがてつだってくれた。|Thankfully, lots of people helped me.
+q: 嬉しい＿＿、私の作品が賞をもらった。|To my delight, my work received a prize.|ことに|ことか|ことから|ことなく
+q: 不思議な＿＿、その日のことは何も覚えていない。|Strangely enough, I don't remember anything about that day.|ことに|ことで|ことか|ことだ
+
+= koto-naku
+title: ～ことなく
+meaning: without (ever) doing
+form: Dictionary form + ことなく
+note: A written way to say ～ないで or ～ずに: 休むことなく働く.
+note: It often stresses that something didn't happen even once: 一度も～ことなく.
+ex: 彼は一日も休むことなく、会社に通った。|かれはいちにちもやすむことなく、かいしゃにかよった。|He went to work without missing a single day.
+ex: 彼女はあきらめることなく、夢を追い続けた。|かのじょはあきらめることなく、ゆめをおいつづけた。|She kept chasing her dream without giving up.
+ex: 誰にも知られることなく、計画は進められた。|だれにもしられることなく、けいかくはすすめられた。|The plan went ahead without anyone knowing.
+q: 彼は迷う＿＿、その道を選んだ。|He chose that path without hesitating.|ことなく|ことに|ことか|ことから
+q: 雨は一晩中止む＿＿降り続けた。|The rain kept falling all night without stopping.|ことなく|ことだ|ことには|ことか
+
+= sai
+title: ～際(に)
+meaning: when; on the occasion of (formal)
+form: Dictionary / た-form + 際(に) / noun + の + 際(に)
+note: A formal ～時(に), common in announcements and business: お帰りの際は (when you leave).
+note: It's used for special or one-time occasions, not everyday habits.
+ex: お降りの際は、足元にご注意ください。|おふりのさいは、あしもとにごちゅういください。|Please watch your step when getting off.
+ex: 申し込む際に、身分証明書が必要です。|もうしこむさいに、みぶんしょうめいしょがひつようです。|You need ID when you apply.
+ex: 日本に来た際には、ぜひご連絡ください。|にほんにきたさいには、ぜひごれんらくください。|When you come to Japan, please get in touch.
+q: お帰りの＿＿は、忘れ物にご注意ください。|When you leave, please be careful not to forget anything.|際=さい|上|末|向き
+q: 非常の＿＿は、このボタンを押してください。|In case of emergency, please press this button.|際=さい|上|間|中
+
+= shidai
+title: ～次第 (as soon as)
+meaning: as soon as
+form: ます-stem + 次第 / noun + 次第
+note: A formal "as soon as", common in business: 分かり次第ご連絡します.
+note: The second half is the speaker's intention or a request, not a past event.
+ex: 詳しいことが分かり次第、お知らせします。|くわしいことがわかりしだい、おしらせします。|We'll let you know as soon as we know the details.
+ex: 準備ができ次第、出発しましょう。|じゅんびができしだい、しゅっぱつしましょう。|Let's leave as soon as we're ready.
+ex: 雨が止み次第、試合を始めます。|あめがやみしだい、しあいをはじめます。|We'll start the match as soon as the rain stops.
+q: 資料が届き＿＿、お送りします。|I'll send it to you as soon as the documents arrive.|次第=しだい|あげく|ものの|ところで
+q: 到着＿＿、電話してください。|Please call as soon as you arrive.|次第=しだい|以上|際|最中
+
+= shidai-da
+title: ～次第だ・～次第で
+meaning: depends on; according to
+form: Noun + 次第だ / 次第で / 次第では
+note: The result depends on that one thing: 天気次第で (depending on the weather), あなた次第だ (it's up to you).
+note: ～次第では means "depending on it, possibly": 結果次第では.
+ex: 行くかどうかは天気次第だ。|いくかどうかはてんきしだいだ。|Whether we go depends on the weather.
+ex: 努力次第で、誰でも上手になれる。|どりょくしだいで、だれでもじょうずになれる。|Depending on your effort, anyone can get good.
+ex: 成績次第では、奨学金がもらえる。|せいせきしだいでは、しょうがくきんがもらえる。|Depending on your grades, you may get a scholarship.
+q: やるかやらないかは、あなた＿＿だ。|Whether you do it or not is up to you.|次第=しだい|以上|ばかり|あげく
+q: 考え方＿＿で、毎日はもっと楽しくなる。|Depending on how you think, every day can be more fun.|次第=しだい|際|上|限り
+
+= jou
+title: ～上 (じょう)
+meaning: from the point of view of; in terms of
+form: Noun + 上 (じょう) / 上の / 上は
+note: It names the field you judge from: 法律上 (legally), 健康上 (for health reasons), 教育上 (educationally).
+note: 立場上 means "because of my position", 仕事上 means "for work".
+ex: 健康上の理由で、会社を辞めた。|けんこうじょうのりゆうで、かいしゃをやめた。|He quit the company for health reasons.
+ex: この映画は教育上よくない。|このえいがはきょういくじょうよくない。|This film isn't good from an educational point of view.
+ex: 立場上、その質問には答えられません。|たちばじょう、そのしつもんにはこたえられません。|Because of my position, I can't answer that question.
+q: 法律＿＿は問題ないが、良いことではない。|It's not a problem legally, but it's not a good thing.|上=じょう|中|内|的
+q: 仕事＿＿の付き合いで、毎週飲みに行く。|I go drinking every week as part of work relations.|上=じょう|際|末|向け
+
+= sue-ni
+title: ～末(に)
+meaning: after (a long process), finally
+form: た-form + 末(に) / noun + の + 末(に)
+note: After much effort or thought, a result was reached; the result can be good or bad.
+note: It's more written than ～あげく, which is mostly for bad results.
+ex: よく考えた末に、留学することにした。|よくかんがえたすえに、りゅうがくすることにした。|After thinking it over carefully, I decided to study abroad.
+ex: 話し合いの末、二人は別れることになった。|はなしあいのすえ、ふたりはわかれることになった。|After much discussion, the two of them decided to split up.
+ex: 苦労の末、ついに新しい薬が完成した。|くろうのすえ、ついにあたらしいくすりがかんせいした。|After a lot of hard work, the new medicine was finally completed.
+q: 長い議論の＿＿、計画は中止と決まった。|After a long debate, it was decided to cancel the plan.|末=すえ|上|際|次第
+q: 何度も失敗した＿＿、やっと成功した。|After failing many times, I finally succeeded.|末に=すえに|うちに|とたんに|ついでに
+
+= zu-niwa-irarenai
+title: ～ずにはいられない・～ないではいられない
+meaning: can't help doing; can't stop oneself from
+form: ない-stem + ずにはいられない (する → せずにはいられない) / ない-form + ではいられない
+note: A feeling is so strong that you do it without meaning to: 笑わずにはいられない.
+note: It's about the speaker's feelings; for others add ようだ or らしい.
+ex: あの映画を見ると、泣かずにはいられない。|あのえいがをみると、なかずにはいられない。|Whenever I watch that film, I can't help crying.
+ex: 彼の話があまりにおかしくて、笑わずにはいられなかった。|かれのはなしがあまりにおかしくて、わらわずにはいられなかった。|His story was so funny that I couldn't help laughing.
+ex: 困っている人を見ると、助けないではいられない。|こまっているひとをみると、たすけないではいられない。|When I see someone in trouble, I can't help helping them.
+q: その話を聞いて、怒ら＿＿いられなかった。|When I heard that story, I couldn't help getting angry.|ずには|ないで|なくては|ずに
+q: 心配で、毎日電話せず＿＿いられない。|I'm so worried that I can't stop myself from calling every day.|には|では|とも|しか
+
+= dake-atte
+title: ～だけあって・～だけのことはある
+meaning: as you'd expect from; it's no wonder (praise)
+form: Plain form + だけあって / だけのことはある (な-adjective + な / noun)
+note: The result matches what you'd expect from the status, effort or price: プロだけあって上手だ.
+note: だけのことはある comes at the end and shows you're impressed: 高かっただけのことはある.
+ex: さすがプロだけあって、料理がとても上手だ。|さすがプロだけあって、りょうりがとてもじょうずだ。|As you'd expect from a professional, her cooking is excellent.
+ex: 十年住んでいただけあって、彼はこの町に詳しい。|じゅうねんすんでいただけあって、かれはこのまちにくわしい。|Having lived here ten years, he knows the town well, as you'd expect.
+ex: このかばんは丈夫だ。高かっただけのことはある。|このかばんはじょうぶだ。たかかっただけのことはある。|This bag is sturdy. It was worth the high price.
+q: 有名なホテル＿＿、サービスが素晴らしい。|As you'd expect of a famous hotel, the service is wonderful.|だけあって|だけに|ばかりに|くせに
+q: 毎日練習しているだけの＿＿はある。とても上手だ。|You can tell he practices every day. He's very good.|こと|もの|わけ|ところ
+
+= dake-ni
+title: ～だけに
+meaning: precisely because; all the more because
+form: Plain form + だけに (な-adjective + な / noun)
+note: Because of that special fact, the feeling or result is stronger: 期待していただけに残念だ.
+note: It's often used for disappointment or for something much more than usual.
+ex: 期待していただけに、負けた時はがっかりした。|きたいしていただけに、まけたときはがっかりした。|Precisely because I'd had high hopes, I was all the more disappointed when we lost.
+ex: 若いだけに、彼は覚えるのが早い。|わかいだけに、かれはおぼえるのがはやい。|Being young, he's all the quicker to learn.
+ex: 年末だけに、どの店も混んでいる。|ねんまつだけに、どのみせもこんでいる。|Because it's the end of the year, every shop is especially crowded.
+q: 一生懸命準備した＿＿、中止になって残念だ。|Because I prepared so hard, it's all the more disappointing that it was cancelled.|だけに|だけで|ばかりか|ものの
+q: 人気の店＿＿、いつも行列ができている。|Being a popular shop, it always has a queue.|だけに|ほどに|くせに|うえで
+
+= ta-tokoro
+title: ～たところ
+meaning: when I did (I found that); I did and then
+form: た-form + ところ
+note: You did something, and this is what you found or what happened: 調べたところ, 頼んだところ.
+note: The result is a discovery, often unexpected; it isn't caused by your will.
+ex: 先生に相談したところ、いい方法を教えてくれた。|せんせいにそうだんしたところ、いいほうほうをおしえてくれた。|When I asked my teacher for advice, she told me a good method.
+ex: 調べてみたところ、その店はもう閉店していた。|しらべてみたところ、そのみせはもうへいてんしていた。|When I looked it up, I found the shop had already closed.
+ex: 駅に電話したところ、忘れ物が見つかったそうだ。|えきにでんわしたところ、わすれものがみつかったそうだ。|When I called the station, they said my lost item had been found.
+q: 医者に診てもらった＿＿、ただの風邪だった。|When I had the doctor look at me, it turned out to be just a cold.|ところ|ところで|あげく|ばかりに
+q: 彼に頼んでみた＿＿、すぐに引き受けてくれた。|When I asked him, he agreed straight away.|ところ|うちに|ものの|わりに
+
+= ta-tokorode
+title: ～たところで
+meaning: even if (it's no use); however much
+form: た-form + ところで
+note: Even if you do it, it won't help: 今から急いだところで、間に合わない.
+note: It often comes with question words: いくら～たところで, 何を～たところで.
+ex: 今から急いだところで、もう間に合わない。|いまからいそいだところで、もうまにあわない。|Even if we hurry now, we won't make it in time.
+ex: いくら謝ったところで、許してもらえないだろう。|いくらあやまったところで、ゆるしてもらえないだろう。|However much I apologize, I probably won't be forgiven.
+ex: 彼に相談したところで、何も変わらないよ。|かれにそうだんしたところで、なにもかわらないよ。|Even if you talk to him about it, nothing will change.
+q: どんなに頑張った＿＿、一日では終わらない。|No matter how hard I try, I won't finish in one day.|ところで|ところ|あげく|うえで
+q: 今さら後悔した＿＿、どうにもならない。|Regretting it now won't change anything.|ところで|ところに|ものの|とたん
+
+= tsutsu
+title: ～つつ(も)
+meaning: while (doing); although (formal)
+form: ます-stem + つつ / つつも
+note: As "while" it joins two actions of one person, like ～ながら but more written: 景色を楽しみつつ歩く.
+note: つつも means "although": 悪いと知りつつも (although I knew it was wrong).
+ex: 景色を楽しみつつ、山道を歩いた。|けしきをたのしみつつ、やまみちをあるいた。|We walked the mountain path while enjoying the scenery.
+ex: 体に悪いと知りつつも、たばこをやめられない。|からだにわるいとしりつつも、たばこをやめられない。|Although I know it's bad for my health, I can't quit smoking.
+ex: 早く寝ようと思いつつ、つい遅くまで起きていた。|はやくねようとおもいつつ、ついおそくまでおきていた。|I meant to go to bed early, but I ended up staying up late.
+q: いけないと分かり＿＿も、また食べてしまった。|Although I knew I shouldn't, I ate it again.|つつ|ながら|ばかり|きり
+q: 将来のことを考え＿＿、大学を選んだ。|I chose a university while thinking about my future.|つつ|ぬき|がち|ぎみ
+
+= tsutsu-aru
+title: ～つつある
+meaning: is (gradually) doing; is in the process of
+form: ます-stem + つつある
+note: A change is slowly going on in one direction: 地球は温暖化しつつある.
+note: It's written and formal; in speech ～てきている is more common.
+ex: 地球の気温は年々上がりつつある。|ちきゅうのきおんはねんねんあがりつつある。|The earth's temperature is rising year by year.
+ex: 彼の病気は回復しつつある。|かれのびょうきはかいふくしつつある。|His illness is gradually getting better.
+ex: この町の人口は減りつつある。|このまちのじんこうはへりつつある。|The population of this town is shrinking.
+q: 日本の社会は変わり＿＿ある。|Japanese society is in the process of changing.|つつ|ながら|ずに|ても
+q: 新しい技術が広まり＿＿。|New technology is gradually spreading.|つつある|かねる|がたい|きれない
+
+= kkonai
+title: ～っこない
+meaning: there's no way; can't possibly (casual)
+form: ます-stem + っこない
+note: A casual, strong ～わけがない: できっこない, 分かりっこない.
+note: It's for spoken Japanese among friends.
+ex: こんな難しい問題、できっこないよ。|こんなむずかしいもんだい、できっこないよ。|There's no way I can do a problem this hard.
+ex: 一日で百ページなんて、読めっこない。|いちにちでひゃくページなんて、よめっこない。|There's no way I can read a hundred pages in one day.
+ex: 彼に話したって、分かりっこない。|かれにはなしたって、わかりっこない。|Even if you tell him, there's no way he'll understand.
+q: 宝くじなんて、当たり＿＿よ。|There's no way you'll win the lottery.|っこない|かねない|がたい|ぎみだ
+q: 今から走っても、間に合い＿＿。|Even if we run now, there's no way we'll make it.|っこない|つつある|得る|がちだ
+
+= te-irai
+title: ～て以来
+meaning: ever since
+form: て-form + 以来 / noun + 以来
+note: Something started at that point and has continued until now: 日本に来て以来.
+note: It's used for a long continuing state, not for something just after.
+ex: 日本に来て以来、ずっとこのアパートに住んでいる。|にほんにきていらい、ずっとこのアパートにすんでいる。|Ever since I came to Japan, I've lived in this apartment.
+ex: 卒業して以来、彼には一度も会っていない。|そつぎょうしていらい、かれにはいちどもあっていない。|I haven't seen him once since we graduated.
+ex: 入院以来、父はたばこを吸っていない。|にゅういんいらい、ちちはたばこをすっていない。|My father hasn't smoked since he went into hospital.
+q: 結婚し＿＿、彼は料理をするようになった。|Ever since he married, he's started cooking.|て以来=ていらい|てから|た末|たきり
+q: あの事故＿＿、車を運転するのが怖い。|Ever since that accident, I've been scared of driving.|以来=いらい|以上|最中|次第
+
+= te-naranai
+title: ～てならない
+meaning: can't help feeling; terribly (a feeling)
+form: て-form + ならない (い-adjective ～くてならない / な-adjective ～でならない)
+note: A feeling comes on its own and is very strong: 心配でならない, 気がしてならない.
+note: It's used with words of feeling and thinking, and it's a bit more written than ～てたまらない.
+ex: 試験の結果が気になってならない。|しけんのけっかがきになってならない。|I can't stop thinking about the exam results.
+ex: 一人暮らしの母のことが心配でならない。|ひとりぐらしのははのことがしんぱいでならない。|I'm terribly worried about my mother living alone.
+ex: 何か悪いことが起こるような気がしてならない。|なにかわるいことがおこるようなきがしてならない。|I can't shake the feeling that something bad will happen.
+q: 子どもの将来が心配＿＿ならない。|I'm terribly worried about my child's future.|で|に|と|も
+q: 彼が嘘をついているように思えて＿＿。|I can't help thinking that he's lying.|ならない|いけない|かまわない|ほしい
+
+= temo-sashitsukaenai
+title: ～ても差し支えない
+meaning: it's all right to; there's no problem if (formal)
+form: て-form + も差し支えない (ない-form ～なくても差し支えない)
+note: A formal ～てもいい or ～てもかまわない, used in business and announcements.
+note: As a question it asks for permission politely: ～ても差し支えないでしょうか.
+ex: 鉛筆で書いても差し支えありません。|えんぴつでかいてもさしつかえありません。|It's all right to write in pencil.
+ex: 明日の会議は欠席しても差し支えないでしょうか。|あしたのかいぎはけっせきしてもさしつかえないでしょうか。|Would it be all right if I missed tomorrow's meeting?
+ex: 日付は書かなくても差し支えない。|ひづけはかかなくてもさしつかえない。|It's fine if you don't write the date.
+q: この書類は後で出しても＿＿ありません。|It's no problem if you hand in this document later.|差し支え=さしつかえ|しかた|ほか|わけ
+q: 少し遅れても差し＿＿ないでしょうか。|Would it be all right if I were a little late?|支え=つかえ|かまわ|しかた|いけ
+
+= toiu-monoda
+title: ～というものだ
+meaning: that's what (it) is; that's (just) how it is
+form: Plain form + というものだ (な-adjective / noun without だ)
+note: The speaker gives a strong opinion or general truth: それが人生というものだ.
+note: It often judges something as reasonable or unreasonable: それは無理というものだ.
+ex: 困った時に助け合うのが友達というものだ。|こまったときにたすけあうのがともだちというものだ。|Helping each other when you're in trouble is what friends are for.
+ex: 一日で全部覚えろなんて、無理というものだ。|いちにちでぜんぶおぼえろなんて、むりというものだ。|Telling me to learn it all in one day is simply asking the impossible.
+ex: 思い通りにいかないのが人生というものだ。|おもいどおりにいかないのがじんせいというものだ。|Things not going your way: that's life.
+q: 子どもが親を心配させるのは、当たり前という＿＿だ。|It's only natural for children to worry their parents.|もの|こと|わけ|ところ
+q: 約束を守らないのは、わがままという＿＿だ。|Not keeping your promises is just selfish.|ものだ|ことだ|はずだ|ためだ
+
+= toiu-monodewanai
+title: ～というものではない・～というものでもない
+meaning: it's not (necessarily) the case that
+form: Plain form + というものではない
+note: It denies a common, too-simple idea: 高ければいいというものではない.
+note: It often follows ～ば: 早ければいいというものではない.
+ex: お金があれば幸せになれるというものではない。|おかねがあればしあわせになれるというものではない。|It's not true that you'll be happy just because you have money.
+ex: 練習は長くやればいいというものではない。|れんしゅうはながくやればいいというものではない。|Practice isn't necessarily better just because it's longer.
+ex: 安ければ売れるというものでもない。|やすければうれるというものでもない。|It's not as if it'll sell just because it's cheap.
+q: 勉強は時間をかければいいという＿＿ではない。|It's not the case that studying is good just because you spend time on it.|もの|わけ|はず|ため
+q: 薬はたくさん飲めば治るというもの＿＿。|It's not as if medicine cures you just because you take a lot.|ではない|だろう|らしい|である
+
+= toittemo
+title: ～といっても
+meaning: although I say; even though (it's not much)
+form: Plain form + といっても
+note: It corrects what the listener might imagine from your words: 料理ができるといっても、簡単な物だけだ.
+note: The second half shows that the reality is less than expected.
+ex: 料理ができるといっても、簡単な物しか作れない。|りょうりができるといっても、かんたんなものしかつくれない。|I said I can cook, but I can only make simple things.
+ex: 休みといっても、家で寝ているだけだ。|やすみといっても、いえでねているだけだ。|It's a day off, but I'm just sleeping at home.
+ex: 庭があるといっても、とても狭い。|にわがあるといっても、とてもせまい。|There is a garden, but it's really tiny.
+q: 英語が話せる＿＿、日常会話ぐらいです。|I can speak English, but only everyday conversation.|といっても|というより|というと|としたら
+q: 旅行に行った＿＿、近くの温泉に一泊しただけだ。|I did go on a trip, but just one night at a nearby hot spring.|といっても|からこそ|ばかりに|どころか
+
+= dokoroka
+title: ～どころか
+meaning: far from; not only... but even
+form: Plain form + どころか (な-adjective / noun without だ)
+note: The reality is completely different from what was said, often the opposite: 安いどころか高い.
+note: It can also add something more extreme: 漢字どころか、ひらがなも読めない.
+ex: 雨は止むどころか、ますます強くなった。|あめはやむどころか、ますますつよくなった。|Far from stopping, the rain got even heavier.
+ex: 彼は漢字どころか、ひらがなも読めない。|かれはかんじどころか、ひらがなもよめない。|He can't even read hiragana, let alone kanji.
+ex: 薬を飲んだが、良くなるどころか悪くなった。|くすりをのんだが、よくなるどころかわるくなった。|I took the medicine, but far from getting better, I got worse.
+q: 貯金する＿＿、毎月赤字だ。|Far from saving money, I'm in the red every month.|どころか|ばかりか|くせに|わりに
+q: 彼は謝る＿＿、怒り出した。|Far from apologizing, he started getting angry.|どころか|ところで|あげく|うえに
+
+= dokorodewanai
+title: ～どころではない
+meaning: this is no time for; it's out of the question
+form: Dictionary form / noun + どころではない
+note: You can't do something because of the situation: 忙しくて、旅行どころではない.
+note: It's used when there's no time or no mental space for it.
+ex: 来週は試験なので、遊ぶどころではない。|らいしゅうはしけんなので、あそぶどころではない。|I have exams next week, so this is no time for fun.
+ex: 仕事が忙しくて、休みどころではない。|しごとがいそがしくて、やすみどころではない。|Work is so busy that a holiday is out of the question.
+ex: 熱があって、パーティーどころではなかった。|ねつがあって、パーティーどころではなかった。|I had a fever, so a party was out of the question.
+q: 引っ越しの準備で、テレビを見る＿＿ではない。|I'm busy preparing to move, so it's no time for watching TV.|どころ|ところ|わけ|もの
+q: お金がなくて、旅行＿＿じゃないよ。|I have no money, so a trip is out of the question.|どころ|ばかり|ほど|だけ
+
+= toshitewa
+title: ～としては
+meaning: for (someone) / as far as (someone) is concerned
+form: Noun + としては
+note: It gives the position or viewpoint someone speaks from: 私としては, 会社としては.
+note: It can also mean "considering it's a": 子どもとしては背が高い. (That use overlaps with ～にしては.)
+ex: 私としては、この案に賛成です。|わたしとしては、このあんにさんせいです。|As far as I'm concerned, I agree with this plan.
+ex: 会社としては、その要求は受け入れられない。|かいしゃとしては、そのようきゅうはうけいれられない。|As a company, we can't accept that demand.
+ex: 親としては、子どもに大学に行ってほしい。|おやとしては、こどもにだいがくにいってほしい。|As a parent, I want my child to go to university.
+q: 私＿＿、もう少し時間がほしいです。|As for me, I'd like a little more time.|としては|にとって|について|に対して
+q: 店長＿＿、売り上げが一番気になる。|As the manager, sales are what I care about most.|としては|にしても|からには|ところで
+
+= totomoni
+title: ～とともに
+meaning: together with; as (one changes, so does the other)
+form: Noun / dictionary form + とともに
+note: It means "together with someone": 家族とともに. With change it means "as": 時代とともに.
+note: It's a written ～と一緒に or ～につれて.
+ex: 家族とともに、新しい年を迎えた。|かぞくとともに、あたらしいとしをむかえた。|I welcomed the New Year together with my family.
+ex: 時代とともに、人々の考え方も変わる。|じだいとともに、ひとびとのかんがえかたもかわる。|As times change, people's ways of thinking change too.
+ex: 年をとるとともに、体力が落ちてきた。|としをとるとともに、たいりょくがおちてきた。|As I've got older, my stamina has dropped.
+q: 経済の発展＿＿、生活が便利になった。|As the economy developed, life became more convenient.|とともに|にとって|に対して|について
+q: 彼は仲間＿＿、新しい会社を作った。|He started a new company together with his friends.|とともに|として|によって|にかけて
+
+= naikotoniwa
+title: ～ないことには
+meaning: unless (you do), (you can't)
+form: ない-form + ことには (な-adjective / noun + でないことには)
+note: Without that first step, the next thing is impossible: 実際に見ないことには分からない.
+note: The second half is always negative: ～ない, 無理だ, できない.
+ex: 実際に使ってみないことには、良いかどうか分からない。|じっさいにつかってみないことには、よいかどうかわからない。|Unless you actually try it, you can't tell whether it's good.
+ex: 社長が来ないことには、会議が始められない。|しゃちょうがこないことには、かいぎがはじめられない。|We can't start the meeting unless the president comes.
+ex: 健康でないことには、何もできない。|けんこうでないことには、なにもできない。|Unless you're healthy, you can't do anything.
+q: 本人に聞かない＿＿、本当のことは分からない。|Unless we ask the person himself, we won't know the truth.|ことには|ことから|ことなく|ことに
+q: 練習しないことには、上手に＿＿。|Unless you practice, you won't get good.|ならない|なる|なろう|なれ
+
+= nagaramo
+title: ～ながら(も)
+meaning: although; while (contrast)
+form: ます-stem / ない-form / adjective / noun + ながら(も)
+note: Here ながら shows contrast, not two actions at once: 狭いながらも楽しい家.
+note: Common ones: 残念ながら, 知っていながら, 子どもながら.
+ex: 彼は知っていながら、何も言わなかった。|かれはしっていながら、なにもいわなかった。|Although he knew, he didn't say anything.
+ex: 狭いながらも、ここは住みやすい家だ。|せまいながらも、ここはすみやすいいえだ。|Although it's small, this is an easy house to live in.
+ex: 残念ながら、今回は参加できません。|ざんねんながら、こんかいはさんかできません。|Unfortunately, I can't take part this time.
+q: 体に悪いと分かってい＿＿、夜中に食べてしまう。|Although I know it's bad for me, I end up eating in the middle of the night.|ながら|つつある|ばかりに|あげく
+q: 小さい＿＿も、自分の店を持つことができた。|Although it's small, I was able to have my own shop.|ながら|ばかり|ほど|うちに
+
+= niatatte
+title: ～にあたって・～にあたり
+meaning: on the occasion of; when starting (formal)
+form: Dictionary form / noun + にあたって / にあたり
+note: Used for an important new start: 開店にあたって, 留学するにあたって.
+note: It's formal and common in speeches and greetings.
+ex: 新しい生活を始めるにあたって、目標を立てた。|あたらしいせいかつをはじめるにあたって、もくひょうをたてた。|As I start my new life, I've set goals.
+ex: 開会にあたり、一言ご挨拶申し上げます。|かいかいにあたり、ひとことごあいさつもうしあげます。|On the opening of this meeting, allow me to say a few words.
+ex: 留学するにあたって、両親と何度も話し合った。|りゅうがくするにあたって、りょうしんとなんどもはなしあった。|Before going to study abroad, I talked it over with my parents many times.
+q: 卒業＿＿、先生方にお礼を申し上げます。|On the occasion of our graduation, we'd like to thank our teachers.|にあたって|について|において|にとって
+q: 会社を作る＿＿、多くの準備が必要だ。|When starting a company, a lot of preparation is needed.|にあたり|に限り|に比べ|に代わり
+
+= nioite
+title: ～において・～における
+meaning: in; at (a place, field or time; formal)
+form: Noun + において / における + noun
+note: A written で for where or in what field something happens: 会議室において, 教育における問題.
+note: における joins two nouns: 日本における外国人の生活.
+ex: 入学式は体育館において行われます。|にゅうがくしきはたいいくかんにおいておこなわれます。|The entrance ceremony will be held in the gym.
+ex: 現代社会において、インターネットは欠かせない。|げんだいしゃかいにおいて、インターネットはかかせない。|In modern society, the internet is indispensable.
+ex: 子どもの教育における親の役割は大きい。|こどものきょういくにおけるおやのやくわりはおおきい。|The role of parents in children's education is big.
+q: 卒業式は大ホール＿＿行われる。|The graduation ceremony will take place in the main hall.|において|にとって|に対して|について
+q: 日本＿＿外国人労働者の数は増えている。|The number of foreign workers in Japan is increasing.|における|に対する|にとって|による
+
+= ni-oujite
+title: ～に応じて・～に応じた
+meaning: according to; in response to
+form: Noun + に応じて / に応じた + noun
+note: Something changes to match each case: 年齢に応じて, 予算に応じたプラン.
+note: It also means "in response to a request": 要望に応じて.
+ex: 料金は距離に応じて変わります。|りょうきんはきょりにおうじてかわります。|The fare changes according to the distance.
+ex: 能力に応じた仕事を与える。|のうりょくにおうじたしごとをあたえる。|We give people work that matches their ability.
+ex: お客様の要望に応じて、メニューを変えています。|おきゃくさまのようぼうにおうじて、メニューをかえています。|We change the menu in response to customers' requests.
+q: 子どもの年齢＿＿、おもちゃを選ぶ。|We choose toys according to the child's age.|に応じて=におうじて|に対して|にとって|につれて
+q: 収入に＿＿生活をするべきだ。|You should live in a way that matches your income.|応じた=おうじた|反した|沿った|限った
+
+= ni-kakawarazu
+title: ～にかかわらず・～にかかわりなく
+meaning: regardless of; whether or not
+form: Noun + にかかわらず / verb dictionary form + ない-form + にかかわらず
+note: The result is the same whatever the condition: 年齢にかかわらず, 行く行かないにかかわらず.
+note: It goes with words that hold opposites or a range: 天候, 男女, 経験の有無.
+ex: 年齢にかかわらず、誰でも参加できます。|ねんれいにかかわらず、だれでもさんかできます。|Anyone can take part, regardless of age.
+ex: 天気にかかわらず、試合は行われる。|てんきにかかわらず、しあいはおこなわれる。|The match will be held whatever the weather.
+ex: 参加するしないにかかわらず、お返事をください。|さんかするしないにかかわらず、おへんじをください。|Please reply whether or not you'll attend.
+q: 経験の有無＿＿、応募することができます。|You can apply whether or not you have experience.|にかかわらず|にもかかわらず|に応じて|に沿って
+q: 男女＿＿、能力のある人を採用する。|We hire capable people regardless of gender.|にかかわらず|に限って|において|につき
+
+= nimo-kakawarazu
+title: ～にもかかわらず
+meaning: despite; even though
+form: Plain form + にもかかわらず (な-adjective / noun + である, or without だ)
+note: The result is the opposite of what you'd expect: 雨にもかかわらず, 努力したにもかかわらず.
+note: It's formal and often shows surprise or criticism.
+ex: 雨にもかかわらず、たくさんの人が集まった。|あめにもかかわらず、たくさんのひとがあつまった。|Despite the rain, a lot of people came.
+ex: 一生懸命勉強したにもかかわらず、試験に落ちた。|いっしょうけんめいべんきょうしたにもかかわらず、しけんにおちた。|Even though I studied really hard, I failed the exam.
+ex: 熱があるにもかかわらず、彼は会社に来た。|ねつがあるにもかかわらず、かれはかいしゃにきた。|Even though he had a fever, he came to work.
+q: 注意した＿＿、彼はまた同じミスをした。|Despite my warning, he made the same mistake again.|にもかかわらず|にかかわらず|に応じて|に沿って
+q: 休日＿＿、会社に行かなければならない。|Even though it's a holiday, I have to go to work.|にもかかわらず|に限らず|につき|とともに
+
+= ni-kawatte
+title: ～に代わって・～に代わり
+meaning: instead of; on behalf of
+form: Noun + に代わって / に代わり
+note: Someone or something takes the place of another: 社長に代わって (on behalf of the president).
+note: It's also used for a new thing replacing an old one: 人に代わってロボットが働く.
+ex: 社長に代わって、私がご挨拶いたします。|しゃちょうにかわって、わたしがごあいさついたします。|I'll give the greeting on behalf of the president.
+ex: 最近は手紙に代わって、メールを使う人が多い。|さいきんはてがみにかわって、メールをつかうひとがおおい。|These days many people use email instead of letters.
+ex: 病気の母に代わり、姉が料理を作った。|びょうきのははにかわり、あねがりょうりをつくった。|My sister cooked instead of my mother, who was ill.
+q: 部長＿＿、私が会議に出席します。|I'll attend the meeting on behalf of the department head.|に代わって=にかわって|に対して|にとって|について
+q: 人間＿＿、機械が作業をするようになった。|Machines have come to do the work instead of people.|に代わって=にかわって|に比べて|に加えて|に応じて
+
+= ni-kimatteiru
+title: ～に決まっている
+meaning: (it's) bound to be; certainly (speaker's conviction)
+form: Plain form + に決まっている (な-adjective / noun without だ)
+note: A strong, personal conviction, stronger than ～に違いない and more casual.
+note: In speech it's often ～に決まってる.
+ex: そんなに食べたら、太るに決まっている。|そんなにたべたら、ふとるにきまっている。|If you eat that much, you're bound to put on weight.
+ex: こんな時間に電話してくるのは、母に決まっている。|こんなじかんにでんわしてくるのは、ははにきまっている。|Anyone calling at this hour is bound to be my mother.
+ex: 練習しないで出たら、負けるに決まってるよ。|れんしゅうしないででたら、まけるにきまってるよ。|If you play without practicing, you're sure to lose.
+q: 寝ないで勉強したら、体を壊す＿＿。|If you study without sleeping, you're bound to ruin your health.|に決まっている=にきまっている|わけがない|はずがない|ことはない
+q: 子どもはお菓子のほうが好きに＿＿。|Kids are sure to like sweets better.|決まっている=きまっている|違いない|すぎない|ほかならない
+
+= ni-saishite
+title: ～に際して・～に際し
+meaning: on the occasion of; when (formal)
+form: Dictionary form / noun + に際して / に際し
+note: A formal "when" for an important or special event: 出発に際して, 契約に際し.
+note: It's close to ～にあたって; it's common in official notices.
+ex: 契約に際して、身分証明書をお持ちください。|けいやくにさいして、みぶんしょうめいしょをおもちください。|Please bring ID when signing the contract.
+ex: 出発に際し、注意事項をお伝えします。|しゅっぱつにさいし、ちゅういじこうをおつたえします。|Before departure, we'll tell you the points to note.
+ex: 入学に際して、必要な書類を準備した。|にゅうがくにさいして、ひつようなしょるいをじゅんびした。|I prepared the documents needed for enrolling.
+q: 引っ越し＿＿、いろいろな手続きが必要だ。|When moving house, various procedures are necessary.|に際して=にさいして|につれて|にかけて|にとって
+q: 試験の実施＿＿、注意事項を説明します。|In holding the exam, we'll explain the points to note.|に際し=にさいし|に比べ|に代わり|に反し
+
+= ni-sakidatte
+title: ～に先立って・～に先立ち
+meaning: before; prior to
+form: Noun / dictionary form + に先立って / に先立ち
+note: Something is done in preparation, before an important event: 開会に先立って.
+note: It's formal; in speech use ～の前に.
+ex: 試合に先立って、開会式が行われた。|しあいにさきだって、かいかいしきがおこなわれた。|An opening ceremony was held before the match.
+ex: 新製品の発売に先立ち、記者会見が開かれた。|しんせいひんのはつばいにさきだち、きしゃかいけんがひらかれた。|A press conference was held prior to the release of the new product.
+ex: 工事を始めるに先立って、住民に説明した。|こうじをはじめるにさきだって、じゅうみんにせつめいした。|Before starting the construction, they explained it to the residents.
+q: 映画の公開＿＿、試写会が行われた。|A preview screening was held before the film's release.|に先立って=にさきだって|に沿って|に反して|に応じて
+q: 出発に＿＿、荷物を確認してください。|Please check your luggage before departure.|先立ち=さきだち|際し|応じ|限り
+
+= ni-sotte
+title: ～に沿って・～に沿った
+meaning: along; in line with; following
+form: Noun + に沿って / に沿った + noun
+note: Literally "along" a road or river: 川に沿って歩く.
+note: Figuratively, it means "following a plan or wish": 計画に沿って, ご希望に沿った.
+ex: 川に沿って、桜の木が並んでいる。|かわにそって、さくらのきがならんでいる。|Cherry trees line the river.
+ex: このマニュアルに沿って作業してください。|このマニュアルにそってさぎょうしてください。|Please work according to this manual.
+ex: お客様の希望に沿ったプランをご用意します。|おきゃくさまのきぼうにそったプランをごよういします。|We'll prepare a plan in line with the customer's wishes.
+q: 計画＿＿、工事が進められている。|The construction is going ahead according to plan.|に沿って=にそって|に反して|に限って|に際して
+q: 道に＿＿、店が並んでいる。|Shops line the road.|沿って=そって|対して|代わって|基づいて
+
+= nitsuki
+title: ～につき
+meaning: per; due to (on notices)
+form: Noun + につき
+note: As "per": 一人につき三枚 (three per person). On signs it means "because of": 工事中につき.
+note: The "because" use is formal and common in shop notices: 本日は定休日につき.
+ex: 参加費は一人につき千円です。|さんかひはひとりにつきせんえんです。|The fee is 1,000 yen per person.
+ex: 工事中につき、通行止めです。|こうじちゅうにつき、つうこうどめです。|The road is closed because of construction.
+ex: 本日は定休日につき、お休みさせていただきます。|ほんじつはていきゅうびにつき、おやすみさせていただきます。|We're closed today as it's our regular holiday.
+q: 商品は一人＿＿二個までです。|Items are limited to two per person.|につき|にとって|にかけて|において
+q: 準備中＿＿、しばらくお待ちください。|We're getting ready, so please wait a moment.|につき|にわたり|にかけ|に際し
+
+= nitsuke
+title: ～につけ(て)
+meaning: whenever; every time (a feeling comes)
+form: Dictionary form + につけ(て)
+note: Every time you see or hear it, a feeling comes back: この写真を見るにつけ.
+note: 何かにつけて means "at every opportunity".
+ex: この写真を見るにつけ、昔のことを思い出す。|このしゃしんをみるにつけ、むかしのことをおもいだす。|Whenever I look at this photo, I remember the old days.
+ex: 彼女の話を聞くにつけて、自分は幸せだと思う。|かのじょのはなしをきくにつけて、じぶんはしあわせだとおもう。|Every time I hear her story, I think how lucky I am.
+ex: 母は何かにつけて、私のことを心配する。|はははなにかにつけて、わたしのことをしんぱいする。|My mother worries about me at every opportunity.
+q: そのニュースを聞く＿＿、悲しくなる。|Every time I hear that news, I feel sad.|につけ|につき|にとって|について
+q: 父は何か＿＿文句を言う。|My father complains about every little thing.|につけて|にとって|に対して|について
+
+= nihokanaranai
+title: ～にほかならない
+meaning: is nothing but; is none other than
+form: Noun + にほかならない / ～から(だ) + にほかならない
+note: It says firmly that this, and nothing else, is the reason or the truth: 努力の結果にほかならない.
+note: It's written and formal.
+ex: 彼の成功は、毎日の努力の結果にほかならない。|かれのせいこうは、まいにちのどりょくのけっかにほかならない。|His success is nothing but the result of his daily effort.
+ex: 親が厳しいのは、子どもを愛しているからにほかならない。|おやがきびしいのは、こどもをあいしているからにほかならない。|Parents are strict for no other reason than that they love their children.
+ex: これは時間の無駄にほかならない。|これはじかんのむだにほかならない。|This is nothing but a waste of time.
+q: 合格できたのは、先生のおかげ＿＿。|That I passed is entirely thanks to my teacher.|にほかならない|にすぎない|にかかわらず|にかぎらない
+q: 彼が怒ったのは、君を心配しているから＿＿。|He got angry for no other reason than that he's worried about you.|にほかならない|に限らない|にあたらない|に関わらない
+
+= ni-hanshite
+title: ～に反して・～に反する
+meaning: contrary to; against
+form: Noun + に反して / に反する + noun / に反した + noun
+note: The result goes against an expectation or a rule: 予想に反して, 規則に反する.
+note: Typical nouns: 予想, 期待, 意志, 法律, 規則.
+ex: 予想に反して、試合は負けてしまった。|よそうにはんして、しあいはまけてしまった。|Contrary to expectations, we lost the match.
+ex: 親の期待に反して、彼は大学に行かなかった。|おやのきたいにはんして、かれはだいがくにいかなかった。|Against his parents' hopes, he didn't go to university.
+ex: それは法律に反する行為だ。|それはほうりつにはんするこういだ。|That's an act against the law.
+q: 天気予報＿＿、今日は一日中晴れていた。|Contrary to the weather forecast, it was sunny all day today.|に反して=にはんして|に沿って|に応じて|に基づいて
+q: 規則に＿＿ことをしてはいけない。|You mustn't do anything against the rules.|反する=はんする|沿う|応じる|伴う
+
+= niwatatte
+title: ～にわたって・～にわたる
+meaning: over (a period or area); throughout
+form: Noun + にわたって / にわたり / にわたる + noun
+note: It stresses how long or how wide something is: 三日間にわたって, 全国にわたる.
+note: It goes with spans of time, places, or numbers of things: 十年, 広い範囲, 五回.
+ex: 会議は三日間にわたって行われた。|かいぎはみっかかんにわたっておこなわれた。|The conference was held over three days.
+ex: 台風で、広い範囲にわたって停電した。|たいふうで、ひろいはんいにわたってていでんした。|Because of the typhoon, there were power cuts over a wide area.
+ex: 彼は十年にわたる研究の結果を発表した。|かれはじゅうねんにわたるけんきゅうのけっかをはっぴょうした。|He announced the results of his ten years of research.
+q: 工事は半年＿＿続く予定だ。|The construction is planned to continue over half a year.|にわたって|にかけて|において|につけて
+q: 全国＿＿調査が行われた。|A survey covering the whole country was conducted.|にわたる|に対する|による|に関する
+
+= ni-motozuite
+title: ～に基づいて・～に基づく
+meaning: based on
+form: Noun + に基づいて / に基づき / に基づく + noun / に基づいた + noun
+note: Something is decided or made with this as its base: 調査に基づいて, 事実に基づいた話.
+note: It's close to ～をもとに, but more formal and stressing rules, data or facts.
+ex: この映画は事実に基づいて作られた。|このえいがはじじつにもとづいてつくられた。|This film was made based on real events.
+ex: アンケートの結果に基づき、商品を改良した。|アンケートのけっかにもとづき、しょうひんをかいりょうした。|We improved the product based on the survey results.
+ex: 法律に基づいた判断をする。|ほうりつにもとづいたはんだんをする。|We make decisions based on the law.
+q: 調査の結果＿＿、新しい計画を立てた。|We drew up a new plan based on the results of the survey.|に基づいて=にもとづいて|に反して|に代わって|に先立って
+q: 経験に＿＿意見を述べる。|I'll give my opinion based on experience.|基づいた=もとづいた|反した|際した|代わった
+
+= no-motode
+title: ～のもとで・～のもとに
+meaning: under (guidance, conditions)
+form: Noun + のもとで / のもとに
+note: Under someone's guidance or protection: 先生のもとで学ぶ.
+note: のもとに also appears with conditions or names: 法の下に, 約束のもとに.
+ex: 有名な先生のもとで、ピアノを学んだ。|ゆうめいなせんせいのもとで、ピアノをまなんだ。|I studied piano under a famous teacher.
+ex: 両親のもとを離れて、一人暮らしを始めた。|りょうしんのもとをはなれて、ひとりぐらしをはじめた。|I left my parents' home and started living alone.
+ex: 厳しい条件のもとで、実験が行われた。|きびしいじょうけんのもとで、じっけんがおこなわれた。|The experiment was carried out under strict conditions.
+q: 彼は優しい祖母の＿＿育った。|He grew up in the care of his kind grandmother.|もとで|うえで|ことで|ところで
+q: 新しい監督の＿＿、チームは強くなった。|Under the new manager, the team became stronger.|もとで|うちに|ために|ほかに
+
+= nukide
+title: ～抜きで・～抜きに・～抜きの
+meaning: without; leaving out
+form: Noun + 抜きで / 抜きに / 抜きの + noun
+note: Something that's usually there is left out: 朝ご飯抜きで, わさび抜き.
+note: ～抜きには～ない means "without it, impossible": 彼の協力抜きには成功しなかった.
+ex: 今朝は時間がなくて、朝ご飯抜きで出かけた。|けさはじかんがなくて、あさごはんぬきででかけた。|I had no time this morning, so I went out without breakfast.
+ex: すしをわさび抜きでお願いします。|すしをわさびぬきでおねがいします。|Sushi without wasabi, please.
+ex: 冗談抜きで、本当に大変だったんだ。|じょうだんぬきで、ほんとうにたいへんだったんだ。|Joking aside, it was really tough.
+q: 彼の協力＿＿には、この計画は成功しなかった。|Without his cooperation, this plan wouldn't have succeeded.|抜き=ぬき|以外|次第|際
+q: 堅い話は＿＿にして、楽しく飲みましょう。|Let's drop the serious talk and enjoy our drinks.|抜き=ぬき|最中|以上|末
+
+= nuku
+title: ～抜く
+meaning: (do) to the end; (do) thoroughly
+form: ます-stem + 抜く
+note: You do something completely, all the way, despite difficulty: 走り抜く, 考え抜く.
+note: It also means "extremely": 困り抜く (be at one's wits' end).
+ex: 彼は最後まで走り抜いた。|かれはさいごまではしりぬいた。|He ran all the way to the end.
+ex: 考え抜いた末に、この答えを出した。|かんがえぬいたすえに、このこたえをだした。|I came to this answer after thinking it through thoroughly.
+ex: 一度決めたことは、最後までやり抜くべきだ。|いちどきめたことは、さいごまでやりぬくべきだ。|Once you've decided on something, you should see it through to the end.
+q: どんなに苦しくても、最後まで戦い＿＿。|However hard it gets, I'll fight to the very end.|抜く=ぬく|かける|かねる|始める
+q: 彼は悩み＿＿末に、会社を辞めた。|After agonizing over it thoroughly, he quit the company.|抜いた=ぬいた|かけた|きった|続けた
+
+= bakarika
+title: ～ばかりか・～ばかりでなく
+meaning: not only... but also
+form: Plain form + ばかりか (な-adjective + な / noun)
+note: It adds a second, often more surprising point: 漢字ばかりか、ひらがなも書けない.
+note: The second half usually has も or まで.
+ex: 彼は英語ばかりか、中国語も話せる。|かれはえいごばかりか、ちゅうごくごもはなせる。|Not only can he speak English, he can speak Chinese too.
+ex: 財布を落としたばかりか、携帯まで失くした。|さいふをおとしたばかりか、けいたいまでなくした。|Not only did I drop my wallet, I lost my phone too.
+ex: この店は安いばかりか、サービスもいい。|このみせはやすいばかりか、サービスもいい。|This shop is not only cheap but has good service too.
+q: 彼は宿題をしない＿＿、授業中に寝ている。|Not only does he not do his homework, he sleeps in class.|ばかりか|ばかりに|どころではなく|ものの
+q: 雨＿＿、雷まで鳴り出した。|Not only was it raining, but thunder started too.|ばかりか|ばかりに|ところか|ものか
+
+= bakarini
+title: ～ばかりに
+meaning: just because; only because (and that caused trouble)
+form: Plain form + ばかりに (な-adjective + な / noun + である)
+note: One small cause led to a bad result, and the speaker regrets it: 寝坊したばかりに.
+note: ～たいばかりに means "just because one wanted to": 会いたいばかりに.
+ex: 一回寝坊したばかりに、大事な試験を受けられなかった。|いっかいねぼうしたばかりに、だいじなしけんをうけられなかった。|Just because I overslept once, I couldn't take an important exam.
+ex: お金がないばかりに、大学をあきらめた。|おかねがないばかりに、だいがくをあきらめた。|Just because I had no money, I gave up on university.
+ex: 彼女に会いたいばかりに、毎日その店に通った。|かのじょにあいたいばかりに、まいにちそのみせにかよった。|Just because he wanted to see her, he went to that shop every day.
+q: 一言余計なことを言った＿＿、彼女を怒らせてしまった。|Just because I said one word too many, I made her angry.|ばかりに|ばかりか|だけあって|からには
+q: 英語ができない＿＿、その仕事に選ばれなかった。|Just because I can't speak English, I wasn't chosen for that job.|ばかりに|ものの|あまり|上に
+
+= wa-tomokaku
+title: ～はともかく(として)
+meaning: setting aside; regardless of (A), (B is what matters)
+form: Noun + はともかく(として)
+note: A is not important right now; the speaker focuses on B: 値段はともかく, 味はいい.
+note: ～かどうかはともかく is common: 勝てるかどうかはともかく.
+ex: 値段はともかく、味はとてもいい。|ねだんはともかく、あじはとてもいい。|Price aside, the taste is very good.
+ex: 結果はともかく、最後までよく頑張った。|けっかはともかく、さいごまでよくがんばった。|Never mind the result, you did well to keep going to the end.
+ex: 冗談はともかくとして、本題に入りましょう。|じょうだんはともかくとして、ほんだいにはいりましょう。|Jokes aside, let's get to the main topic.
+q: 見た目＿＿、この料理はおいしい。|Appearance aside, this dish is delicious.|はともかく|はもとより|はもちろん|にしては
+q: 勝てるかどうか＿＿、全力を出そう。|Whether we can win or not, let's give it our all.|はともかく|に限らず|にもかかわらず|ばかりか
+
+= wa-motoyori
+title: ～はもとより
+meaning: not to mention; of course (and also)
+form: Noun + はもとより
+note: A formal ～はもちろん: the first is obvious, and the second is also true.
+note: The second half usually has も.
+ex: この店は、味はもとより、サービスも素晴らしい。|このみせは、あじはもとより、サービスもすばらしい。|This restaurant has wonderful service, not to mention the food.
+ex: 子どもはもとより、大人もこのゲームに夢中だ。|こどもはもとより、おとなもこのゲームにむちゅうだ。|Adults, not to mention children, are crazy about this game.
+ex: 国内はもとより、海外でも人気がある。|こくないはもとより、かいがいでもにんきがある。|It's popular overseas, let alone at home.
+q: 彼女は英語＿＿、フランス語も話せる。|She speaks French, not to mention English.|はもとより|はともかく|にしては|に限って
+q: 平日＿＿、週末も働いている。|I work at weekends, let alone on weekdays.|はもとより|はさておき|にかけて|ばかりに
+
+= hokanai
+title: ～ほかない・～よりほかない
+meaning: have no choice but to; can only
+form: Dictionary form + ほかない / よりほかない / ほかはない
+note: There's no other way, so you must accept it: 待つほかない.
+note: It's a more written ～しかない.
+ex: 電車が止まっているので、歩いて帰るほかない。|でんしゃがとまっているので、あるいてかえるほかない。|The trains have stopped, so I have no choice but to walk home.
+ex: 誰も手伝ってくれないなら、自分でやるほかない。|だれもてつだってくれないなら、じぶんでやるほかない。|If nobody will help, I'll just have to do it myself.
+ex: 今はただ、結果を待つよりほかない。|いまはただ、けっかをまつよりほかない。|For now, all we can do is wait for the results.
+q: 終電に乗り遅れたので、タクシーで帰る＿＿。|I missed the last train, so I have no choice but to go home by taxi.|ほかない|わけがない|はずがない|ことはない
+q: 自分で決めたことだから、頑張るより＿＿はない。|I decided it myself, so I've got no choice but to work hard.|ほか|まま|まで|ほど
+
+= mai
+title: ～まい
+meaning: won't (ever); probably won't
+form: Dictionary form + まい (する → するまい・すまい / くる → くるまい・こまい)
+note: A written way to say ～ないつもりだ (strong will) or ～ないだろう (guess).
+note: ～まいと思う means "be determined not to": 二度と行くまいと思った.
+ex: もう二度とあの店には行くまい。|もうにどとあのみせにはいくまい。|I'll never go to that shop again.
+ex: 彼はそんなことはしまい。|かれはそんなことはしまい。|He probably won't do something like that.
+ex: 同じ失敗は繰り返すまいと心に決めた。|おなじしっぱいはくりかえすまいとこころにきめた。|I made up my mind never to repeat the same mistake.
+q: 心配をかける＿＿と、何も言わなかった。|I said nothing so as not to worry anyone.|まい|よう|べき|はず
+q: こんな高い店にはもう来る＿＿。|I'll never come to such an expensive restaurant again.|まい|べし|そう|らしい
+
+= mo-kamawazu
+title: ～もかまわず
+meaning: without caring about; regardless of (others)
+form: Noun / plain form + の + もかまわず
+note: Someone does something without paying attention to what normally matters: 人目もかまわず.
+note: It's often critical of the behavior.
+ex: 彼女は人目もかまわず、大声で泣いた。|かのじょはひとめもかまわず、おおごえでないた。|She cried loudly without caring who was watching.
+ex: 服がぬれるのもかまわず、雨の中を走った。|ふくがぬれるのもかまわず、あめのなかをはしった。|I ran through the rain without caring that my clothes got wet.
+ex: 彼は夜中なのもかまわず、電話をかけてきた。|かれはよなかなのもかまわず、でんわをかけてきた。|He phoned me without caring that it was the middle of the night.
+q: 子どもは服が汚れるの＿＿、どろの中で遊んでいる。|The children are playing in the mud without caring that their clothes are getting dirty.|もかまわず|にかかわらず|はともかく|ばかりか
+q: 周りの迷惑＿＿、大きな声で話す人がいる。|Some people talk loudly without caring about bothering those around them.|もかまわず|に応じて|に沿って|はもとより
+
+= monodakara
+title: ～もの(だ)から・～もんだから
+meaning: because (excuse or explanation)
+form: Plain form + ものだから (な-adjective + な / noun + な)
+note: It gives a personal reason, often as an excuse: 電車が遅れたものですから.
+note: In speech it's もんだから; it isn't used with orders or requests in the second half.
+ex: 道が込んでいたものですから、遅れてしまいました。|みちがこんでいたものですから、おくれてしまいました。|The roads were busy, so I'm afraid I was late.
+ex: あまりに安かったものだから、三つも買ってしまった。|あまりにやすかったものだから、みっつもかってしまった。|It was so cheap that I ended up buying three.
+ex: 子どもが熱を出したもんだから、今日は休みます。|こどもがねつをだしたもんだから、きょうはやすみます。|My child has a fever, so I'm taking today off.
+q: 目覚まし時計が鳴らなかった＿＿、寝坊してしまいました。|My alarm clock didn't go off, so I overslept.|ものですから|ものの|ものなら|ものか
+q: 急いでいた＿＿、宿題を忘れてしまった。|I was in a hurry, so I forgot my homework.|ものだから|ものがある|ものなら|ものの
+
+= monogaaru
+title: ～ものがある
+meaning: there is something (about it); it really is
+form: Dictionary form / adjective + ものがある
+note: The speaker feels something strongly about a thing: 彼の歌には人を感動させるものがある.
+note: It's a way of praising or judging that sounds deep and thoughtful.
+ex: 彼の演奏には、人の心を動かすものがある。|かれのえんそうには、ひとのこころをうごかすものがある。|There's something in his playing that moves people's hearts.
+ex: 一人で外国に住むのは、寂しいものがある。|ひとりでがいこくにすむのは、さびしいものがある。|There's something lonely about living abroad on your own.
+ex: この絵の色使いには、驚くべきものがある。|このえのいろづかいには、おどろくべきものがある。|The use of color in this painting is truly remarkable.
+q: 彼女の才能には、すばらしい＿＿がある。|There's something wonderful about her talent.|もの|こと|わけ|はず
+q: 毎日同じ仕事ばかりでは、つらい＿＿。|Doing the same work every day really is tough.|ものがある|ことがある|わけがある|はずがある
+
+= mononara
+title: ～ものなら
+meaning: if (I) could; if (you) dare
+form: Potential form + ものなら / volitional form + ものなら
+note: With the potential form it's about a wish that's hard to get: できるものなら (if only I could).
+note: With the volitional it warns of a bad result: 遅刻しようものなら (if you dare be late).
+ex: できるものなら、子どもの頃に戻りたい。|できるものなら、こどものころにもどりたい。|If only I could, I'd go back to my childhood.
+ex: 行けるものなら、今すぐ行きたい。|いけるものなら、いますぐいきたい。|If I could go, I'd go right now.
+ex: あの先生の授業に遅刻しようものなら、大変なことになる。|あのせんせいのじゅぎょうにちこくしようものなら、たいへんなことになる。|If you dare be late for that teacher's class, you'll be in big trouble.
+q: 休める＿＿、一週間ぐらい休みたい。|If only I could take time off, I'd like about a week.|ものなら|ものの|ものだから|ものか
+q: やれる＿＿やってみろ。|Do it if you think you can.|ものなら|ものの|ものか|もので
+
+= monono
+title: ～ものの
+meaning: although; but (it didn't go as hoped)
+form: Plain form + ものの (な-adjective + な・である / noun + である)
+note: It admits a fact, but what follows is different from what you'd expect: 買ったものの使っていない.
+note: It's a bit formal; the speaker often feels some regret.
+ex: 運動靴を買ったものの、一度もはいていない。|うんどうぐつをかったものの、いちどもはいていない。|I bought running shoes, but I haven't worn them once.
+ex: 大学は卒業したものの、仕事が見つからない。|だいがくはそつぎょうしたものの、しごとがみつからない。|I graduated from university, but I can't find a job.
+ex: 頭では分かっているものの、なかなか実行できない。|あたまではわかっているものの、なかなかじっこうできない。|I understand it in my head, but I can hardly put it into practice.
+q: 引き受けた＿＿、自信がない。|I took it on, but I'm not confident.|ものの|ものなら|ものだから|ものか
+q: 説明書を読んだ＿＿、使い方がよく分からない。|I read the manual, but I still don't really understand how to use it.|ものの|ものがある|ものなら|もので
+
+= wo-megutte
+title: ～をめぐって・～をめぐる
+meaning: over; concerning (an issue people argue about)
+form: Noun + をめぐって / をめぐる + noun
+note: Many people discuss, argue or fight about this topic: 遺産をめぐって, 新しい空港をめぐる問題.
+note: It's used with debates, conflicts and opinions, not with simple facts.
+ex: 新しい道路の建設をめぐって、住民の意見が分かれている。|あたらしいどうろのけんせつをめぐって、じゅうみんのいけんがわかれている。|Residents' opinions are divided over the building of the new road.
+ex: 親の遺産をめぐって、兄弟がけんかした。|おやのいさんをめぐって、きょうだいがけんかした。|The brothers quarreled over their parents' inheritance.
+ex: 環境問題をめぐる議論が続いている。|かんきょうもんだいをめぐるぎろんがつづいている。|The debate over environmental problems continues.
+q: 会社の将来＿＿、話し合いが行われた。|Talks were held about the company's future.|をめぐって|を通じて|を中心に|を問わず
+q: その事件を＿＿裁判は十年続いた。|The trial over that case went on for ten years.|めぐる|通す|問う|込める
+
+= wo-towazu
+title: ～を問わず
+meaning: regardless of; no matter
+form: Noun + を問わず
+note: The thing named makes no difference: 年齢を問わず, 経験を問わず, 昼夜を問わず.
+note: It often follows pairs of opposites: 男女を問わず, 国の内外を問わず.
+ex: このスポーツは年齢を問わず楽しめる。|このスポーツはねんれいをとわずたのしめる。|People of any age can enjoy this sport.
+ex: 経験を問わず、やる気のある人を募集しています。|けいけんをとわず、やるきのあるひとをぼしゅうしています。|We're looking for motivated people, with or without experience.
+ex: 彼は昼夜を問わず働いている。|かれはちゅうやをとわずはたらいている。|He works day and night.
+q: 男女＿＿、誰でも応募できます。|Anyone can apply, whether male or female.|を問わず=をとわず|をめぐって|を除いて|を中心に
+q: この店は季節を＿＿混んでいる。|This shop is crowded whatever the season.|問わず=とわず|除き|通じて|めぐり
+
+= wo-chuushinni
+title: ～を中心に(して)・～を中心とした
+meaning: centering on; mainly around
+form: Noun + を中心に(して) / を中心として / を中心とした + noun
+note: Something spreads or is organized around a center: 東京を中心に, 若者を中心とした.
+note: It can be a place, a person or a topic.
+ex: 台風は関東地方を中心に大きな被害を出した。|たいふうはかんとうちほうをちゅうしんにおおきなひがいをだした。|The typhoon did a lot of damage, mainly in the Kanto region.
+ex: この雑誌は若い女性を中心に人気がある。|このざっしはわかいじょせいをちゅうしんににんきがある。|This magazine is popular, mainly among young women.
+ex: 彼を中心にして、新しいチームが作られた。|かれをちゅうしんにして、あたらしいチームがつくられた。|A new team was formed around him.
+q: 今日は文法＿＿復習しましょう。|Today let's review, focusing mainly on grammar.|を中心に=をちゅうしんに|を問わず|をめぐって|に代わって
+q: 駅を中心と＿＿町づくりが進んでいる。|Town planning centered on the station is going ahead.|した|する|して|しよう
+
+= wo-nozoite
+title: ～を除いて・～を除き・～を除けば
+meaning: except (for); apart from
+form: Noun + を除いて / を除き / を除けば
+note: The named thing is the one exception: 日曜日を除いて, 一人を除いて.
+note: It's more written than ～以外: 一部を除き (with some exceptions).
+ex: 日曜日を除いて、毎日営業しています。|にちようびをのぞいて、まいにちえいぎょうしています。|We're open every day except Sunday.
+ex: 彼を除いて、全員が賛成した。|かれをのぞいて、ぜんいんがさんせいした。|Everyone agreed except him.
+ex: 雨の日を除けば、毎朝ジョギングをしている。|あめのひをのぞけば、まいあさジョギングをしている。|Apart from rainy days, I go jogging every morning.
+q: 一部の地域＿＿、明日は晴れるでしょう。|Except for some areas, it will probably be sunny tomorrow.|を除いて=をのぞいて|を問わず|をめぐって|を中心に
+q: 祝日を＿＿、午前九時から開いています。|We're open from 9 a.m., except on public holidays.|除き=のぞき|問わず|込めて|通じて
+
+= youdewa
+title: ～ようでは
+meaning: if (you're like that), (it's no good)
+form: Plain form + ようでは (な-adjective + な / noun + の)
+note: If this bad state continues, a bad result will follow: こんなミスをするようでは.
+note: The second half is negative: ～ない, 困る, 無理だ.
+ex: こんな簡単な問題ができないようでは、合格は無理だ。|こんなかんたんなもんだいができないようでは、ごうかくはむりだ。|If you can't do an easy problem like this, passing is out of the question.
+ex: 毎朝遅刻するようでは、仕事を任せられない。|まいあさちこくするようでは、しごとをまかせられない。|If you're late every morning, I can't trust you with the job.
+ex: そんなことで泣いているようでは、社会人になれないよ。|そんなことでないているようでは、しゃかいじんになれないよ。|If you cry over something like that, you'll never make it in the working world.
+q: 人の話を聞かない＿＿、いい先生にはなれない。|If you don't listen to people, you can't become a good teacher.|ようでは|ものなら|からには|ばかりに
+q: 少しの雨で休む＿＿では困る。|It's a problem if you take time off for a little rain.|よう|もの|はず|こと
+
+= kato-omouto
+title: ～かと思うと・～かと思ったら
+meaning: just when (I thought); no sooner... than
+form: た-form + かと思うと / かと思ったら
+note: Right after one thing, something else happens, often surprising: 晴れたかと思うと、また雨が降り出した.
+note: It describes what someone else or the weather does, not the speaker's own action.
+ex: 晴れたかと思うと、また雨が降り出した。|はれたかとおもうと、またあめがふりだした。|No sooner had it cleared up than it started to rain again.
+ex: 弟は帰ってきたかと思ったら、すぐまた出かけた。|おとうとはかえってきたかとおもったら、すぐまたでかけた。|Just when I thought my brother had come home, he went out again straight away.
+ex: 赤ちゃんは泣いていたかと思うと、もう笑っている。|あかちゃんはないていたかとおもうと、もうわらっている。|The baby was crying a moment ago, and now it's already laughing.
+q: 彼は座った＿＿、すぐ寝てしまった。|No sooner had he sat down than he fell asleep.|かと思うと=かとおもうと|ところで|ものの|あげく
+q: 静かになった＿＿、また隣の部屋がうるさくなった。|Just when it had gone quiet, the next room got noisy again.|かと思ったら=かとおもったら|からには|ばかりに|以上
+
+= ka-naika
+title: ～か～ないかのうちに
+meaning: as soon as; almost at the moment that
+form: Dictionary / た-form + か + ない-form + かのうちに
+note: The second thing happens almost at the same moment as the first: ベルが鳴るか鳴らないかのうちに.
+note: It's used for things that actually happened, not for wishes or orders.
+ex: ベルが鳴るか鳴らないかのうちに、学生たちは教室を飛び出した。|ベルがなるかならないかのうちに、がくせいたちはきょうしつをとびだした。|The bell had barely rung when the students rushed out of the classroom.
+ex: 横になるかならないかのうちに、眠ってしまった。|よこになるかならないかのうちに、ねむってしまった。|I fell asleep almost the moment I lay down.
+ex: 電車のドアが開くか開かないかのうちに、人が降りてきた。|でんしゃのドアがひらくかひらかないかのうちに、ひとがおりてきた。|People came out the moment the train doors began to open.
+q: 「いただきます」と言ったか言わない＿＿、子どもは食べ始めた。|The child started eating almost before "itadakimasu" was out.|かのうちに|ばかりに|ところで|ものの
+q: 家に着くか着かないかの＿＿、雨が降り出した。|It started to rain just as I was getting home.|うちに|ために|たびに|ついでに
+
+= te-koso
+title: ～てこそ
+meaning: only by (doing); only when
+form: て-form + こそ
+note: Only after doing this do you get the real value: 自分でやってこそ分かる.
+note: The second half is something positive and meaningful.
+ex: 自分でやってみてこそ、その難しさが分かる。|じぶんでやってみてこそ、そのむずかしさがわかる。|Only by trying it yourself do you understand how hard it is.
+ex: 失敗を経験してこそ、人は強くなれる。|しっぱいをけいけんしてこそ、ひとはつよくなれる。|Only by experiencing failure can people become strong.
+ex: 健康であってこそ、仕事も楽しめる。|けんこうであってこそ、しごともたのしめる。|Only when you're healthy can you enjoy your work.
+q: 実際に住んで＿＿、その町の良さが分かる。|Only by actually living there do you understand what's good about a town.|こそ|だけ|まで|しか
+q: 協力し合って＿＿、本当のチームだ。|Only by cooperating are you a real team.|こそ|さえ|ほど|でも
+
+= nishitemo
+title: ～にしても・～にしろ・～にせよ
+meaning: even if; whether... or
+form: Plain form / noun + にしても / にしろ / にせよ
+note: Even granting that, the main point still stands: 冗談にしても, 言いすぎだ.
+note: ～にしろ～にしろ and ～にせよ～にせよ mean "whether A or B": 行くにしろ行かないにしろ.
+ex: 冗談にしても、それは言いすぎだ。|じょうだんにしても、それはいいすぎだ。|Even if it's a joke, that's going too far.
+ex: 行くにしろ行かないにしろ、早く連絡してください。|いくにしろいかないにしろ、はやくれんらくしてください。|Whether you go or not, please let me know soon.
+ex: どんな理由があるにせよ、暴力はいけない。|どんなりゆうがあるにせよ、ぼうりょくはいけない。|Whatever the reason, violence is wrong.
+q: 忙しい＿＿、電話ぐらいはできるだろう。|Even if you're busy, you could at least call.|にしても|にしては|にとって|につけ
+q: 賛成する＿＿反対するにしろ、理由を言ってください。|Whether you agree or disagree, please give your reasons.|にしろ|にしたら|につき|によって
+
+= wa-sateoki
+title: ～はさておき
+meaning: setting aside; leaving (A) aside for now
+form: Noun + はさておき
+note: The speaker puts one topic aside to talk about another: 冗談はさておき, それはさておき.
+note: それはさておき is a common way to change the topic.
+ex: 冗談はさておき、そろそろ仕事を始めよう。|じょうだんはさておき、そろそろしごとをはじめよう。|Joking aside, let's get down to work.
+ex: 費用の問題はさておき、まず計画を立てましょう。|ひようのもんだいはさておき、まずけいかくをたてましょう。|Leaving the cost aside, let's make a plan first.
+ex: それはさておき、昨日の話の続きですが。|それはさておき、きのうのはなしのつづきですが。|Anyway, to continue what we were talking about yesterday...
+q: 細かい点＿＿、全体の方向を決めよう。|Let's leave the details aside and decide on the overall direction.|はさておき|はもとより|はもちろん|に限って
+q: それは＿＿、お昼ご飯はどうする？|Anyway, what shall we do for lunch?|さておき|もとより|ともかく|ところで
+
+= mo-ba-mo
+title: ～も～ば～も
+meaning: both... and; neither... nor
+form: Noun + も + ば-form + noun + も
+note: It lists two similar points: 頭もよければ性格もいい.
+note: With negatives it means "neither... nor": お金もなければ時間もない.
+ex: 彼女は頭もよければ、性格もいい。|かのじょはあたまもよければ、せいかくもいい。|She's both smart and good-natured.
+ex: 今の私には、お金もなければ時間もない。|いまのわたしには、おかねもなければじかんもない。|Right now I have neither money nor time.
+ex: 人生には、いい時もあれば悪い時もある。|じんせいには、いいときもあればわるいときもある。|In life there are good times and bad times.
+q: この町は駅も＿＿、店もたくさんある。|This town has a station close by and lots of shops.|近ければ=ちかければ|近いと|近くて|近いなら
+q: 彼は料理も＿＿掃除もしない。|He neither cooks nor cleans.|しなければ|しないと|しないで|しなくて
+
+= yara
+title: ～やら～やら
+meaning: and... and (among other things)
+form: Noun / dictionary form / adjective + やら + noun / dictionary form / adjective + やら
+note: It lists a few examples, often to say it was too much or confusing: 宿題やら試験やらで忙しい.
+note: With feelings it shows mixed emotions: 嬉しいやら恥ずかしいやら.
+ex: 宿題やら試験やらで、毎日忙しい。|しゅくだいやらしけんやらで、まいにちいそがしい。|What with homework and exams, I'm busy every day.
+ex: 賞をもらって、嬉しいやら恥ずかしいやら。|しょうをもらって、うれしいやらはずかしいやら。|Getting the prize made me happy and embarrassed at the same time.
+ex: 引っ越しの日は、掃除やら片付けやらで大変だった。|ひっこしのひは、そうじやらかたづけやらでたいへんだった。|Moving day was hard, with cleaning, tidying and so on.
+q: 旅行中は、財布をなくす＿＿道に迷うやらで大変だった。|During the trip it was hard, what with losing my wallet and getting lost.|やら|とか|なり|だの
+q: 会議の準備やら資料作り＿＿で、今週は忙しい。|What with meeting preparation and making materials, I'm busy this week.|やら|ほど|だけ|まで
+
+= towa
+title: ～とは
+meaning: (the meaning of) X is; to think that...!
+form: Noun + とは (definition) / plain form + とは (surprise)
+note: As a definition: 「改善」とは良くすることだ.
+note: As surprise: こんなに早く終わるとは思わなかった, まさか彼が犯人だとは.
+ex: 「携帯」とは携帯電話のことだ。|「けいたい」とはけいたいでんわのことだ。|"Keitai" means a mobile phone.
+ex: まさか彼が優勝するとは思わなかった。|まさかかれがゆうしょうするとはおもわなかった。|I never imagined he would win.
+ex: 一人で十キロも走るとは、すごいですね。|ひとりでじゅうキロもはしるとは、すごいですね。|To think you ran ten kilometers on your own: that's amazing.
+q: 「積極的」＿＿、自分から進んで行動することだ。|"Sekkyokuteki" means acting of your own accord.|とは|では|には|より
+q: こんなところで昔の友達に会う＿＿、驚いた。|I was surprised to run into an old friend in a place like this.|とは|なら|ほど|まで
+
+= zaruwoenai
+title: ～ざるを得ない
+meaning: have no choice but to; can't help (doing)
+form: ない-stem + ざるを得ない (する → せざるを得ない)
+note: You don't want to, but the situation forces you: 中止せざるを得ない.
+note: It can also mean "must admit": 彼の才能は認めざるを得ない.
+ex: 台風が来ているので、旅行は中止せざるを得ない。|たいふうがきているので、りょこうはちゅうしせざるをえない。|A typhoon is coming, so we have no choice but to cancel the trip.
+ex: 上司の命令なので、従わざるを得なかった。|じょうしのめいれいなので、したがわざるをえなかった。|It was my boss's order, so I had no choice but to obey.
+ex: 彼の努力は認めざるを得ない。|かれのどりょくはみとめざるをえない。|I have to admit his effort.
+q: 体調が悪いので、今日は休ま＿＿。|I'm not feeling well, so I have no choice but to take today off.|ざるを得ない=ざるをえない|ないわけがない|ずにはいない|ないではない
+q: 予算がないので、計画を変更せ＿＿を得ない。|There's no budget, so we have to change the plan.|ざる|ずに|ない|ぬ
+
+= nisuginai
+title: ～にすぎない
+meaning: is only; is nothing more than
+form: Plain form / noun + にすぎない
+note: It makes something sound small or unimportant: 一つの例にすぎない.
+note: It's often used to stay modest: 私は一社員にすぎません.
+ex: これは一つの例にすぎない。|これはひとつのれいにすぎない。|This is only one example.
+ex: 私はただの学生にすぎません。|わたしはただのがくせいにすぎません。|I'm nothing more than a student.
+ex: 噂は噂にすぎない。本当かどうか分からない。|うわさはうわさにすぎない。ほんとうかどうかわからない。|A rumor is only a rumor. We don't know whether it's true.
+q: 彼が言ったことは、言い訳＿＿。|What he said is nothing more than an excuse.|にすぎない|にほかならない|に決まっている|に違いない
+q: 合格者は受験者の一割＿＿。|Those who passed were only ten percent of those who sat the exam.|にすぎなかった|に限った|に沿った|に応じた
+
+= ni-souinai
+title: ～に相違ない
+meaning: must be; there's no doubt that (formal)
+form: Plain form + に相違ない (な-adjective / noun without だ)
+note: A written, formal ～に違いない.
+note: It's common in reports, novels and official documents: 上記の通り相違ありません.
+ex: これは彼の字に相違ない。|これはかれのじにそういない。|This must be his handwriting.
+ex: 犯人は内部の人間に相違ない。|はんにんはないぶのにんげんにそういない。|The culprit must be someone on the inside.
+ex: 彼の話は事実に相違ないと思われる。|かれのはなしはじじつにそういないとおもわれる。|It seems certain that his story is true.
+q: あの店の前の行列を見ると、人気の店に＿＿。|Looking at the queue outside, it must be a popular shop.|相違ない=そういない|過ぎない|限らない|ほかならない
+q: この計画は成功する＿＿ない。|There's no doubt this plan will succeed.|に相違=にそうい|に過ぎ|に限ら|にほかなら
+
+= nikoshitakotowanai
+title: ～に越したことはない
+meaning: it's best to; nothing beats
+form: Dictionary form / adjective / noun + に越したことはない
+note: It's naturally better if it's so, though it isn't essential: 早いに越したことはない.
+note: It often states common sense: 健康に越したことはない.
+ex: 準備は早いに越したことはない。|じゅんびははやいにこしたことはない。|It's best to get ready early.
+ex: 安くて品質がいいに越したことはない。|やすくてひんしつがいいにこしたことはない。|Nothing beats cheap and good quality.
+ex: 念のため、確認しておくに越したことはない。|ねんのため、かくにんしておくにこしたことはない。|It never hurts to check, just in case.
+q: 体は丈夫な＿＿。|There's nothing better than being healthy.|に越したことはない=にこしたことはない|にすぎない|ほかない|わけがない
+q: 貯金は多いに＿＿ことはない。|The more savings the better.|越した=こした|過ぎた|限った|決まった
+
+= neba
+title: ～ねばならない
+meaning: must; have to (written)
+form: ない-stem + ねばならない (する → せねばならない)
+note: An old, written ～なければならない; you see it in speeches and writing.
+note: ～ねば alone means ～なければ: 早く行かねば.
+ex: 約束は守らねばならない。|やくそくはまもらねばならない。|Promises must be kept.
+ex: 明日までにこの仕事を終わらせねばならない。|あしたまでにこのしごとをおわらせねばならない。|I have to finish this job by tomorrow.
+ex: 私たちは子どもたちの未来を考えねばならない。|わたしたちはこどもたちのみらいをかんがえねばならない。|We must think about our children's future.
+q: 人に迷惑をかけたら、謝ら＿＿ならない。|If you trouble others, you must apologize.|ねば|ずに|まい|ても
+q: この問題は早急に解決せ＿＿ならない。|This problem must be solved urgently.|ねば|ずに|ざる|ぬと
+
+= monoka
+title: ～ものか・～もんか
+meaning: as if (I would)!; certainly not
+form: Plain form + ものか (な-adjective + な / noun + な)
+note: A strong denial with feeling: 負けるものか (No way am I losing!).
+note: In speech it's もんか, and politely ものですか.
+ex: あんな店、二度と行くものか。|あんなみせ、にどといくものか。|As if I'd ever go to that shop again!
+ex: こんなことで負けるものか。|こんなことでまけるものか。|No way am I going to lose over something like this.
+ex: 彼の気持ちなんか、分かるもんか。|かれのきもちなんか、わかるもんか。|As if I could understand how he feels!
+q: あんな失礼な人と、結婚する＿＿。|As if I'd marry such a rude person!|ものか|ものだ|ことか|ことだ
+q: こんなに難しい試験に、合格できる＿＿。|As if I could pass such a hard exam!|もんか|もんだ|ことに|ことで
+
+= kurainara
+title: ～くらいなら・～ぐらいなら
+meaning: rather than (do that), (it would be better to)
+form: Dictionary form + くらいなら / ぐらいなら
+note: Something seems so bad that the alternative is better: 嘘をつくくらいなら、黙っていた方がいい.
+note: The second half is often ～ほうがいい or ～ほうがましだ.
+ex: 途中でやめるくらいなら、最初からやらないほうがいい。|とちゅうでやめるくらいなら、さいしょからやらないほうがいい。|Rather than quit halfway, it'd be better not to start at all.
+ex: あの人に頼むぐらいなら、自分でやる。|あのひとにたのむぐらいなら、じぶんでやる。|I'd rather do it myself than ask that person.
+ex: 満員電車に乗るくらいなら、歩いて行く。|まんいんでんしゃにのるくらいなら、あるいていく。|Rather than take a packed train, I'll walk.
+q: 後悔する＿＿、今言ったほうがいい。|Rather than regret it later, it's better to say it now.|くらいなら|ものなら|ほどなら|ばかりなら
+q: 毎日残業する＿＿、給料が安くてもいい。|I'd take lower pay rather than work overtime every day.|ぐらいなら|ばかりか|どころか|からには
+
+= ippouda
+title: ～一方だ
+meaning: keep (getting more and more)
+form: Dictionary form + 一方だ
+note: A change keeps going in one direction, often a bad one: 悪くなる一方だ.
+note: It goes with verbs of change: 増える, 減る, 上がる, 下がる, 悪化する.
+ex: 物価は上がる一方だ。|ぶっかはあがるいっぽうだ。|Prices just keep going up.
+ex: この町の人口は減る一方だ。|このまちのじんこうはへるいっぽうだ。|This town's population just keeps falling.
+ex: 雨は強くなる一方で、なかなか止まない。|あめはつよくなるいっぽうで、なかなかやまない。|The rain keeps getting heavier and shows no sign of stopping.
+q: 仕事が増える＿＿で、休む時間がない。|My work just keeps increasing, and I have no time to rest.|一方=いっぽう|ばかり|あまり|ところ
+q: 父の病気は悪くなる＿＿。|My father's illness keeps getting worse.|一方だ=いっぽうだ|ものだ|ことだ|わけだ
+
+= karaniwa
+title: ～からには
+meaning: now that; since (so must)
+form: Plain form + からには (な-adjective / noun + である)
+note: Since this is so, it's natural to go all the way: 引き受けたからには.
+note: The second half is a will, duty or strong opinion, like ～以上(は).
+ex: 試合に出るからには、勝ちたい。|しあいにでるからには、かちたい。|Since I'm playing in the match, I want to win.
+ex: 約束したからには、必ず守る。|やくそくしたからには、かならずまもる。|Now that I've promised, I'll keep my word for sure.
+ex: 日本に来たからには、日本語を上手に話せるようになりたい。|にほんにきたからには、にほんごをじょうずにはなせるようになりたい。|Now that I've come to Japan, I want to be able to speak Japanese well.
+q: 留学する＿＿、たくさんのことを学んでこよう。|Since I'm studying abroad, I'll learn lots of things.|からには|からこそ|からといって|からして
+q: やると決めた＿＿、最後までやるべきだ。|Once you've decided to do it, you should go through to the end.|からには|ものの|あげく|ばかりに
+
+= kaigaaru
+title: ～かいがある・～かいがない
+meaning: it's worth (the effort); it pays off
+form: た-form / noun + の + かいがある (がい after nouns: 生きがい)
+note: Effort brings a good result: 頑張ったかいがあった.
+note: かいがない means the effort was wasted: 待ったかいがなかった.
+ex: 一生懸命勉強したかいがあって、合格した。|いっしょうけんめいべんきょうしたかいがあって、ごうかくした。|All my hard study paid off and I passed.
+ex: 早起きしたかいがあって、きれいな日の出が見られた。|はやおきしたかいがあって、きれいなひのでがみられた。|Getting up early was worth it: I saw a beautiful sunrise.
+ex: 練習のかいもなく、試合に負けてしまった。|れんしゅうのかいもなく、しあいにまけてしまった。|Despite all the practice, we lost the match.
+q: 遠くまで来た＿＿があった。すばらしい景色だ。|It was worth coming all this way. What wonderful scenery.|かい|わけ|はず|もの
+q: 何時間も並んだかいが＿＿、売り切れていた。|All those hours in the queue were for nothing: it was sold out.|なく|あり|あって|ない
+
+= temiseru
+title: ～てみせる
+meaning: (I'll) show you; I'll definitely (do it)
+form: て-form + みせる
+note: A strong will to succeed, often said to others: 必ず合格してみせる.
+note: It can also mean "show how to do it": 先生がやってみせる.
+ex: 次の試合では、必ず勝ってみせる。|つぎのしあいでは、かならずかってみせる。|I'll win the next match, you'll see.
+ex: 今年こそ、十キロやせてみせる。|ことしこそ、じゅうキロやせてみせる。|This year I'm going to lose ten kilos, I swear.
+ex: 先生は生徒の前で、実験をやってみせた。|せんせいはせいとのまえで、じっけんをやってみせた。|The teacher did the experiment in front of the students to show them.
+q: 来年こそ、必ず大学に合格して＿＿。|Next year I'll pass the university entrance exam for sure, you'll see.|みせる|みる|おく|しまう
+q: 父は料理の作り方をやって＿＿くれた。|My father showed me how to cook by doing it.|みせて|あげて|みて|おいて
+
+= ni-tomonatte
+title: ～に伴って・～に伴う
+meaning: along with; as (a change brings another)
+form: Noun / dictionary form + に伴って / に伴い / に伴う + noun
+note: One change brings another with it: 人口の増加に伴って, 経済の発展に伴う問題.
+note: It's formal and common in news and reports.
+ex: 人口の増加に伴って、ゴミの問題が深刻になった。|じんこうのぞうかにともなって、ゴミのもんだいがしんこくになった。|As the population grew, the garbage problem became serious.
+ex: 台風の接近に伴い、風が強くなってきた。|たいふうのせっきんにともない、かぜがつよくなってきた。|As the typhoon approaches, the wind has been getting stronger.
+ex: 工事に伴う騒音に、住民は困っている。|こうじにともなうそうおんに、じゅうみんはこまっている。|Residents are troubled by the noise that comes with the construction.
+q: 気温の上昇＿＿、海の水も温かくなっている。|As temperatures rise, sea water is warming too.|に伴って=にともなって|に先立って|に代わって|に沿って
+q: 会社の移転に＿＿、私も引っ越すことになった。|With the company relocating, I've had to move as well.|伴い=ともない|際し|先立ち|代わり
+
+= niyottewa
+title: ～によっては
+meaning: depending on; in some (cases)
+form: Noun + によっては
+note: In some of the cases, something different happens: 場合によっては, 人によっては.
+note: It points to a possibility that applies only to some.
+ex: 場合によっては、料金が変わることがあります。|ばあいによっては、りょうきんがかわることがあります。|In some cases, the price may change.
+ex: 人によっては、この薬が合わないこともある。|ひとによっては、このくすりがあわないこともある。|For some people, this medicine may not suit them.
+ex: 国によっては、チップを払う習慣がある。|くにによっては、チップをはらうしゅうかんがある。|In some countries, there's a custom of tipping.
+q: 天気＿＿、試合が中止になることもある。|Depending on the weather, the match may be called off.|によっては|にとっては|については|に対しては
+q: 考え方に＿＿、この失敗はいい経験だ。|Depending on how you look at it, this failure is a good experience.|よっては|とっては|ついては|際しては
+
+= younimo
+title: ～ようにも～ない
+meaning: want to but can't; even if (I) tried, (I) couldn't
+form: Volitional form + にも + potential ない-form
+note: You'd like to do it, but circumstances make it impossible: 帰ろうにも帰れない.
+note: The same verb usually appears twice: 連絡しようにも連絡できない.
+ex: 終電がなくなって、帰ろうにも帰れない。|しゅうでんがなくなって、かえろうにもかえれない。|The last train has gone, so I couldn't go home even if I wanted to.
+ex: 電話番号が分からないので、連絡しようにもできない。|でんわばんごうがわからないので、れんらくしようにもできない。|I don't know the phone number, so I can't contact them even if I try.
+ex: 足が痛くて、歩こうにも歩けなかった。|あしがいたくて、あるこうにもあるけなかった。|My leg hurt so much I couldn't walk even if I tried.
+q: 熱があって、起き＿＿にも起きられない。|I have a fever, so I can't get up even if I try.|よう|ろう|たい|ない
+q: お金がなくて、買おうにも＿＿。|I have no money, so I can't buy it even if I want to.|買えない=かえない|買わない|買いたい|買うまい
+
+= toosu
+title: ～通す
+meaning: (do) through to the end; keep (doing)
+form: ます-stem + 通す (とおす)
+note: You keep doing something all the way without stopping: 最後まで走り通す, 一日中立ち通す.
+note: It can also mean "keep up a stance": 知らないと言い通す.
+ex: 彼はマラソンを最後まで走り通した。|かれはマラソンをさいごまではしりとおした。|He ran the marathon all the way to the end.
+ex: 一日中立ち通しで、足が痛い。|いちにちじゅうたちどおしで、あしがいたい。|My feet hurt from standing all day.
+ex: 彼女は最後まで自分の意見を言い通した。|かのじょはさいごまでじぶんのいけんをいいとおした。|She kept stating her opinion until the very end.
+q: この本は面白くて、一晩で読み＿＿。|This book was so interesting I read it straight through in one night.|通した=とおした|かけた|かねた|込んだ
+q: 彼は何を聞かれても、知らないと言い＿＿。|Whatever he was asked, he insisted he didn't know.|通した=とおした|出した|直した|合った
+
+= ni-kakawaru
+title: ～に関わる
+meaning: related to; affecting (something serious)
+form: Noun + に関わる
+note: It concerns something important like life, reputation or the future: 命に関わる, 将来に関わる.
+note: It shows the matter is serious.
+ex: これは命に関わる問題だ。|これはいのちにかかわるもんだいだ。|This is a matter of life and death.
+ex: そんなことをしたら、会社の信用に関わる。|そんなことをしたら、かいしゃのしんようにかかわる。|If you do that, it will affect the company's reputation.
+ex: 将来に関わる大事なことなので、よく考えたい。|しょうらいにかかわるだいじなことなので、よくかんがえたい。|It's important for my future, so I want to think it over carefully.
+q: 高い熱が続くのは、命に＿＿こともある。|A high fever that continues can even be life-threatening.|関わる=かかわる|沿う|際する|応じる
+q: この決定は社員全員の生活＿＿。|This decision affects the lives of all the employees.|に関わる=にかかわる|に限る|による|に対する

@@ -2,6 +2,7 @@ package io.github.realkhfan.kotoba.ui
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
@@ -250,6 +251,94 @@ class ScreensTest {
         compose.onRoot().captureRoboImage("src/test/screenshots/30-exam-reading.png")
         repeat(listening - reading) { compose.onNodeWithText("Next").performClick() }
         compose.onRoot().captureRoboImage("src/test/screenshots/31-exam-listening.png")
+    }
+
+    /** Every exam passed: the level card says so, and every level's lessons are open. */
+    private fun allPassed() = sample().apply {
+        io.github.realkhfan.kotoba.data.JLPT_LEVELS.forEachIndexed { i, level ->
+            recordExam(level, io.github.realkhfan.kotoba.data.ExamResult(now - (10 - i) * 24 * hour, true, listOf(55, 50, 48)))
+        }
+    }
+
+    @Test fun homeAllPassed() {
+        shot("33-home-all-passed") { HomeScreen(lib, allPassed(), now) {} }
+        compose.onNodeWithText("N2 passed · every level done").assertExists()
+        compose.onNodeWithText("Take the N2 exam", substring = true).assertDoesNotExist()
+    }
+
+    @Test fun examIntroN2() = shot("34-exam-n2-intro") { ExamScreen(2, lib, allPassed(), {}, { now }, 1L) }
+
+    /** Shows [content] with a speaker that counts what it plays. */
+    private fun show(played: MutableList<String?> = mutableListOf(), content: @Composable () -> Unit) {
+        val speaker = object : Speaker {
+            override fun has(key: String?) = key != null
+            override fun play(key: String?) { played += key }
+        }
+        compose.setContent { KotobaTheme { androidx.compose.runtime.CompositionLocalProvider(LocalSpeaker provides speaker) { content() } } }
+    }
+
+    @Test fun timeRunningOutWithTheFinishDialogOpenScoresOnce() {
+        var t = now
+        val progress = Progress(null)
+        val qs = io.github.realkhfan.kotoba.data.Exam.make(lib, 2, Random(1L))
+        show { ExamScreen(2, lib, progress, {}, { t }, 1L) }
+        compose.onNodeWithText("Start the exam").performClick()
+        compose.onNodeWithText("N2 exam · 55:00 left").assertExists()
+        repeat(qs.size - 1) { compose.onNodeWithText("Next").performClick() }
+        compose.onNodeWithText("Finish").performClick()
+        compose.onNodeWithText("${qs.size} questions have no answer yet. They count as wrong.").assertExists()
+        t += 55 * 60_000L
+        compose.mainClock.advanceTimeBy(2_000)
+        compose.waitForIdle()
+        compose.onNodeWithText("Finish the exam?").assertDoesNotExist()
+        compose.onNodeWithText("Done").assertExists()
+        val result = progress.exam(2)!!
+        assertEquals(false, result.passed)
+        assertEquals(listOf(0, 0, 0), result.parts)
+        assertEquals(t, result.time)
+    }
+
+    @Test fun leavingTheExamDoesNotCount() {
+        var closed = 0
+        val progress = Progress(null)
+        show { ExamScreen(5, lib, progress, { closed++ }, { now }, 1L) }
+        compose.onNodeWithText("Start the exam").performClick()
+        compose.onNodeWithContentDescription("Close").performClick()
+        compose.onNodeWithText("Leave the exam?").assertExists()
+        compose.onNodeWithText("Keep going").performClick()
+        compose.onNodeWithText("Leave the exam?").assertDoesNotExist()
+        assertEquals(0, closed)
+        compose.onNodeWithContentDescription("Close").performClick()
+        compose.onNodeWithText("Leave").performClick()
+        assertEquals(1, closed)
+        assertEquals(null, progress.exam(5))
+    }
+
+    @Test fun aListeningClipPlaysOnceByItselfAndOnceMoreOnRequest() {
+        val played = mutableListOf<String?>()
+        val qs = io.github.realkhfan.kotoba.data.Exam.make(lib, 4, Random(1L))
+        val listening = qs.indexOfFirst { it.part == io.github.realkhfan.kotoba.data.Part.LISTENING }
+        show(played) { ExamScreen(4, lib, Progress(null), {}, { now }, 1L) }
+        compose.onNodeWithText("Start the exam").performClick()
+        repeat(listening) { compose.onNodeWithText("Next").performClick() }
+        compose.waitForIdle()
+        assertEquals(listOf(qs[listening].clip), played)
+        compose.onNodeWithText("Play again (1 left)").performClick()
+        compose.onNodeWithText("Played twice").assertExists()
+        // Going back and forth doesn't play it again by itself.
+        compose.onNodeWithText("Back").performClick()
+        compose.onNodeWithText("Next").performClick()
+        compose.waitForIdle()
+        assertEquals(2, played.size)
+    }
+
+    @Test fun passingTheLastExamSaysSo() {
+        val spec = io.github.realkhfan.kotoba.data.ExamSpec.of(2)
+        val qs = io.github.realkhfan.kotoba.data.Exam.make(lib, 2, Random(3L))
+        val answers = qs.map { it.answer }
+        val result = io.github.realkhfan.kotoba.data.Exam.score(spec, qs, answers, now)
+        show { androidx.compose.foundation.layout.Column { ExamResultView(spec, qs, answers.toIntArray(), result) {} } }
+        compose.onNodeWithText("That was the last level: every exam Kotoba has is passed.").assertExists()
     }
 
     @Test fun examResult() {

@@ -9,19 +9,25 @@ enum class Section(val title: String, val japanese: String, val prefix: String, 
     KANJI("Kanji", "漢字", "j", 5),
 }
 
-/** Something that can be learned and reviewed. The key is stable across app updates. */
+/** The JLPT levels Kotoba teaches, easiest first. A level's grammar and exam come from grammar-nX.txt and exam-nX.txt. */
+val JLPT_LEVELS = listOf(5, 4, 3, 2)
+
+/**
+ * Something that can be learned and reviewed. The key is stable across app updates. Keys and search texts are
+ * worked out once per item, because lists of thousands of items look them up on every screen update.
+ */
 sealed interface Item {
     val key: String
     val section: Section
     /** Lesson group: a kana row, a word topic, ... */
     val group: String
-    /** JLPT level: 5, 4 or 3. */
+    /** JLPT level: 5 (easiest) to 2. */
     val level: Int
     val searchText: String
 }
 
 data class Kana(val char: String, val romaji: String, override val section: Section, override val group: String) : Item {
-    override val key get() = "${section.prefix}:$char"
+    override val key = "${section.prefix}:$char"
     override val level get() = 5
     override val searchText get() = "$char $romaji"
 }
@@ -33,10 +39,10 @@ data class Word(
     override val level: Int,
     override val group: String,
 ) : Item {
-    override val key get() = "w:$written|$reading"
+    override val key = "w:$written|$reading"
     override val section get() = Section.WORDS
-    override val searchText get() = "$written $reading ${toRomaji(reading)} $meaning"
-    val hasKanji get() = written.any(::isKanji)
+    override val searchText by lazy { "$written $reading ${toRomaji(reading)} $meaning" }
+    val hasKanji = written.any(::isKanji)
 }
 
 data class Example(val japanese: String, val reading: String, val english: String)
@@ -50,10 +56,11 @@ data class Kanji(
     override val level: Int,
     override val group: String,
 ) : Item {
-    override val key get() = "j:$char"
+    override val key = "j:$char"
     override val section get() = Section.KANJI
-    override val searchText get() =
+    override val searchText by lazy {
         "$char $meaning ${on.joinToString(" ")} ${kun.joinToString(" ")} ${(on + kun).joinToString(" ") { toRomaji(it.replace(".", "")) }}"
+    }
 }
 
 data class Sentence(
@@ -63,9 +70,9 @@ data class Sentence(
     override val level: Int,
     override val group: String,
 ) : Item {
-    val japanese get() = chunks.joinToString("")
-    val reading get() = readings.joinToString("")
-    override val key get() = "s:$japanese"
+    val japanese = chunks.joinToString("")
+    val reading = readings.joinToString("")
+    override val key = "s:$japanese"
     override val section get() = Section.SENTENCES
     override val searchText get() = "$japanese $reading $english"
 }
@@ -83,9 +90,9 @@ data class Grammar(
     val questions: List<Gap>,
     override val level: Int,
 ) : Item {
-    override val key get() = "g:$id"
+    override val key = "g:$id"
     override val section get() = Section.GRAMMAR
-    override val group get() = "N$level"
+    override val group = "N$level"
     override val searchText get() = "$title $meaning $form"
 }
 
@@ -259,12 +266,13 @@ class Library(
     val kanji: List<Kanji>,
     val sentences: List<Sentence>,
     val grammar: List<Grammar>,
-    private val strokes: Map<String, List<Stroke>> = emptyMap(),
+    /** strokes.txt by character, each line read only when its character is first drawn (see [strokesOf]). */
+    private val strokes: Map<String, String> = emptyMap(),
     private val also: Map<String, String> = emptyMap(),
     val passages: List<Passage> = emptyList(),
     val scripts: List<Script> = emptyList(),
 ) {
-    /** JLPT levels that have content, easiest first: 5, 4, 3. */
+    /** JLPT levels that have content, easiest first: 5, 4, 3, 2. */
     val levels: List<Int> by lazy { all.map { it.level }.distinct().sortedDescending() }
 
     val hiragana = KanaChart.items(Section.HIRAGANA)
@@ -292,8 +300,13 @@ class Library(
         return items.drop(first).takeWhile { it.group == group }.filter { !learned(it.key) }.take(size)
     }
 
+    private val parsedStrokes = HashMap<String, List<Stroke>>()
+
     /** Stroke order for one kana or kanji, or null if there is none. */
-    fun strokesOf(char: String): List<Stroke>? = strokes[char]
+    fun strokesOf(char: String): List<Stroke>? {
+        val line = strokes[char] ?: return null
+        return synchronized(parsedStrokes) { parsedStrokes.getOrPut(char) { Strokes.parseOne(line) } }
+    }
 
     /** Everything that counts as right when typing what [item] means: its meaning, then other ways to say it. */
     fun meanings(item: Item): List<String> = when (item) {
@@ -301,6 +314,35 @@ class Library(
         is Kanji -> listOfNotNull(item.meaning, also[item.key])
         else -> emptyList()
     }
+
+    // Every reading a written word has in the word list and the kanji examples: 一日 is いちにち and ついたち.
+    private val readingsByWritten by lazy {
+        val out = HashMap<String, MutableSet<String>>()
+        words.forEach { out.getOrPut(it.written) { mutableSetOf() } += it.reading }
+        kanji.forEach { k -> k.examples.forEach { out.getOrPut(it.japanese) { mutableSetOf() } += it.reading } }
+        out
+    }
+
+    private val kanjiBySound by lazy {
+        val out = HashMap<String, MutableList<Kanji>>()
+        kanji.forEach { k -> soundsOf(k).forEach { out.getOrPut(it) { mutableListOf() } += k } }
+        out
+    }
+    private val spellingsByReading by lazy { words.groupBy({ it.reading }, { it.written }).mapValues { it.value.toSet() } }
+
+    fun kanjiOf(char: String): Kanji? = kanjiByChar[char]
+
+    /** A kanji's on readings and the kun readings without their okurigana: 生 is セイ, ショウ, い, う, なま... */
+    fun soundsOf(k: Kanji): Set<String> = (k.on + k.kun.map { it.substringBefore('.') }).toSet()
+
+    /** Kanji that have [sound] among [soundsOf]. */
+    fun kanjiSounding(sound: String): List<Kanji> = kanjiBySound[sound].orEmpty()
+
+    /** Every way the word list writes [reading]: かえる is 帰る, 変える, 返る... */
+    fun spellingsOf(reading: String): Set<String> = spellingsByReading[reading].orEmpty()
+
+    /** The readings [written] has as a word or kanji example; empty if it is neither. */
+    fun readingsOf(written: String): Set<String> = readingsByWritten[written].orEmpty()
 
     fun kanjiIn(word: Word): List<Kanji> = word.written.mapNotNull { kanjiByChar[it.toString()] }.distinct()
 
@@ -332,9 +374,15 @@ class Library(
         return (fromSentences + fromGrammar).distinctBy { it.japanese }
     }
 
-    /** Words in a sentence that are written with kanji, longest first. */
-    fun wordsIn(sentence: Sentence): List<Word> = words
-        .filter { it.hasKanji && finderFor(it)?.containsMatchIn(sentence.japanese) == true }
+    // Positions of the words with kanji, by their first kanji, so a sentence only tries the words whose kanji it has.
+    private val byFirstKanji by lazy {
+        words.indices.filter { words[it].hasKanji }.groupBy { words[it].written.first(::isKanji) }
+    }
+
+    /** Words in a sentence that are written with kanji, longest first (in list order when equally long). */
+    fun wordsIn(sentence: Sentence): List<Word> = sentence.japanese.toSet()
+        .flatMap { byFirstKanji[it].orEmpty() }.sorted().map { words[it] }
+        .filter { finderFor(it)?.containsMatchIn(sentence.japanese) == true }
         .sortedByDescending { it.written.length }.distinctBy { it.written }
 
     /** Katakana words keep their reading in katakana, so this finds the right script on its own. */
@@ -342,13 +390,13 @@ class Library(
 
     companion object {
         fun load(open: (String) -> String): Library {
-            val exams = listOf(5, 4, 3).map { Parser.exam(open("exam-n$it.txt"), it) }
+            val exams = JLPT_LEVELS.map { Parser.exam(open("exam-n$it.txt"), it) }
             return Library(
                 Parser.words(open("words.txt")),
                 Parser.kanji(open("kanji.txt")),
                 Parser.sentences(open("sentences.txt")),
-                listOf("grammar-n5.txt", "grammar-n4.txt", "grammar-n3.txt").flatMap { Parser.grammar(open(it)) },
-                Strokes.parse(open("strokes.txt")),
+                JLPT_LEVELS.flatMap { Parser.grammar(open("grammar-n$it.txt")) },
+                Strokes.index(open("strokes.txt")),
                 Parser.also(open("also.txt")),
                 exams.flatMap { it.first },
                 exams.flatMap { it.second },

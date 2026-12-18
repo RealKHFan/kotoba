@@ -10,6 +10,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import io.github.realkhfan.kotoba.data.ExamSpec
+import io.github.realkhfan.kotoba.data.JLPT_LEVELS
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.fillMaxHeight
@@ -102,7 +103,7 @@ fun HomeScreen(library: Library, progress: Progress, now: Long, backupFailing: B
                     SectionCard(Section.KATAKANA, library, progress, now, Modifier.weight(1f).fillMaxHeight(), open)
                 }
             }
-            item { SectionCard(Section.WORDS, library, progress, now, Modifier.fillMaxWidth(), open, "Everyday words for JLPT N5 to N3") }
+            item { SectionCard(Section.WORDS, library, progress, now, Modifier.fillMaxWidth(), open, "Everyday words for JLPT N5 to N2") }
             item { SectionCard(Section.GRAMMAR, library, progress, now, Modifier.fillMaxWidth(), open, "Patterns explained, with examples and gap quizzes") }
             item {
                 Row(Modifier.height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -123,13 +124,22 @@ private val levelNames = mapOf(5 to "Beginner", 4 to "Elementary", 3 to "Interme
 @Composable
 fun LevelCard(library: Library, progress: Progress, open: (String) -> Unit) {
     val level = progress.unlocked
-    val status = progress.levelStatus(library.all, level)
-    val spec = ExamSpec.of(level)
+    val lastLevel = JLPT_LEVELS.last()
     Card(Modifier.fillMaxWidth(), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer)) {
         Column(Modifier.padding(20.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                (5 downTo 2).forEach { l -> LevelStep(l, passed = l > level, current = l == level) }
+                JLPT_LEVELS.forEach { l -> LevelStep(l, passed = l > level, current = l == level) }
             }
+            if (progress.allPassed) {
+                Text("N$lastLevel passed · every level done", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 16.dp))
+                Text(
+                    "You passed every exam Kotoba has, N${JLPT_LEVELS.first()} to N$lastLevel. Keep up your reviews so it all stays fresh.",
+                    style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(top = 4.dp),
+                )
+                return@Column
+            }
+            val status = progress.levelStatus(library.all, level)
+            val spec = ExamSpec.of(level)
             if (status.total == 0) {
                 Text("N${level + 1} passed", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 16.dp))
                 Text(
@@ -153,7 +163,8 @@ fun LevelCard(library: Library, progress: Progress, open: (String) -> Unit) {
                 Button(onClick = { open("exam:$level") }, modifier = Modifier.padding(top = 12.dp)) { Text("Take the N$level exam") }
             } else {
                 Text(
-                    "Learn every N$level item and review it up to the one-week step. Then the N$level exam opens; passing it opens N${level - 1}.",
+                    "Learn every N$level item and review it up to the one-week step. Then the N$level exam opens; " +
+                        if (level == lastLevel) "it's the last one." else "passing it opens N${level - 1}.",
                     style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 12.dp),
                 )
             }
