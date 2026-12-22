@@ -15,6 +15,13 @@ class KanaTest {
         assertEquals("gakkou", toRomaji("がっこう"))
         assertEquals("kyou", toRomaji("きょう"))
         assertEquals("ok?", toRomaji("ok?"))
+        // ん before a vowel or y gets an apostrophe, as in Hepburn.
+        assertEquals("kin'youbi", toRomaji("きんようび"))
+        assertEquals("gen'in", toRomaji("げんいん"))
+        assertEquals("hon'ya", toRomaji("ほんや"))
+        assertEquals("shinbun", toRomaji("しんぶん"))
+        assertEquals("hon", toRomaji("ほん"))
+        assertEquals("tsuzuku", toRomaji("つづく"))
     }
 
     @Test fun scripts() {

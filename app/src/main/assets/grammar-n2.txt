@@ -167,7 +167,7 @@ ex: あの話し方からすると、彼は関西の人だろう。|あのはな
 ex: 親からすれば、子どもはいつまでも子どもだ。|おやからすれば、こどもはいつまでもこどもだ。|From a parent's point of view, a child is always a child.
 ex: 私の経験から言うと、この方法が一番早い。|わたしのけいけんからいうと、このほうほうがいちばんはやい。|Going by my experience, this method is the fastest.
 q: 空の様子＿＿、午後は雨になりそうだ。|Judging from the sky, it looks like it'll rain in the afternoon.|からすると|からこそ|からには|からといって
-q: 店の立場＿＿、客が多いのはありがたい。|From the shop's point of view, having lots of customers is a blessing.|からすれば|からこそ|からには|からして
+q: 店の立場＿＿、客が多いのはありがたい。|From the shop's point of view, having lots of customers is a blessing.|からすれば|からこそ|からには|からといって
 
 = kara-koso
 title: ～からこそ

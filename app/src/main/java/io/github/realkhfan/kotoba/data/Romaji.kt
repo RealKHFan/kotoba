@@ -2,7 +2,7 @@ package io.github.realkhfan.kotoba.data
 
 /**
  * Turns romaji into hiragana while the user types, so answers can be typed on any keyboard.
- * Accepts Hepburn and the common alternatives (si, ti, tu, hu, zi, sya, ...), "nn" or "n'" for ん,
+ * Accepts Hepburn and the common alternatives (si, ti, tu, hu, zi, sya, ...), "nn" or "n'" for ん (m before b/m/p too),
  * doubled consonants for っ, "-" for ー and x/l for small kana. Kana typed with a Japanese keyboard pass through.
  */
 object Romaji {
@@ -40,8 +40,10 @@ object Romaji {
         while (i < s.length) {
             val c = s[i]
             if (c !in 'a'..'z' && c != '-' && c != '\'') { out.append(input[i]); i++; continue }
+            // m before b, m or p is ん, as Hepburn writes it: shimbun, sampo, semmon.
+            if (c == 'm' && i + 1 < s.length && s[i + 1] in "bmp") { out.append('ん'); i++; continue }
             // A doubled consonant (kk, tt, tch) is a small っ.
-            if (c in "bcdfghjkmpqrstvwxyz" && i + 1 < s.length && (s[i + 1] == c || (c == 't' && s[i + 1] == 'c'))) {
+            if (c in "bcdfghjkpqrstvwxyz" && i + 1 < s.length && (s[i + 1] == c || (c == 't' && s[i + 1] == 'c'))) {
                 out.append('っ'); i++; continue
             }
             // "nn" is ん; before a vowel the second n starts the next syllable (konnichiwa → こんにちわ).
@@ -66,8 +68,12 @@ object Romaji {
         return out.toString()
     }
 
-    /** Kana with hiragana and katakana treated the same, without spaces or end punctuation. */
+    /**
+     * Kana with hiragana and katakana treated the same, without spaces or end punctuation. ぢ and づ count as じ
+     * and ず: they sound the same and Hepburn writes them the same (tsuzuku for つづく).
+     */
     fun normalize(s: String) = toHiragana(s).filterNot { it.isWhitespace() || it in "。、.,!?！？「」『』…・" }
+        .replace('ぢ', 'じ').replace('づ', 'ず')
 
     /** ー written out as the vowel before it, so "koohii" counts for コーヒー like "ko-hi-" does. */
     fun spellLong(kana: String) = buildString { kana.forEach { c -> append(if (c == 'ー' && isNotEmpty()) vowelOf[last()] ?: c else c) } }

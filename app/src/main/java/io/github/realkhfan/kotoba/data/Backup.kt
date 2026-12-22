@@ -163,7 +163,7 @@ class Backup(private val context: Context, private val prefs: SharedPreferences)
         private const val NAME = "folderName"
         private const val SAVED = "savedAt"
         private const val ASKED = "asked"
-        private const val LIMIT = 4 * 1024 * 1024 // a full copy is about 100 KB
+        private const val LIMIT = 4 * 1024 * 1024 // a copy with every item learned is about 400 KB
 
         /** Reads at most [LIMIT] bytes; null for anything bigger, which can't be a progress file. */
         fun readLimited(input: InputStream): ByteArray? {

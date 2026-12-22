@@ -46,7 +46,12 @@ data class Typed(
         if (raw.isEmpty()) return false
         if (english) return accepted.any { Meaning.matches(raw, it) }
         val asKana = Romaji.spellLong(Romaji.normalize(Romaji.toKana(raw, final = true)))
-        return accepted.any { it.equals(raw, ignoreCase = true) || Romaji.spellLong(Romaji.normalize(it)) == asKana }
+        // Romaji as the app shows it counts even without the apostrophe: "genin" for げんいん (gen'in), not げにん.
+        val letters = raw.lowercase().filterNot { it == '\'' || it.isWhitespace() }
+        return accepted.any {
+            it.equals(raw, ignoreCase = true) || Romaji.spellLong(Romaji.normalize(it)) == asKana ||
+                (letters.all { c -> c in 'a'..'z' || c == '-' } && toRomaji(Romaji.normalize(it)).filterNot { c -> c == '\'' } == letters)
+        }
     }
 }
 

@@ -59,4 +59,29 @@ class BackupTest {
         // Odd values keep what was there.
         assertEquals(Settings(), Settings.from(mapOf("wordsPerLesson" to "7", "answers" to "SHOUT", "romaji" to "maybe")))
     }
+
+    @Test fun settingsWithOddValuesKeepTheirDefaults() {
+        val s = Settings.from(mapOf("wordsPerLesson" to "7", "itemsPerLesson" to "x", "theme" to "PURPLE", "romaji" to "yes", "answers" to "TYPE", "reviewsPerSession" to "50"))
+        assertEquals(Settings().wordsPerLesson, s.wordsPerLesson)
+        assertEquals(Settings().itemsPerLesson, s.itemsPerLesson)
+        assertEquals(Settings().theme, s.theme)
+        assertEquals(Settings().romaji, s.romaji)
+        assertEquals(AnswerMode.TYPE, s.answers)
+        assertEquals(50, s.reviewsPerSession)
+        // Every setting survives the trip through text.
+        val custom = Settings(ThemeMode.DARK, 20, 10, AnswerMode.CHOICE, false, false, false, 100, false, false, false)
+        assertEquals(custom, Settings.from(custom.toMap()))
+    }
+
+    @Test fun aBackupWithEveryItemLearnedIsReadBack() {
+        // A full copy (every item learned and known, a long day log, all exams) stays well under the size limit.
+        val p = Progress(null) { it.run() }
+        p.learn(testLibrary.all, 0)
+        JLPT_LEVELS.forEach { p.recordExam(it, ExamResult(it.toLong(), true, listOf(60, 60, 60))) }
+        val text = Backup.contents(p.text(), Settings())
+        assertTrue("${text.length} bytes", text.length < 1_000_000)
+        val found = Backup.parse(Backup.readLimited(text.byteInputStream()))!!
+        assertEquals(testLibrary.all.size, found.states.size)
+        assertEquals(JLPT_LEVELS.toSet(), found.exams.keys)
+    }
 }

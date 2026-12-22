@@ -27,6 +27,49 @@ class TypingTest {
         assertEquals("日本ご", Romaji.toKana("日本go"))
         assertEquals("を", Romaji.toKana("wo"))
         assertEquals("ぁ", Romaji.toKana("xa"))
+        // Hepburn writes ん as m before b, m and p.
+        assertEquals("しんぶん", Romaji.toKana("shimbun", final = true))
+        assertEquals("さんぽ", Romaji.toKana("sampo"))
+        assertEquals("せんもん", Romaji.toKana("semmon", final = true))
+        assertEquals("てんぷら", Romaji.toKana("tempura"))
+        assertEquals("あんま", Romaji.toKana("amma"))
+        assertEquals("かめら", Romaji.toKana("kamera"))
+    }
+
+    private fun typed(reading: String) = Typed(testLibrary.words.first(), "", "", true, kana = true, accepted = listOf(reading))
+
+    @Test fun dzAndZSoundTheSameWhenTyped() {
+        assertTrue(typed("つづく").isRight("tsuzuku"))
+        assertTrue(typed("つづく").isRight("tsuduku"))
+        assertTrue(typed("はなぢ").isRight("hanaji"))
+        assertTrue(typed("ちぢむ").isRight("chijimu"))
+        assertFalse(typed("つづく").isRight("tsuzuki"))
+    }
+
+    @Test fun nBeforeAVowelCanBeTypedWithOrWithoutTheApostrophe() {
+        assertTrue(typed("げんいん").isRight("gen'in"))
+        assertTrue(typed("げんいん").isRight("genin"))
+        assertTrue(typed("ほんや").isRight("honya"))
+        assertTrue(typed("れんあい").isRight("renai"))
+        assertFalse(typed("げんいん").isRight("genn"))
+        assertFalse(typed("ほんや").isRight("hoya"))
+    }
+
+    @Test fun everyWordCanBeTypedAsTheRomajiTheAppShows() {
+        // What Settings → romaji shows under a word must be accepted when typed back, apostrophe or not.
+        val failing = testLibrary.words.filter { w ->
+            val t = typed(w.reading)
+            val r = toRomaji(w.reading)
+            !t.isRight(r) || !t.isRight(r.replace("'", ""))
+        }.map { "${it.reading} ${toRomaji(it.reading)}" }
+        assertEquals(emptyList<String>(), failing.take(20))
+    }
+
+    @Test fun everyKanaCanBeTypedAsItsRomaji() {
+        val failing = (testLibrary.hiragana + testLibrary.katakana).filter { k ->
+            !typed(k.char).isRight(k.romaji)
+        }.map { "${it.char} ${it.romaji}" }
+        assertEquals(emptyList<String>(), failing)
     }
 
     @Test fun typedAnswers() {

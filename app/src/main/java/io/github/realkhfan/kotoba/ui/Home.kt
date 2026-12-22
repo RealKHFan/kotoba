@@ -52,7 +52,9 @@ fun waitText(ms: Long): String {
 
 @Composable
 fun HomeScreen(library: Library, progress: Progress, now: Long, backupFailing: Boolean = false, open: (String) -> Unit) {
-    val all = progress.stats(library.all, now)
+    // One pass over every item for all the counts on this screen.
+    val overview = progress.overview(library, now)
+    val all = overview.all
     Scaffold { padding ->
         LazyColumn(
             contentPadding = PaddingValues(
@@ -83,8 +85,8 @@ fun HomeScreen(library: Library, progress: Progress, now: Long, backupFailing: B
                     )
                 }
             }
-            item { ReviewCard(all, progress.nextDue(library.all, now)?.let { it - now }) { open("review:all") } }
-            val hard = progress.hard(library.all).size
+            item { ReviewCard(all, overview.nextDue?.let { it - now }) { open("review:all") } }
+            val hard = overview.hard
             if (hard > 0) item {
                 Card(Modifier.fillMaxWidth()) {
                     Column(Modifier.padding(20.dp)) {
@@ -99,16 +101,16 @@ fun HomeScreen(library: Library, progress: Progress, now: Long, backupFailing: B
             }
             item {
                 Row(Modifier.height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                    SectionCard(Section.HIRAGANA, library, progress, now, Modifier.weight(1f).fillMaxHeight(), open)
-                    SectionCard(Section.KATAKANA, library, progress, now, Modifier.weight(1f).fillMaxHeight(), open)
+                    SectionCard(Section.HIRAGANA, overview.sections.getValue(Section.HIRAGANA), Modifier.weight(1f).fillMaxHeight(), open)
+                    SectionCard(Section.KATAKANA, overview.sections.getValue(Section.KATAKANA), Modifier.weight(1f).fillMaxHeight(), open)
                 }
             }
-            item { SectionCard(Section.WORDS, library, progress, now, Modifier.fillMaxWidth(), open, "Everyday words for JLPT N5 to N2") }
-            item { SectionCard(Section.GRAMMAR, library, progress, now, Modifier.fillMaxWidth(), open, "Patterns explained, with examples and gap quizzes") }
+            item { SectionCard(Section.WORDS, overview.sections.getValue(Section.WORDS), Modifier.fillMaxWidth(), open, "Everyday words for JLPT N5 to N2") }
+            item { SectionCard(Section.GRAMMAR, overview.sections.getValue(Section.GRAMMAR), Modifier.fillMaxWidth(), open, "Patterns explained, with examples and gap quizzes") }
             item {
                 Row(Modifier.height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                    SectionCard(Section.KANJI, library, progress, now, Modifier.weight(1f).fillMaxHeight(), open)
-                    SectionCard(Section.SENTENCES, library, progress, now, Modifier.weight(1f).fillMaxHeight(), open)
+                    SectionCard(Section.KANJI, overview.sections.getValue(Section.KANJI), Modifier.weight(1f).fillMaxHeight(), open)
+                    SectionCard(Section.SENTENCES, overview.sections.getValue(Section.SENTENCES), Modifier.weight(1f).fillMaxHeight(), open)
                 }
             }
         }
@@ -234,14 +236,11 @@ private fun ReviewCard(stats: Stats, nextIn: Long?, onReview: () -> Unit) {
 @Composable
 private fun SectionCard(
     section: Section,
-    library: Library,
-    progress: Progress,
-    now: Long,
+    stats: Stats,
     modifier: Modifier,
     open: (String) -> Unit,
     description: String? = null,
 ) {
-    val stats = progress.stats(library.items(section), now)
     val container = when (section) {
         Section.WORDS -> MaterialTheme.colorScheme.primaryContainer
         Section.GRAMMAR -> MaterialTheme.colorScheme.secondaryContainer

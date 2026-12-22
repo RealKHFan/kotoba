@@ -30,6 +30,25 @@ class StrokesTest {
         assertEquals(listOf(listOf(Pt(1.2f, 3.4f), Pt(5f, 6f)), listOf(Pt(0f, 0f))), Strokes.parseOne("12,34 50,60|0,0"))
     }
 
+    @Test fun strokeDataIsReadOnceAndOnlyWhenNeeded() {
+        var reads = 0
+        val lib = Library(emptyList(), emptyList(), emptyList(), emptyList(), strokes = { reads++; Strokes.index("日\t10,10 50,50|20,20 30,30\n") })
+        assertEquals(0, reads)
+        assertEquals(2, lib.strokesOf("日")!!.size)
+        assertEquals(null, lib.strokesOf("月"))
+        lib.warmUp()
+        assertEquals(1, reads)
+    }
+
+    @Test fun warmingUpReadsTheStrokesBeforeTheyAreAskedFor() {
+        var reads = 0
+        val lib = Library(emptyList(), emptyList(), emptyList(), emptyList(), strokes = { reads++; emptyMap() })
+        lib.warmUp()
+        assertEquals(1, reads)
+        lib.strokesOf("日")
+        assertEquals(1, reads)
+    }
+
     @Test fun resampleKeepsEnds() {
         val s = listOf(Pt(0f, 0f), Pt(10f, 0f), Pt(10f, 10f))
         val r = Strokes.resample(s, 5)

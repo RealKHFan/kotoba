@@ -11,6 +11,7 @@ import java.time.LocalDate
 import java.time.ZoneId
 import java.util.concurrent.Executor
 import java.util.concurrent.Executors
+import java.util.concurrent.atomic.AtomicLong
 
 /** Spaced-repetition state of one learned item: level 1..9, when it is due again, and how often it was missed in reviews. */
 data class SrsState(val level: Int, val due: Long, val misses: Int = 0)
@@ -43,6 +44,9 @@ object Srs {
     /** Missed three times or more and not known yet: worth extra practice. Reaching Known takes it off the list. */
     fun isHard(s: SrsState?) = s != null && s.misses >= 3 && stage(s) == Stage.LEARNING
 }
+
+/** What [Progress.overview] counts for the home screen. */
+data class Overview(val all: Stats, val sections: Map<Section, Stats>, val nextDue: Long?, val hard: Int)
 
 data class Stats(val total: Int, val learned: Int, val due: Int, val mastered: Int)
 
@@ -175,12 +179,20 @@ class Progress(
         save()
     }
 
-    private fun text() = encode(states.toMap(), days.toMap(), known.keys.toSet(), exams.toMap())
+    // The maps' current contents: SnapshotStateMap.toMap() hands out its immutable copy without copying.
+    private class Contents(val states: Map<String, SrsState>, val days: Map<String, Day>, val known: Set<String>, val exams: Map<Int, ExamResult>) {
+        fun text() = encode(states, days, known, exams)
+    }
+
+    private fun contents() = Contents(states.toMap(), days.toMap(), known.toMap().keys, exams.toMap())
+
+    /** The progress file's text as it would be saved now. */
+    fun text(): String = contents().text()
 
     /** Copies the current progress now, e.g. into a newly chosen backup folder or after a settings change. */
     fun copyNow() {
-        val text = text()
-        if (states.isNotEmpty()) io.execute { copyTo?.invoke(text) }
+        val now = contents()
+        if (now.states.isNotEmpty()) io.execute { copyTo?.invoke(now.text()) }
     }
 
     // The lists below run over every item on each screen update, so the open level is looked up once per call.
@@ -207,6 +219,31 @@ class Progress(
             if (Srs.stage(s) == Stage.MASTERED) mastered++
         }
         return Stats(items.size, learned, due, mastered)
+    }
+
+    /**
+     * Everything the home screen shows, in one pass over every item instead of one per card: counts for all
+     * items and per section, the next due time and the number of hard items (both of open levels only).
+     */
+    fun overview(library: Library, now: Long): Overview {
+        val open = unlocked
+        var next: Long? = null
+        var hard = 0
+        val sections = Section.entries.associateWith { section ->
+            val items = library.items(section)
+            var learned = 0; var due = 0; var mastered = 0
+            for (item in items) {
+                val s = states[item.key] ?: continue
+                learned++
+                if (Srs.stage(s) == Stage.MASTERED) mastered++
+                if (item.level < open) continue
+                if (s.due <= now) due++ else if (next == null || s.due < next!!) next = s.due
+                if (Srs.isHard(s)) hard++
+            }
+            Stats(items.size, learned, due, mastered)
+        }
+        val all = Stats(sections.values.sumOf { it.total }, sections.values.sumOf { it.learned }, sections.values.sumOf { it.due }, sections.values.sumOf { it.mastered })
+        return Overview(all, sections, next, hard)
     }
 
     /** The earliest due time still in the future among the open [items], or null. */
@@ -244,14 +281,28 @@ class Progress(
         return n
     }
 
+    // Counts saves, so a save that a newer one has overtaken in the queue is skipped: the newer one writes it all.
+    private val saves = AtomicLong()
+
+    /** Number of times the file was actually written (tests check that queued saves are merged). */
+    @Volatile var writes = 0
+        private set
+
+    /**
+     * Writes the file on the writer thread. Turning thousands of items into text happens there too, so an answer
+     * never waits for it; quick answers in a row are written once.
+     */
     private fun save() {
         val f = file ?: return
-        val text = text()
-        // Nothing learned (after a reset) isn't copied, so the backup can still undo a reset until the next lesson.
-        val copy = states.isNotEmpty()
+        val now = contents()
+        val number = saves.incrementAndGet()
         io.execute {
+            if (number != saves.get()) return@execute
+            val text = now.text()
             writeAtomic(f, text)
-            if (copy) copyTo?.invoke(text)
+            writes++
+            // Nothing learned (after a reset) isn't copied, so the backup can still undo a reset until the next lesson.
+            if (now.states.isNotEmpty()) copyTo?.invoke(text)
         }
     }
 

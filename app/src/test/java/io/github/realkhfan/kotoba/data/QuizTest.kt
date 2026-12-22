@@ -60,6 +60,54 @@ class QuizTest {
         }
     }
 
+    @Test fun leavingAQuizCountsTheLastAnswerOnce() {
+        val graded = mutableListOf<Pair<String, Boolean>>()
+        val items = lib.words.take(3)
+        val session = Session(items, Quiz(lib, Random(1)), Random(1)) { item, right -> graded += item.key to right }
+        val first = session.current!!.item
+        session.answer(true)
+        session.commit()
+        session.commit() // leaving twice (dispose after a commit) counts nothing more
+        assertEquals(listOf(first.key to true), graded)
+        assertEquals(1, session.finished)
+    }
+
+    @Test fun overruleOnlyTurnsAWrongAnswerRight() {
+        val graded = mutableListOf<Boolean>()
+        val session = Session(lib.words.take(2), Quiz(lib, Random(2)), Random(2)) { _, right -> graded += right }
+        session.answer(true)
+        session.overrule()
+        session.next()
+        session.answer(false)
+        session.overrule()
+        session.next()
+        assertEquals(listOf(true, true), graded)
+        assertEquals(2, session.rightFirstTime)
+        assertEquals(null, session.current)
+    }
+
+    @Test fun answeringWithoutAQuestionDoesNothing() {
+        val session = Session(emptyList(), Quiz(lib, Random(3)), Random(3)) { _, _ -> error("nothing to grade") }
+        assertEquals(null, session.current)
+        session.answer(true)
+        session.next()
+        assertEquals(0, session.finished)
+        assertEquals(0, session.total)
+    }
+
+    @Test fun choiceOptionsAreFourDistinctWithTheAnswerAmongThemForEveryLevel() {
+        val quiz = Quiz(lib, Random(9), Settings(answers = AnswerMode.CHOICE, listening = false, writing = false))
+        JLPT_LEVELS.forEach { level ->
+            (lib.words + lib.kanji).filter { it.level == level }.shuffled(Random(level)).take(150).forEach { item ->
+                val q = quiz.question(item)
+                if (q is Choice) {
+                    assertEquals("${item.key} ${q.options}", 4, q.options.toSet().size)
+                    assertTrue(q.answer in q.options.indices)
+                }
+            }
+        }
+    }
+
     @Test fun meaningsThatShareASenseClash() {
         assertTrue(sameMeaning("why", "why; how come"))
         assertTrue(sameMeaning("this evening; tonight", "tonight"))

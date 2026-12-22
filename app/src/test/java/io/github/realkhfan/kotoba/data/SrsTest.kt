@@ -55,6 +55,80 @@ class SrsTest {
         assertTrue(File(tmp.root, "progress.tsv.tmp").exists().not())
     }
 
+    @Test fun quickChangesInARowAreWrittenOnceWithTheLatestState() {
+        val file = File(tmp.root, "progress.tsv")
+        val queue = ArrayDeque<Runnable>()
+        val copies = mutableListOf<String>()
+        val p = Progress(file) { queue.addLast(it) }
+        p.copyTo = { copies += it }
+        val items = testLibrary.words.take(3)
+        p.learn(items, 1000)
+        p.answer(items[0], true, 2000)
+        p.answer(items[1], false, 3000)
+        assertEquals(3, queue.size)
+        while (queue.isNotEmpty()) queue.removeFirst().run()
+        // Only the last queued save wrote, and it holds all three changes.
+        assertEquals(1, p.writes)
+        assertEquals(p.text(), file.readText())
+        assertEquals(listOf(p.text()), copies)
+        val back = Progress(file) { it.run() }.apply { load() }
+        assertEquals(2, back[items[0].key]!!.level)
+        assertEquals(1, back[items[1].key]!!.misses)
+    }
+
+    @Test fun aSaveStillWritesWhatChangedBeforeIt() {
+        // Changes after a save is queued but before it runs are in the file once the queue is done.
+        val file = File(tmp.root, "progress.tsv")
+        val queue = ArrayDeque<Runnable>()
+        val p = Progress(file) { queue.addLast(it) }
+        val item = testLibrary.words.first()
+        p.learn(listOf(item), 1000)
+        queue.removeFirst().run()
+        assertEquals(1, p.writes)
+        p.answer(item, true, 2000)
+        p.recordExam(5, ExamResult(3000, false, listOf(10, 10)))
+        while (queue.isNotEmpty()) queue.removeFirst().run()
+        assertEquals(2, p.writes)
+        val back = Progress(file) { it.run() }.apply { load() }
+        assertEquals(2, back[item.key]!!.level)
+        assertEquals(ExamResult(3000, false, listOf(10, 10)), back.exam(5))
+    }
+
+    @Test fun nothingIsCopiedAfterAReset() {
+        val file = File(tmp.root, "progress.tsv")
+        val copies = mutableListOf<String>()
+        val p = Progress(file) { it.run() }
+        p.copyTo = { copies += it }
+        p.learn(testLibrary.words.take(2), 0)
+        p.copyNow()
+        assertEquals(2, copies.size)
+        p.reset()
+        p.copyNow()
+        assertEquals(2, copies.size)
+        assertEquals(Progress.decode(file.readText()), emptyMap<String, SrsState>())
+    }
+
+    @Test fun overviewCountsTheSameAsTheSeparateCounts() {
+        val p = Progress(null) { it.run() }
+        val day = 24 * 3_600_000L
+        val now = 50 * day
+        val r = kotlin.random.Random(4)
+        // A mix of levels, due and not due, some hard, some mastered.
+        val items = testLibrary.all.shuffled(r).take(800)
+        p.learn(items, now - 2 * day)
+        items.forEach { item ->
+            repeat(r.nextInt(10)) { p.answer(item, r.nextInt(4) > 0, now - r.nextLong(3 * day) + r.nextLong(4 * day)) }
+        }
+        repeat(3) { pass ->
+            val o = p.overview(testLibrary, now)
+            assertEquals("pass $pass", p.stats(testLibrary.all, now), o.all)
+            Section.entries.forEach { assertEquals("$it", p.stats(testLibrary.items(it), now), o.sections.getValue(it)) }
+            assertEquals(p.nextDue(testLibrary.all, now), o.nextDue)
+            assertEquals(p.hard(testLibrary.all).size, o.hard)
+            p.recordExam(JLPT_LEVELS[pass], ExamResult(pass.toLong(), true, listOf(60, 60, 60)))
+        }
+    }
+
     @Test fun statsAndDue() {
         val p = Progress(null)
         val items = testLibrary.hiragana.take(4)

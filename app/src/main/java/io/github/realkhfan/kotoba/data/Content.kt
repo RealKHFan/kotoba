@@ -41,7 +41,8 @@ data class Word(
 ) : Item {
     override val key = "w:$written|$reading"
     override val section get() = Section.WORDS
-    override val searchText by lazy { "$written $reading ${toRomaji(reading)} $meaning" }
+    // The romaji with and without the apostrophe of n' (kin'youbi), so either finds the word.
+    override val searchText by lazy { toRomaji(reading).let { r -> "$written $reading $r ${r.replace("'", "")} $meaning" } }
     val hasKanji = written.any(::isKanji)
 }
 
@@ -266,8 +267,11 @@ class Library(
     val kanji: List<Kanji>,
     val sentences: List<Sentence>,
     val grammar: List<Grammar>,
-    /** strokes.txt by character, each line read only when its character is first drawn (see [strokesOf]). */
-    private val strokes: Map<String, String> = emptyMap(),
+    /**
+     * strokes.txt by character. The 2.7 MB file is only read when strokes are first needed (or by [warmUp] in the
+     * background after start), and each character's points only when it is first drawn (see [strokesOf]).
+     */
+    strokes: () -> Map<String, String> = { emptyMap() },
     private val also: Map<String, String> = emptyMap(),
     val passages: List<Passage> = emptyList(),
     val scripts: List<Script> = emptyList(),
@@ -300,11 +304,19 @@ class Library(
         return items.drop(first).takeWhile { it.group == group }.filter { !learned(it.key) }.take(size)
     }
 
+    private val strokeLines by lazy(strokes)
     private val parsedStrokes = HashMap<String, List<Stroke>>()
+
+    /** Reads what the first screens don't need (stroke data, word lookups), so opening a kanji later doesn't wait for it. */
+    fun warmUp() {
+        strokeLines.size
+        byFirstKanji.size
+        readingsByWritten.size
+    }
 
     /** Stroke order for one kana or kanji, or null if there is none. */
     fun strokesOf(char: String): List<Stroke>? {
-        val line = strokes[char] ?: return null
+        val line = strokeLines[char] ?: return null
         return synchronized(parsedStrokes) { parsedStrokes.getOrPut(char) { Strokes.parseOne(line) } }
     }
 
@@ -396,7 +408,7 @@ class Library(
                 Parser.kanji(open("kanji.txt")),
                 Parser.sentences(open("sentences.txt")),
                 JLPT_LEVELS.flatMap { Parser.grammar(open("grammar-n$it.txt")) },
-                Strokes.index(open("strokes.txt")),
+                { Strokes.index(open("strokes.txt")) },
                 Parser.also(open("also.txt")),
                 exams.flatMap { it.first },
                 exams.flatMap { it.second },

@@ -32,6 +32,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -122,7 +123,7 @@ private fun SpokenRow(key: String?, content: @Composable () -> Unit) {
 /** Stroke order for each kana or kanji in [text], with a button to practice writing it. */
 @Composable
 private fun StrokeSection(text: String, library: Library, write: ((String) -> Unit)?) {
-    val chars = text.map { it.toString() }.filter { library.strokesOf(it) != null }
+    val chars = remember(text) { text.map { it.toString() }.filter { library.strokesOf(it) != null } }
     if (chars.isEmpty()) return
     val count = chars.sumOf { library.strokesOf(it)!!.size }
     SectionLabel("Stroke order · $count ${if (count == 1) "stroke" else "strokes"}")
@@ -207,7 +208,7 @@ private fun KanaDetail(k: Kana, library: Library, open: ((Item) -> Unit)?, write
     val other = if (k.section == Section.HIRAGANA) "Katakana: ${toKatakana(k.char)}" else "Hiragana: ${toHiragana(k.char)}"
     Text(other, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 8.dp))
     StrokeSection(k.char, library, write)
-    val words = library.wordsStartingWith(k).take(5)
+    val words = remember(k) { library.wordsStartingWith(k).take(5) }
     if (words.isNotEmpty()) {
         SectionLabel("Words starting with ${k.char}")
         WordLinks(words, open)
@@ -223,7 +224,7 @@ private fun WordDetail(w: Word, library: Library, open: ((Item) -> Unit)?) {
     }
     Text(w.meaning, style = MaterialTheme.typography.headlineSmall, modifier = Modifier.padding(top = 12.dp))
     Text(w.group, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 4.dp))
-    val kanji = library.kanjiIn(w)
+    val kanji = remember(w) { library.kanjiIn(w) }
     if (kanji.isNotEmpty()) {
         SectionLabel("Kanji")
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -236,7 +237,7 @@ private fun WordDetail(w: Word, library: Library, open: ((Item) -> Unit)?) {
             }
         }
     }
-    val examples = library.examplesFor(w).take(4)
+    val examples = remember(w) { library.examplesFor(w).take(4) }
     if (examples.isNotEmpty()) {
         SectionLabel("Examples")
         examples.forEach { ExampleView(it) }
@@ -268,7 +269,7 @@ private fun KanjiDetail(k: Kanji, library: Library, open: ((Item) -> Unit)?, wri
             SpeakButton(Audio.word(e.japanese, e.reading), "Play ${e.japanese}")
         }
     }
-    val words = library.wordsWith(k).filter { w -> k.examples.none { it.japanese == w.written } }.take(8)
+    val words = remember(k) { library.wordsWith(k).filter { w -> k.examples.none { it.japanese == w.written } }.take(8) }
     if (words.isNotEmpty()) {
         SectionLabel("More words with ${k.char}")
         WordLinks(words, open)
@@ -280,7 +281,7 @@ private fun SentenceDetail(s: Sentence, library: Library, open: ((Item) -> Unit)
     SpokenRow(Audio.of(s)) { FuriganaSentence(s) }
     Text(s.english, style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 16.dp))
     Text(s.group, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 4.dp))
-    val words = library.wordsIn(s)
+    val words = remember(s) { library.wordsIn(s) }
     if (words.isNotEmpty()) {
         SectionLabel("Words")
         WordLinks(words, open)

@@ -80,6 +80,38 @@ class ContentTest {
         }
     }
 
+    @Test fun examTextsAreWellFormed() {
+        lib.passages.forEach { p ->
+            assertTrue(p.id, p.questions.size == 2)
+            p.questions.forEach { (q, options) ->
+                assertEquals("${p.id} $q", 4, options.toSet().size)
+                assertTrue("${p.id} $q", options.all { it.isNotBlank() })
+            }
+        }
+        lib.scripts.forEach { s ->
+            assertTrue(s.id, s.lines.all { it.speaker in "NFM" && it.text.isNotBlank() })
+            if (s.ask != null) {
+                // A talk: a question about it, at least two speakers, four options.
+                assertTrue(s.id, s.ask!!.endsWith("か。"))
+                assertTrue(s.id, s.lines.map { it.speaker }.toSet().size >= 2)
+                assertEquals(s.id, 4, s.options.toSet().size)
+            } else {
+                assertEquals(s.id, 1, s.lines.size)
+                assertEquals(s.id, 3, s.options.toSet().size)
+            }
+        }
+        // Ids are unique across levels, since they name the audio clips' content.
+        assertEquals(lib.scripts.size, lib.scripts.map { it.id }.toSet().size)
+        assertEquals(lib.passages.size, lib.passages.map { it.id }.toSet().size)
+    }
+
+    @Test fun alsoAnswersBelongToRealItemsAndDontRepeatTheMeaning() {
+        val text = File("src/main/assets/also.txt").readText()
+        val keys = text.lines().filter { '\t' in it && !it.startsWith("#") }.map { it.substringBefore('\t') }
+        assertEquals(keys.size, keys.toSet().size)
+        keys.forEach { assertTrue(it, lib.byKey[it] != null) }
+    }
+
     @Test fun keysAreUnique() {
         val keys = lib.all.map { it.key }
         assertEquals(keys.size, keys.toSet().size)

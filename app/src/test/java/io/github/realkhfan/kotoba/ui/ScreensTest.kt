@@ -341,6 +341,27 @@ class ScreensTest {
         compose.onNodeWithText("That was the last level: every exam Kotoba has is passed.").assertExists()
     }
 
+    @Test fun grammarN2() = shot("35-grammar-n2") { DetailScreen(lib.grammar.first { it.id == "dokoroka" }, lib, sample(), {}, {}) }
+
+    @Test fun kanjiN2() {
+        shot("36-kanji-n2") { DetailScreen(lib.kanji.first { it.char == "響" }, lib, sample(), {}, {}) }
+        compose.onNodeWithText("echo; resound").assertExists()
+    }
+
+    @Test fun sentenceN2ListsItsWords() {
+        val s = lib.sentences.first { it.level == 2 && it.japanese.startsWith("新しい企画") }
+        shot("37-sentence-n2") { DetailScreen(s, lib, sample(), {}, {}) }
+        compose.onNodeWithText("企画（きかく）").assertExists()
+    }
+
+    @Test fun homeCountsMatchTheSectionScreens() {
+        // The home cards count in one pass; each must match what its section screen shows.
+        val progress = sample()
+        show { HomeScreen(lib, progress, now) {} }
+        val words = progress.stats(lib.words, now)
+        compose.onNodeWithText("%,d / %,d learned".format(words.learned, words.total), substring = true).assertExists()
+    }
+
     @Test fun examResult() {
         val spec = io.github.realkhfan.kotoba.data.ExamSpec.of(5)
         val qs = io.github.realkhfan.kotoba.data.Exam.make(lib, 5, Random(2L))

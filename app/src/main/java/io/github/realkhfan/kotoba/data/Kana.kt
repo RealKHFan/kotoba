@@ -91,6 +91,10 @@ fun toRomaji(text: String): String {
         val pair = if (i + 1 < s.length) KanaChart.romaji[s.substring(i, i + 2)] else null
         val r = pair ?: KanaChart.romaji[c.toString()]
         if (r == null) { out.append(c); double = false; i++; continue }
+        // ん before a vowel or y is written n' (kin'youbi, gen'in), so it can't be read as に or にゃ.
+        if (c == 'ん' && i + 1 < s.length && KanaChart.romaji[s[i + 1].toString()]?.first() in setOf('a', 'i', 'u', 'e', 'o', 'y')) {
+            out.append("n'"); double = false; i++; continue
+        }
         if (double) out.append(if (r.startsWith("ch")) 't' else r[0])
         double = false
         out.append(r)

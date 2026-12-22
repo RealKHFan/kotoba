@@ -132,7 +132,6 @@ fun StrokeOrder(char: String, strokes: List<Stroke>, modifier: Modifier = Modifi
     }
 }
 
-/** Without help, a stroke can be tried this many times in a row before the character counts as wrong. */
 /**
  * Draw the character with a finger. Each stroke is checked against the expected one. With [help], a miss
  * shows where it starts, two show the stroke, and after three it is filled in so you can go on. Without

@@ -22,6 +22,7 @@ import io.github.realkhfan.kotoba.ui.KotobaTheme
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.io.File
+import java.util.concurrent.CompletableFuture
 
 private class AppData(val library: Library, val progress: Progress, val settings: SettingsStore, val speaker: AssetSpeaker, val backup: Backup)
 
@@ -31,17 +32,23 @@ private object Store {
 
     fun get(context: Context): AppData = data ?: synchronized(this) {
         data ?: run {
+            // The content, the list of clips and the progress file are read at the same time; the first screen needs all three.
+            val library = CompletableFuture.supplyAsync {
+                Library.load { name -> context.assets.open(name).bufferedReader().use { it.readText() } }
+            }
+            val speaker = CompletableFuture.supplyAsync { AssetSpeaker(context) }
             val backup = Backup(context, context.getSharedPreferences("backup", Context.MODE_PRIVATE))
             val settings = SettingsStore(context.getSharedPreferences("settings", Context.MODE_PRIVATE))
             val progress = Progress(File(context.filesDir, "progress.tsv")).apply { load() }
             // The backup holds the progress file plus the settings, and is rewritten when either changes.
             progress.copyTo = { text -> backup.write(Backup.contents(text, settings.value)) }
             settings.onChange = progress::copyNow
-            AppData(
-                Library.load { name -> context.assets.open(name).bufferedReader().use { it.readText() } },
-                progress, settings, AssetSpeaker(context), backup,
-            )
-        }.also { data = it }
+            AppData(library.join(), progress, settings, speaker.join(), backup)
+        }.also {
+            data = it
+            // What later screens need (stroke data, word lookups) is read in the background now.
+            CompletableFuture.runAsync { it.library.warmUp() }
+        }
     }
 
     fun stopSound() = data?.speaker?.stop()
